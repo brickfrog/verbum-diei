@@ -1,0 +1,278 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "d3dd5c2f91a07dab4df6199cdc9b80562e6e531fbd688d63f63bbfbfaf00946a",
+        "inputSha256": "0a1fec1a79c03a9ff2f317623e11865d1a257cfc3f60e3dff93628cfdc31615a",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "1bdf666113cc268d4ad32bb429b80f8c43f602dbaf91e15d0c621f9b24f946c9",
+        "inputSha256": "e0f28592ddd0104693018eedc750e60837cbff4793411f8b1a905d66d6976a96",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "9c556ed254250f1733eacf8616e9b7a3c6cf54f9db164367314b951296570544",
+        "inputSha256": "d5a8dcfe108bd038674e6fed5480a68603a0fbfef2ff126255568f2980962734",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-11-29T08:45:01.719Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s plea to have the sky torn is the psyche begging for rupture when ordinary conscience can’t break through its own numbness; it resembles the Hindu bhakti cry for darshan, not as doctrine but as the felt need for the Real to show itself and re-order a scattered self. The “hardened heart” reads like the Buddhist account of habitual formations that keep repeating until insight interrupts them; speculation: the text’s accusation against God is a way of owning one’s paralysis without losing the relationship that might heal it.\n\n“Clay” and “maker” echoes the Stoic sense of being formed by a larger rational order, and the Daoist image of being shaped by the Dao’s quiet pressure; both keep the humbling truth that the ego is not the author of itself. The shame of “unclean” and the sense that virtue is tainted parallels the Sufi diagnosis of riya, the hidden vanity inside good deeds; speculation: the harsh bodily imagery is a deliberate shock to puncture moral self-satisfaction.\n\nMark’s watchfulness aligns with Zen’s insistence on wakefulness in the ordinary moment and with the yogic practice of smriti, sustained recollection; it’s not paranoia but attention as fidelity. The absent master resembles the Jewish motif of hester panim, the hidden face that tests whether desire is real; speculation: the delay is psychologically necessary, because only absence reveals what you actually serve when no reward arrives.",
+    "excursus": "Isaiah isn’t begging a gentle father to forgive; he’s accusing a parent who rigs the game. “Why hast thou made us to err” is the ugly thought you’re not supposed to say: the deity manufactures the wandering, hardens the heart, then calls it sin. The longing to have the heavens torn open is not piety but desperation for an abuser to finally show his face, to stop hiding behind silence while the people rot into “unclean” bodies and shame-soaked rags. Even the comfort image—clay in the maker’s hands—lands like dread: if we are only what you shape, then our ruin is your fingerprint.\n\nMark takes that dread and turns it into a discipline. The master leaves, delegates power, and the house becomes a pressure cooker of surveillance. “Watch” is not serene vigilance; it’s insomnia as obedience, desire trained into anxiety. The lord’s return is erotic and terrifying precisely because it is unpredictable: midnight, cockcrow, morning—any moment can become judgment, any lapse can be caught. The texts together sketch a psyche that cannot live without the absent master, yet cannot bear his presence; it calls him down to melt mountains and then admits it won’t survive what it asked for.",
+    "synthesis": "God’s apparent absence is a regime of delegated responsibility under judgment. The only sane posture is vigilant obedience that waits for a coming that can interrupt any hour.",
+    "gospel": [
+      {
+        "text": "The parable is administrative before it is apocalyptic: a household ordered by assigned work. Eschatology is rendered as accountability within ordinary vocation.",
+        "lines": [
+          2
+        ]
+      },
+      {
+        "text": "The uncertainty of arrival is not randomization but a test of constancy. The sequence of night-to-morning implies that vigilance is measured across fatigue, not in moments of religious intensity.",
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The text frames God’s uniqueness not as abstract metaphysics but as asymmetry of knowledge: what is “prepared” is inaccessible to unaided sense, and waiting becomes the only fitting epistemology.",
+        "lines": [
+          5
+        ]
+      },
+      {
+        "text": "A paradox is installed: God “meets” the just, yet anger and sin dominate the encounter. Salvation is spoken as future while the habitus of sin is confessed as continuous, forcing grace to be the decisive variable.",
+        "lines": [
+          6
+        ]
+      },
+      {
+        "text": "Divine hiddenness is treated as judgment, not mere mystery. The community’s collapse is described as being handed over to its own iniquity—punishment as self-execution.",
+        "lines": [
+          8
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Patriarchs fail as witnesses; paternity is relocated to the divine name.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The petition dares to blame God for the drift, then begs reversal on inheritance-logic.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Violent theophany requested: heaven torn, creation liquefied.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Purity language weaponized against the self; righteousness demoted to waste.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Clay theology: agency conceded; responsibility not erased.",
+      "lines": [
+        9
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Ignorance of timing becomes a moral command, not an excuse.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Absence of the master is not absence of rule: delegated authority binds.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Time is quartered into watches; vigilance must survive ordinary cycles.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Sleep is not rest but exposure: the verdict arrives as surprise.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The imperative universalizes: no private exemptions, no elite timetable.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, at the beginning of Advent, kindle in your faithful the desire to go forth to meet Christ who is coming, accompanied by good works, so that, placed one day at his right hand, they may merit to possess the eternal kingdom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, as Advent begins, kindle in your faithful the desire to go out to meet Christ who is coming, accompanied by good works, so that, placed one day at his right hand, they may merit to possess the eternal kingdom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, as Advent begins, kindle in your faithful the desire to go out to meet Christ who is coming, accompanied by good works, so that, placed one day at his right hand, they may merit to possess the eternal kingdom. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, as Advent begins, kindle in your faithful the desire to go forth to meet Christ who is coming, accompanied by good works, so that, placed one day at his right hand, they may merit to possess the eternal kingdom. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, as we begin Advent, kindle in your faithful the desire to go forth to meet Christ who is coming, accompanied by good works, so that, placed one day at his right hand, they may merit to possess the eternal kingdom. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, as we begin Advent, kindle in your faithful the desire to go forth to meet Christ who is coming, accompanied by good works, so that, placed one day at his right hand, they may merit to possess the eternal kingdom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nAfter Second Vespers of Sunday or of solemnities that fall on Sunday:\n\nHumbly we ask you, Lord, that after celebrating this day the mysteries of the resurrection of your Son, we may rest without any fear in your peace, and tomorrow rise joyful to sing your praises once again. Through Jesus Christ our Lord. Amen.\n\nAfter Vespers of solemnities that do not fall on Sunday:\n\nVisit, Lord, this room; drive far from it the snares of the enemy; may your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "For thou art our father, and Abraham hath not known us, and Israel hath been ignorant of us: thou, O Lord, art our father, our redeemer, from everlasting is thy name.",
+        "Why hast thou made us to err, O Lord, from thy ways: why hast thou hardened our heart, that we should not fear thee? return for the sake of thy servants, the tribes of thy inheritance.",
+        "O that thou wouldst rend the heavens, and wouldst come down: the mountains would melt away at thy presence.",
+        "When thou shalt do wonderful things, we shall not bear them: thou didst come down, and at thy presence the mountains melted away.",
+        "From the beginning of the world they have not heard, nor perceived with the ears: the eye hath not seen, O God, besides thee, what things thou hast prepared for them that wait for thee.",
+        "Thou hast met him that rejoiceth, and doth justice: in thy ways they shall remember thee: behold thou art angry, and we have sinned: in them we have been always, and we shall be saved.",
+        "And we are all become as one unclean, and all our justices as the rag of a menstruous woman: and we have all fallen as a leaf, and our iniquities, like the wind, have taken us away.",
+        "There is none that calleth upon thy name: that riseth up, and taketh hold of thee: thou hast hid thy face from us, and hast crushed us in the hand of our iniquity.",
+        "And now, O Lord, thou art our father, and we are clay: and thou art our maker, and we all are the works of thy hands."
+      ],
+      "lineRefs": [
+        "63:16",
+        "63:17",
+        "64:1",
+        "64:3",
+        "64:4",
+        "64:5",
+        "64:6",
+        "64:7",
+        "64:8"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 63:16-17,64:1,3-8",
+      "reference": "Isaiah 63:16-17,64:1,3-8",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "Take ye heed, watch and pray. For ye know not when the time is.",
+        "Even as a man who, going into a far country, left his house and gave authority to his servants over every work and commanded the porter to watch.",
+        "Watch ye therefore (for you know not when the lord of the house cometh, at even, or at midnight, or at the cock crowing, or in the morning):",
+        "Lest coming on a sudden, he find you sleeping.",
+        "And what I say to you, I say to all: Watch."
+      ],
+      "lineRefs": [
+        "33",
+        "34",
+        "35",
+        "36",
+        "37"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Mark 13:33-37",
+      "reference": "Mark 13:33-37",
+      "heading": "From the Gospel according to Mark",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "SUNDAY",
+        "name": "1st Sunday of Advent",
+        "key": "1stSundayOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/11/29.html",
+    "title": "Gospel and Word of the Day - 29 November 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/11/29.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-11-29"
+}
