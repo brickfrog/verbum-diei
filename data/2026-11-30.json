@@ -2,110 +2,102 @@
   "llm": {
     "calls": [
       {
-        "outputSha256": "bf112d4ccdc71c3aa8b5d8f0211580bb2a994ea9229512e93f1a6e063d9d7c6d",
-        "inputSha256": "4ec47769c9708e12f9686bd1cd8778a5ba56956bf6bde14068fe3ee596c21631",
+        "outputSha256": "d27962f9ced07ee5fa62e53d2bb5d49a09e0c632ecbb72de6533995126e0ef5e",
+        "inputSha256": "30dcb577b016eb6e507cbf54244bad3985ec761adc61eb49a3f9e1af8cc3b199",
         "model": "gpt-5.2",
         "name": "analysis"
       },
       {
-        "outputSha256": "1dcc5534475e5d4b7fbd3c6688b262534dde423efddd2de7c0b3f0be2588c3bc",
-        "inputSha256": "1d66bffc1a37be2cd358e537576d3699942136e0d1b1b5a1465b439596e9028d",
+        "outputSha256": "181199ba3b24b63f5f9a79880bc8447da7d01ee4fd246d8acfae281e2a5a62e6",
+        "inputSha256": "19c21896e02106962004a6bffe32005e6f1a05c1569ca128b82f94a4d701af41",
         "model": "gpt-5.2",
         "name": "heterodox_reading"
       },
       {
-        "outputSha256": "93e94772be8b7e3d5831f300af51bc64551cebc591e2cee28c9dfac96c122d83",
-        "inputSha256": "e1c37cab9daa82526273ccf08f1bad229da6c8fcedc6d1f49d52a4b916579b34",
+        "outputSha256": "c50ed2e18e59dadad45fd249d417f1f1200009404f436441f02fdf90098efaf2",
+        "inputSha256": "86885c9856faed18a254a8a5b05ca50e40c6c39a94d520dfbde5e03645a73e9c",
         "model": "gpt-5.2",
         "name": "semina_verbi"
       }
     ],
-    "generatedAt": "2026-11-30T09:51:42.904Z"
+    "generatedAt": "2026-11-30T13:39:37.007Z"
   },
   "commentary": {
-    "seminaVerbi": "Paul’s “mercy on whom I will” has a hard edge that reads like the Bhagavad Gita’s insistence on a cosmic order that precedes preference: action happens inside a frame you did not choose, and the ego’s claim to authorship is exposed. Speculatively, Jacob and Esau function like inner twins, rival strategies in one psyche, where “love” and “hate” name selection and rejection in the formation of a self, not sentiment.\n\nPharaoh’s hardening parallels the Greek tragic sense that character becomes fate: a person is “raised up” as the necessary antagonist through whom power shows itself, like Creon or Agamemnon made into the hinge of a story larger than their intentions. In Sufi poetry, the beloved’s caprice is not cruelty but the shattering of bargaining spirituality; the point is to end negotiation and produce surrender.\n\nThe fishermen dropping nets echoes Zen’s abrupt leaving of tools and names at the moment of awakening, and the Taoist motif of unlearning: the call interrupts competence and repurposes it without consulting the old identity. Speculatively, “fishers of men” resembles the bodhisattva turn in Mahayana, where one’s craft becomes a means of gathering others, not a ladder for oneself.\n\nLeaving father and boat has an ascetic resonance with the renouncer in Jain and Hindu traditions, where kinship is not despised but relativized by a stronger summons. Psychologically it reads as individuation: the vocation that requires breaking the inherited net of family expectation to enter a larger, riskier belonging.",
-    "excursus": "Paul’s God is not a moral teacher but a novelist of appetite and refusal. Before the twins can earn anything, the verdict drops: love here, hate there. The point is not fairness but authorship. Mercy is not a reward; it is a mood. Hardening is not punishment; it is usefulness. Pharaoh becomes a stage prop whose inner life is recruited to broadcast a Name. The dread is that your most intimate choices may be somebody else’s rhetoric.\n\nMatthew shows the same force in miniature, cleaned of theology and made bodily. The call hits working men mid-gesture, and they move as if their own desire has been spoken aloud by a stranger. “Immediately” is the tell: not deliberation, but compulsion that feels like relief. They abandon nets, then father, because the voice offers a harsher intimacy than family or trade. Election here is not comfort; it is seduction with a cost, the sudden discovery that what you thought was your life was only what you were doing until you were claimed.",
-    "synthesis": "God’s mercy is sovereign and unconditioned, and Christ’s call creates a new allegiance that overrides natural and economic bonds.",
+    "seminaVerbi": "Paul’s mouth-and-heart pairing lands close to the Vedic sense that spoken formula and inward assent must coincide for a word to be efficacious; not magic, but alignment. His chain—hearing, messenger, sending—resembles Buddhist lineages where transmission is authenticated by a teacher who was authorized, so trust can travel without collapsing into mere rumor. The “no Jew or Greek” universality has a Stoic cosmopolitan ring: one logos, one civic belonging, many local tongues.\n\nThe call by the sea reads like Zen’s sudden turning: an ordinary task becomes the hinge of a life when a voice names it differently. Leaving nets and father parallels the sannyasa break in Hindu traditions, a clean severing from role and kin to test whether identity can survive without its scaffolding. Speculation: “fishers of men” echoes Daoist images of catching without harming—taking by nonviolence—if the catch is not bodies but attention, drawn from dispersion into a single current.",
+    "excursus": "Paul makes salvation sound like an interior conviction, but he rigs it as a public act. The heart isn’t enough; the mouth must expose you. “Confess” is not a warm testimony, it’s self-incrimination, a chosen vulnerability. The promise “not be confounded” betrays the fear underneath: you will be shamed unless you speak first, unless you bind yourself to a Name that can be repeated back at you as accusation.\n\nThen the machinery appears. Belief is not spontaneous; it is engineered by voices, by being addressed, by a report that may or may not be trusted. The “beautiful feet” line is propaganda for the messenger, because the message itself keeps failing: “all do not obey.” Paul’s insistence that the sound has already gone “into all the earth” feels like overcompensation, the anxious claim of someone who needs the world to have heard so he can blame it for refusing.\n\nMatthew shows how this works in the body. Jesus doesn’t persuade; he interrupts. He converts labor into capture: nets that once fed a family become instruments for taking lives into a new economy. The seduction is in the immediacy—“immediately,” “forthwith”—as if desire for a different self has been waiting for permission. They leave not only tools but father, the old tether, the old story. The call is liberation that tastes like abandonment. The gospel of “peace” arrives as a clean cut, and the dread is that the cut is the point.",
+    "synthesis": "Salvation is mediated through a publicly proclaimed word that demands confession and effects a reordering of all prior loyalties. Christ’s call creates a new people by authorizing messengers and compelling immediate obedience.",
     "gospel": [
       {
-        "text": "Matthew stages the kingdom’s recruitment as a chain reaction: one call generates a new social body that displaces prior affiliations. The repeated net imagery binds the two scenes into one act, while the shift from shore to boat marks the call’s reach into settled work and inherited structure.",
+        "text": "The scene is ordinary labor interrupted by a sovereign summons. The call does not recruit from religious institutions but from work and family structures, and it does so in pairs—brothers—so that the new community is built by reassigning existing bonds. The shoreline becomes a threshold where livelihood is relativized and a new mission is instituted by command, not by application.",
         "lines": [
-          2,
+          1,
           4
         ]
       }
     ],
     "reading": [
       {
-        "text": "Paul builds a legal brief against the charge of divine injustice by relocating the forum: the question is not whether God meets a standard, but whether any standard stands over God. The sequence moves from patriarchal genealogy to Mosaic citation to imperial exemplar, widening the scope from household to nation to world, so that election is shown as the engine of history rather than a private preference.",
+        "text": "Paul answers the scandal of noncompliance by shifting from human receptivity to the objective spread of proclamation. Isaiah’s lament names resistance; the next move grounds faith in an external medium (“hearing”), and then insists that the message has already traversed the world. The argument protects the gospel from being judged by its acceptance rate: the word has been issued; accountability now lies with the hearer.",
         "lines": [
-          1,
-          5,
-          7,
-          9
+          8,
+          9,
+          10
         ]
       }
     ]
   },
   "marginalia": [
     {
-      "text": "Before birth, before deed: the case is argued in the subjunctive of history.",
+      "text": "Mouth and heart yoked; resurrection as the hinge of salvation.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Justice first, then salvation: interior assent precedes public exposure.",
       "lines": [
         2
       ],
       "readingKind": "first"
     },
     {
-      "text": "Election is framed as a voice, not a wage.",
-      "lines": [
-        3
-      ],
-      "readingKind": "first"
-    },
-    {
-      "text": "“Loved/hated”: covenantal polarity, not psychological mood.",
+      "text": "No ethnic gradient; one Lord, one economy of access—calling, not pedigree.",
       "lines": [
         4
       ],
       "readingKind": "first"
     },
     {
-      "text": "Mercy is self-referential: God cites God as warrant.",
+      "text": "A chain of impossibilities: no calling without belief, no belief without hearing, no hearing without an authorized voice.",
       "lines": [
         6
       ],
       "readingKind": "first"
     },
     {
-      "text": "Pharaoh as instrument: opposition drafted into liturgy of the Name.",
+      "text": "Feet praised, not eloquence: the gospel advances by embodied arrival.",
       "lines": [
-        8
+        7
       ],
       "readingKind": "first"
     },
     {
-      "text": "The gaze precedes the summons; vocation begins as being seen.",
-      "lines": [
-        1
-      ],
-      "readingKind": "gospel"
-    },
-    {
-      "text": "Metaphor of trade is not flattery; it is reassignment of violence and capture.",
+      "text": "Trade is not abolished but transposed: the net remains, the catch changes.",
       "lines": [
         2
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "“Immediately”: the narrative refuses deliberation as a virtue.",
+      "text": "“Immediately”: discipleship measured in severance, not deliberation.",
       "lines": [
         3
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Leaving “father” is the severing of an economy, not a tantrum.",
+      "text": "Leaving father included; vocation reorders kinship without negotiation.",
       "lines": [
         5
       ],
@@ -115,7 +107,7 @@
   "hoursOfPrayer": [
     {
       "source": "breviarium+openai",
-      "prayer": "Protect us, Lord, through the constant intercession of the apostle Saint Andrew, whom you chose to be a preacher and shepherd of your Church. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "prayer": "Protect us, Lord, by the constant intercession of the apostle Saint Andrew, whom you chose to be a preacher and shepherd of your Church. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 0,
       "label": "Matins",
@@ -163,7 +155,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Let us pray:\nGrant, Lord, to our weary bodies the rest they need, and make the seed of the kingdom that by our work we have sown today grow and spring up for the harvest of eternal life. Through Jesus Christ our Lord.",
+      "prayer": "Let us pray:\nGrant, Lord, to our weary bodies the rest they need, and make the seed of the kingdom that by our work we have sown today grow and come to fruition for the harvest of eternal life. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 21,
       "label": "Compline",
@@ -173,17 +165,19 @@
   "readings": [
     {
       "lines": [
-        "And not only she. But when Rebecca also had conceived at once of Isaac our father.",
-        "For when the children were not yet born, nor had done any good or evil (that the purpose of God according to election might stand):",
-        "Not of works, but of him that calleth, it was said to her: The elder shall serve the younger.",
-        "As it is written: Jacob I have loved: but Esau I have hated.",
-        "What shall we say then? Is there injustice with God? God forbid!",
-        "For he saith to Moses: I will have mercy on whom I will have mercy. And I will shew mercy to whom I will shew mercy.",
-        "So then it is not of him that willeth, nor of him that runneth, but of God that sheweth mercy.",
-        "For the scripture saith to Pharao: To this purpose have I raised thee, that I may shew my power in thee and that my name may be declared throughout all the earth.",
-        "Therefore he hath mercy on whom he will. And whom he will, he hardeneth."
+        "For if thou confess with thy mouth the Lord Jesus and believe in thy heart that God hath raised him up from the dead, thou shalt be saved.",
+        "For, with the heart, we believe unto justice: but, with the mouth, confession is made unto salvation.",
+        "For the scripture saith: Whosoever believeth in him shall not be confounded.",
+        "For there is no distinction of the Jew and the Greek: for the same is Lord over all, rich unto all that call upon him.",
+        "For whosoever shall call upon the name of the Lord shall be saved.",
+        "How then shall they call on him in whom they have not believed? Or how shall they believe him of whom they have not heard? And how shall they hear without a preacher?",
+        "And how shall they preach unless they be sent, as it is written: How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things?",
+        "But all do not obey the gospel. For Isaias saith: Lord, who hath believed our report?",
+        "Faith then cometh by hearing; and hearing by the word of Christ.",
+        "But I say: Have they not heard? Yes, verily: Their sound hath gone forth into all the earth: and their words unto the ends of the whole world."
       ],
       "lineRefs": [
+        "9",
         "10",
         "11",
         "12",
@@ -199,8 +193,8 @@
         "name": "Douay-Rheims 1899 American Edition",
         "id": "dra"
       },
-      "bibleApiReference": "Romans 9:10-18",
-      "reference": "Romans 9:10-18",
+      "bibleApiReference": "Romans 10:9-18",
+      "reference": "Romans 10:9-18",
       "heading": "A reading from the Letter of St. Paul to the Romans",
       "kind": "first"
     },
