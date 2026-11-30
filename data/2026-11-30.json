@@ -1,0 +1,257 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "bf112d4ccdc71c3aa8b5d8f0211580bb2a994ea9229512e93f1a6e063d9d7c6d",
+        "inputSha256": "4ec47769c9708e12f9686bd1cd8778a5ba56956bf6bde14068fe3ee596c21631",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "1dcc5534475e5d4b7fbd3c6688b262534dde423efddd2de7c0b3f0be2588c3bc",
+        "inputSha256": "1d66bffc1a37be2cd358e537576d3699942136e0d1b1b5a1465b439596e9028d",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "93e94772be8b7e3d5831f300af51bc64551cebc591e2cee28c9dfac96c122d83",
+        "inputSha256": "e1c37cab9daa82526273ccf08f1bad229da6c8fcedc6d1f49d52a4b916579b34",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-11-30T09:51:42.904Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Paul’s “mercy on whom I will” has a hard edge that reads like the Bhagavad Gita’s insistence on a cosmic order that precedes preference: action happens inside a frame you did not choose, and the ego’s claim to authorship is exposed. Speculatively, Jacob and Esau function like inner twins, rival strategies in one psyche, where “love” and “hate” name selection and rejection in the formation of a self, not sentiment.\n\nPharaoh’s hardening parallels the Greek tragic sense that character becomes fate: a person is “raised up” as the necessary antagonist through whom power shows itself, like Creon or Agamemnon made into the hinge of a story larger than their intentions. In Sufi poetry, the beloved’s caprice is not cruelty but the shattering of bargaining spirituality; the point is to end negotiation and produce surrender.\n\nThe fishermen dropping nets echoes Zen’s abrupt leaving of tools and names at the moment of awakening, and the Taoist motif of unlearning: the call interrupts competence and repurposes it without consulting the old identity. Speculatively, “fishers of men” resembles the bodhisattva turn in Mahayana, where one’s craft becomes a means of gathering others, not a ladder for oneself.\n\nLeaving father and boat has an ascetic resonance with the renouncer in Jain and Hindu traditions, where kinship is not despised but relativized by a stronger summons. Psychologically it reads as individuation: the vocation that requires breaking the inherited net of family expectation to enter a larger, riskier belonging.",
+    "excursus": "Paul’s God is not a moral teacher but a novelist of appetite and refusal. Before the twins can earn anything, the verdict drops: love here, hate there. The point is not fairness but authorship. Mercy is not a reward; it is a mood. Hardening is not punishment; it is usefulness. Pharaoh becomes a stage prop whose inner life is recruited to broadcast a Name. The dread is that your most intimate choices may be somebody else’s rhetoric.\n\nMatthew shows the same force in miniature, cleaned of theology and made bodily. The call hits working men mid-gesture, and they move as if their own desire has been spoken aloud by a stranger. “Immediately” is the tell: not deliberation, but compulsion that feels like relief. They abandon nets, then father, because the voice offers a harsher intimacy than family or trade. Election here is not comfort; it is seduction with a cost, the sudden discovery that what you thought was your life was only what you were doing until you were claimed.",
+    "synthesis": "God’s mercy is sovereign and unconditioned, and Christ’s call creates a new allegiance that overrides natural and economic bonds.",
+    "gospel": [
+      {
+        "text": "Matthew stages the kingdom’s recruitment as a chain reaction: one call generates a new social body that displaces prior affiliations. The repeated net imagery binds the two scenes into one act, while the shift from shore to boat marks the call’s reach into settled work and inherited structure.",
+        "lines": [
+          2,
+          4
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "Paul builds a legal brief against the charge of divine injustice by relocating the forum: the question is not whether God meets a standard, but whether any standard stands over God. The sequence moves from patriarchal genealogy to Mosaic citation to imperial exemplar, widening the scope from household to nation to world, so that election is shown as the engine of history rather than a private preference.",
+        "lines": [
+          1,
+          5,
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Before birth, before deed: the case is argued in the subjunctive of history.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Election is framed as a voice, not a wage.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "“Loved/hated”: covenantal polarity, not psychological mood.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Mercy is self-referential: God cites God as warrant.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Pharaoh as instrument: opposition drafted into liturgy of the Name.",
+      "lines": [
+        8
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The gaze precedes the summons; vocation begins as being seen.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Metaphor of trade is not flattery; it is reassignment of violence and capture.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "“Immediately”: the narrative refuses deliberation as a virtue.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Leaving “father” is the severing of an economy, not a tantrum.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Protect us, Lord, through the constant intercession of the apostle Saint Andrew, whom you chose to be a preacher and shepherd of your Church. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord our God, to remain watchful for the coming of your Son, so that when he comes and knocks at the door he may find us keeping vigil in prayer and singing his praise. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Protect us, Lord, by the constant intercession of the apostle Saint Andrew, whom you chose to be a preacher and shepherd of your Church. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Protect us, Lord, through the constant intercession of the apostle Saint Andrew, whom you chose to be a preacher and shepherd of your Church. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Protect us, Lord, by the constant intercession of the apostle Saint Andrew, whom you chose to be a preacher and shepherd of your Church. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord our God, to remain watchful for the coming of your Son, so that when he comes and knocks at the door he may find us keeping vigil in prayer and singing his praise. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nGrant, Lord, to our weary bodies the rest they need, and make the seed of the kingdom that by our work we have sown today grow and spring up for the harvest of eternal life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And not only she. But when Rebecca also had conceived at once of Isaac our father.",
+        "For when the children were not yet born, nor had done any good or evil (that the purpose of God according to election might stand):",
+        "Not of works, but of him that calleth, it was said to her: The elder shall serve the younger.",
+        "As it is written: Jacob I have loved: but Esau I have hated.",
+        "What shall we say then? Is there injustice with God? God forbid!",
+        "For he saith to Moses: I will have mercy on whom I will have mercy. And I will shew mercy to whom I will shew mercy.",
+        "So then it is not of him that willeth, nor of him that runneth, but of God that sheweth mercy.",
+        "For the scripture saith to Pharao: To this purpose have I raised thee, that I may shew my power in thee and that my name may be declared throughout all the earth.",
+        "Therefore he hath mercy on whom he will. And whom he will, he hardeneth."
+      ],
+      "lineRefs": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Romans 9:10-18",
+      "reference": "Romans 9:10-18",
+      "heading": "A reading from the Letter of St. Paul to the Romans",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And Jesus walking by the sea of Galilee, saw two brethren, Simon who is called Peter, and Andrew his brother, casting a net into the sea (for they were fishers).",
+        "And he saith to them: Come ye after me, and I will make you to be fishers of men.",
+        "And they immediately leaving their nets, followed him.",
+        "And going on from thence, he saw other two brethren, James the son of Zebedee, and John his brother, in a ship with Zebedee their father, mending their nets: and he called them.",
+        "And they forthwith left their nets and father, and followed him."
+      ],
+      "lineRefs": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 4:18-22",
+      "reference": "Matthew 4:18-22",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "WHITE",
+        "source": "g",
+        "rank": "FEAST",
+        "name": "Saint Andrew the Apostle",
+        "key": "saintAndrewTheApostle"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/11/30.html",
+    "title": "Gospel and Word of the Day - 30 November 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/11/30.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-11-30"
+}
