@@ -1,0 +1,256 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "c2a9552420f3a7f213074a2f1cbfda2d0344a84a9afe9c837825670e86bb5d83",
+        "inputSha256": "c653f6c4ba635b81d4925564ff2b81fe832118bb11019aad0a118a195360d82f",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "1c7d3d37efebb6621c1611766509d18e8c7dec4460a13e2354af35efa6cc194e",
+        "inputSha256": "6667b0398a5408daf4dbd3ac7409f5de03cfc8e67f9cc363626c149877143b23",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "88c231951ebab28b39c4ebccd9287747be936a4d892b2bd4f3ff3594909bdf37",
+        "inputSha256": "469a01c5ef58e886f8c6b7cc26d60e41ebf2256f5902d73c10345e9f2ac25d01",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-01T17:22:30.417Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s shoot from a cut stump reads like the archetype of renewal after collapse: the psyche’s regrowth from what looked dead, with “spirit” naming integrated capacities rather than pious mood. The child leading predators is the image of innocence as ordering principle, not naivete: a small, unarmored attention that pacifies the feral drives by naming them and giving them a place.\n\nThat animal concord has a close cousin in Hindu and Jain ahimsa, where nonviolence is not sentiment but a re-patterning of desire so the strong no longer need to feed on the weak. It also brushes Taoism’s wu-wei, where the least forceful center quietly reorients the whole field; speculation: the “holy mountain” functions like the Taoist valley, a symbolic terrain where aggression loses its reason.\n\nLuke’s “hidden from the wise, revealed to little ones” matches Zen’s suspicion of cleverness: the intellect’s grip can be the very veil, while beginner’s mind receives what analysis can’t seize. The Father–Son mutual knowing resembles Sufi ma‘rifa, an intimate recognition beyond concepts; speculation: the “revelation” is less information than a contagion of perception, transmitted by presence rather than argument.\n\nThe “rod of his mouth” and lethal breath echo the Indian notion of mantra-shakti and the Vedic idea that speech can make and unmake worlds, as well as the Stoic logos that orders reality through reasoned utterance. In each, language is not decoration but force: a disciplined word that cuts through predation by telling the truth so cleanly that the old violence can’t survive it.",
+    "excursus": "Isaiah’s “peace” is not softness; it’s the aftermath of a new predator. The shoot from Jesse arrives with a mouth that is a weapon, a voice that kills. The idyll of wolves and lambs reads like forced disarmament, nature pacified by fear, violence sublimated into choreography. The child leading the beasts is not innocence crowned; it’s power made cute, domination wearing the face of vulnerability. Even the baby at the asp’s hole feels less like safety than like numbness, a world so saturated with one knowledge that danger becomes unthinkable, or unnameable.\n\nLuke sharpens the same logic into psychology: revelation is not offered to the competent but withheld from them. The “wise and prudent” are not corrected; they are shut out. The little ones receive because they cannot contest the gift, cannot audit it, cannot see the strings. Desire runs through the last line—prophets and kings wanted this sight—and the text answers with a closed circle: only the Son decides who gets to know. The blessedness is real, but it’s the bliss of being chosen by a secrecy that could just as easily pass you by.",
+    "synthesis": "God’s kingdom arrives by the Spirit through the Davidic Messiah, whose just rule re-orders creation. Knowledge of the Father is given only through the Son’s sovereign revelation, and that gift constitutes the blessed.",
+    "gospel": [
+      {
+        "text": "Jesus’ joy frames the passage as doxology, not mere instruction: the Father’s concealment and disclosure are treated as righteous governance. The contrast with “prophets and kings” establishes a historical asymmetry—privilege is not earned by office or insight but granted in time; the disciples stand at an eschatological hinge.",
+        "lines": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "The text defines revelation as intra-Trinitarian commerce extended outward: “delivered” indicates authority and possession, and “knoweth” is relational recognition. The Son’s prerogative to reveal makes discipleship dependence explicit; theology here is reception, not discovery.",
+        "lines": [
+          2
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The portrait is not primarily ethical but pneumatic: the ruler is constituted by the Spirit’s plenitude, and his justice is described as an interior fastening (“girdle”), implying stability rather than improvisation. The refusal to judge by sensory data signals a court whose criterion is not empiricism but divine discernment; the poor and meek become the test case of true rule.",
+        "lines": [
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "text": "Peace is argued as epistemic before it is zoological: the non-violence of the “holy mountain” is grounded in a world saturated with the knowledge of the Lord. The child-at-risk imagery (asp, basilisk) makes the claim maximal: reconciliation reaches the places where death is most ordinary, because the environment itself has been re-ordered by knowing God.",
+        "lines": [
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Dynasty reduced to a stump; messiah as regrowth, not replacement.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Judgment by speech: mouth as rod, breath as execution.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Predation suspended; nature’s hierarchy unmade under a child’s governance.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Ensign and sepulchre: public rallying point and public death held together.",
+      "lines": [
+        10
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Revelation is selective; ignorance can be a divine gift.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Knowledge of God is gated by the Son’s will; access is personal, not procedural.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Beatitude relocates blessedness to perception—seeing as participation.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us in our helplessness with your love; may the presence of your Son, now near at hand, renew us and free us from falling again into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us in our helplessness with your love; may the presence of your Son, now near at hand, renew us and free us from falling back into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us in our helplessness with your love; may the presence of your Son, now near at hand, renew us and free us from falling again into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nLight up our night, Lord, and grant us peaceful rest; may we rise tomorrow in your name and be able to behold, in health and joy, the dawning of the new day. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And there shall come forth a rod out of the root of Jesse, and a flower shall rise up out of his root.",
+        "And the spirit of the Lord shall rest upon him: the spirit of wisdom, and of understanding, the spirit of counsel, and of fortitude, the spirit of knowledge, and of godliness.",
+        "And he shall be filled with the spirit of the fear of the Lord, He shall not judge according to the sight of the eyes, nor reprove according to the hearing of the ears.",
+        "But he shall judge the poor with justice, and shall reprove with equity the meek of the earth: and he shall strike the earth with the rod of his mouth, and with the breath of his lips he shall slay the wicked.",
+        "And justice shall be the girdle of his loins: and faith the girdle of his reins.",
+        "The wolf shall dwell with the lamb: and the leopard shall lie down with the kid: the calf and the lion, and the sheep shall abide together, and a little child shall lead them.",
+        "The calf and the bear shall feed: their young ones shall rest together: and the lion shall eat straw like the ox.",
+        "And the sucking child shall play on other hole of the asp: and the weaned child shall thrust his hand into the den of the basilisk.",
+        "They shall not hurt, nor shall they kill in all my holy mountain, for the earth is filled with the knowledge of the Lord, as the covering waters of the sea.",
+        "In that day the root of Jesse, who standeth for an ensign of the people, him the Gentiles shall beseech, and his sepulchre shall be glorious."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 11:1-10",
+      "reference": "Isaiah 11:1-10",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "In that same hour, he rejoiced in the Holy Ghost and said: I confess to thee, O Father, Lord of heaven and earth, because thou hast hidden these things from the wise and prudent and hast revealed them to little ones. Yea, Father, for so it hath seemed good in thy sight.",
+        "All things are delivered to me by my Father. And no one knoweth who the Son is, but the Father: and who the Father is, but the Son and to whom the Son will reveal him.",
+        "And turning to his disciples, he said: Blessed are the eyes that see the things which you see.",
+        "For I say to you that many prophets and kings have desired to see the things that you see and have not seen them; and to hear the things that you hear and have not heard them."
+      ],
+      "lineRefs": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Luke 10:21-24",
+      "reference": "Luke 10:21-24",
+      "heading": "From the Gospel according to Luke",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "FERIA",
+        "name": "Tuesday of the 1st week of Advent",
+        "key": "tuesdayOfThe1stWeekOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/01.html",
+    "title": "Gospel and Word of the Day - 1 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/01.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-01"
+}
