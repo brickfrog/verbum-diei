@@ -2,48 +2,42 @@
   "llm": {
     "calls": [
       {
-        "outputSha256": "c2a9552420f3a7f213074a2f1cbfda2d0344a84a9afe9c837825670e86bb5d83",
+        "outputSha256": "4a6cba0e11ebb509941f8124595f301b54e170ed1272497334a3e1bc5e02891b",
         "inputSha256": "c653f6c4ba635b81d4925564ff2b81fe832118bb11019aad0a118a195360d82f",
         "model": "gpt-5.2",
         "name": "analysis"
       },
       {
-        "outputSha256": "1c7d3d37efebb6621c1611766509d18e8c7dec4460a13e2354af35efa6cc194e",
+        "outputSha256": "3d96dcf1c8fcd296b0a36580ca32e55076f61ff6792c46741a20c1db73937855",
         "inputSha256": "6667b0398a5408daf4dbd3ac7409f5de03cfc8e67f9cc363626c149877143b23",
         "model": "gpt-5.2",
         "name": "heterodox_reading"
       },
       {
-        "outputSha256": "88c231951ebab28b39c4ebccd9287747be936a4d892b2bd4f3ff3594909bdf37",
+        "outputSha256": "5041c5f54c4598b43455bb56a4dc5725aee350f4c0880e3a59654e6f8093961f",
         "inputSha256": "469a01c5ef58e886f8c6b7cc26d60e41ebf2256f5902d73c10345e9f2ac25d01",
         "model": "gpt-5.2",
         "name": "semina_verbi"
       }
     ],
-    "generatedAt": "2026-12-01T17:22:30.417Z"
+    "generatedAt": "2026-12-01T17:25:01.101Z"
   },
   "commentary": {
-    "seminaVerbi": "Isaiah’s shoot from a cut stump reads like the archetype of renewal after collapse: the psyche’s regrowth from what looked dead, with “spirit” naming integrated capacities rather than pious mood. The child leading predators is the image of innocence as ordering principle, not naivete: a small, unarmored attention that pacifies the feral drives by naming them and giving them a place.\n\nThat animal concord has a close cousin in Hindu and Jain ahimsa, where nonviolence is not sentiment but a re-patterning of desire so the strong no longer need to feed on the weak. It also brushes Taoism’s wu-wei, where the least forceful center quietly reorients the whole field; speculation: the “holy mountain” functions like the Taoist valley, a symbolic terrain where aggression loses its reason.\n\nLuke’s “hidden from the wise, revealed to little ones” matches Zen’s suspicion of cleverness: the intellect’s grip can be the very veil, while beginner’s mind receives what analysis can’t seize. The Father–Son mutual knowing resembles Sufi ma‘rifa, an intimate recognition beyond concepts; speculation: the “revelation” is less information than a contagion of perception, transmitted by presence rather than argument.\n\nThe “rod of his mouth” and lethal breath echo the Indian notion of mantra-shakti and the Vedic idea that speech can make and unmake worlds, as well as the Stoic logos that orders reality through reasoned utterance. In each, language is not decoration but force: a disciplined word that cuts through predation by telling the truth so cleanly that the old violence can’t survive it.",
-    "excursus": "Isaiah’s “peace” is not softness; it’s the aftermath of a new predator. The shoot from Jesse arrives with a mouth that is a weapon, a voice that kills. The idyll of wolves and lambs reads like forced disarmament, nature pacified by fear, violence sublimated into choreography. The child leading the beasts is not innocence crowned; it’s power made cute, domination wearing the face of vulnerability. Even the baby at the asp’s hole feels less like safety than like numbness, a world so saturated with one knowledge that danger becomes unthinkable, or unnameable.\n\nLuke sharpens the same logic into psychology: revelation is not offered to the competent but withheld from them. The “wise and prudent” are not corrected; they are shut out. The little ones receive because they cannot contest the gift, cannot audit it, cannot see the strings. Desire runs through the last line—prophets and kings wanted this sight—and the text answers with a closed circle: only the Son decides who gets to know. The blessedness is real, but it’s the bliss of being chosen by a secrecy that could just as easily pass you by.",
-    "synthesis": "God’s kingdom arrives by the Spirit through the Davidic Messiah, whose just rule re-orders creation. Knowledge of the Father is given only through the Son’s sovereign revelation, and that gift constitutes the blessed.",
+    "seminaVerbi": "Isaiah’s peaceable menagerie reads like a psyche reconciled: predator and prey as split drives brought into one field by a new center of gravity. That “little child” is the unarmored self that can walk among instincts without being possessed by them; innocence here is not ignorance but integration, the end of compulsive violence because perception has been re-trained.\n\nThe “rod of his mouth” imagines speech as moral force: a word that doesn’t flatter power but reorders reality by naming it truly. Justice worn like a belt suggests character as a practiced restraint, not a mood; the strong are bound to the weak by an inner discipline.\n\nLuke’s “little ones” are not the simple-minded but the unprotected: those without the prestige-armor that filters experience into self-justification. Hiddenness becomes psychological mercy; some knowledge would only be weaponized by the prudent. Revelation is intimacy, not information: knowing as being known, a relational disclosure that can’t be seized by technique.\n\nSemina Verbi: the wolf and lamb motif parallels the Daoist ideal of returning to the uncarved block, where contention dissolves when grasping relaxes; speculation, but the tone of non-coercive harmony is close. The child who leads recalls Zen’s beginner’s mind, where clarity arrives through unpretentious attention rather than mastery. The “word that strikes” has an analog in the Hindu notion of śabda as transformative sound, and in Sufi dhikr as speech that remakes the heart; speculation, but both treat utterance as an interior power that tames the beasts within.",
+    "excursus": "Isaiah sells a pastoral hallucination, but the machinery underneath is domination. The “rod” rises from a dead stump, not as comfort but as a new instrument: a mouth that becomes a weapon, breath that kills. Peace arrives as enforced stillness. The predator lies down because the world has been trained to freeze.\n\nThe child leading the animals isn’t innocence; it’s the fantasy of control without guilt. A little hand in the basilisk’s den is the dream that danger can be touched and not retaliate, that the nervous system can be rewired so fear is obsolete. “Knowledge” floods the earth like seawater: not gentle instruction, but saturation, drowning alternatives.\n\nLuke sharpens it into an elitism disguised as humility. The “little ones” are not morally superior; they’re simply the ones who can be impressed, the ones who don’t resist the story. The wise are “hidden from” because they notice the cost. Jesus rejoices in a closed circuit of revelation: the Son knows the Father, the Father knows the Son, and everyone else gets access only by permission.\n\nDesire is the engine here. Prophets and kings wanted this view, this intimacy with power, and missed it. The text taunts that hunger, then offers a consolation prize: you, the small, the uncredentialed, are allowed to see—so long as you accept the peace that comes with a rod behind it.",
+    "synthesis": "God establishes his kingdom by Spirit-endowed judgment that remakes creation’s order and by a revelation economy in which the Son grants the Father to the lowly. Peace and knowledge are inseparable effects of this reign.",
     "gospel": [
       {
-        "text": "Jesus’ joy frames the passage as doxology, not mere instruction: the Father’s concealment and disclosure are treated as righteous governance. The contrast with “prophets and kings” establishes a historical asymmetry—privilege is not earned by office or insight but granted in time; the disciples stand at an eschatological hinge.",
+        "text": "Beatitude is assigned to perception: seeing and hearing are treated as eschatological privileges, not neutral faculties. The disciples occupy a historical hinge where desire of prophets and kings is answered, implying that earlier revelation was structurally incomplete by design.",
         "lines": [
-          1,
+          3,
           4
-        ]
-      },
-      {
-        "text": "The text defines revelation as intra-Trinitarian commerce extended outward: “delivered” indicates authority and possession, and “knoweth” is relational recognition. The Son’s prerogative to reveal makes discipleship dependence explicit; theology here is reception, not discovery.",
-        "lines": [
-          2
         ]
       }
     ],
     "reading": [
       {
-        "text": "The portrait is not primarily ethical but pneumatic: the ruler is constituted by the Spirit’s plenitude, and his justice is described as an interior fastening (“girdle”), implying stability rather than improvisation. The refusal to judge by sensory data signals a court whose criterion is not empiricism but divine discernment; the poor and meek become the test case of true rule.",
+        "text": "The passage builds a ruler by enumerating the Spirit’s operations, then constrains his epistemology: he refuses the ordinary evidences that stabilize human courts. The result is a regime where justice is not technique but an attribute worn—an embodied constancy rather than a policy.",
         "lines": [
           2,
           3,
@@ -51,10 +45,9 @@
         ]
       },
       {
-        "text": "Peace is argued as epistemic before it is zoological: the non-violence of the “holy mountain” is grounded in a world saturated with the knowledge of the Lord. The child-at-risk imagery (asp, basilisk) makes the claim maximal: reconciliation reaches the places where death is most ordinary, because the environment itself has been re-ordered by knowing God.",
+        "text": "The peace imagery is not sentimental; it is cosmic jurisprudence. Non-harm on the holy mountain is grounded in a new saturation of divine knowledge, as if cognition itself becomes the environment in which violence cannot breathe.",
         "lines": [
           7,
-          8,
           9
         ]
       }
@@ -62,51 +55,51 @@
   },
   "marginalia": [
     {
-      "text": "Dynasty reduced to a stump; messiah as regrowth, not replacement.",
+      "text": "Dynasty reduced to a stump; messiah as regrowth, not takeover.",
       "lines": [
         1
       ],
       "readingKind": "first"
     },
     {
-      "text": "Judgment by speech: mouth as rod, breath as execution.",
+      "text": "Mouth becomes scepter; speech executes. Judgment is verbal violence.",
       "lines": [
         4
       ],
       "readingKind": "first"
     },
     {
-      "text": "Predation suspended; nature’s hierarchy unmade under a child’s governance.",
+      "text": "Predation suspended; creation’s hierarchy unmade under a child’s governance.",
       "lines": [
         6
       ],
       "readingKind": "first"
     },
     {
-      "text": "Ensign and sepulchre: public rallying point and public death held together.",
+      "text": "The nursery invades the venom’s home; fear is reversed, not merely removed.",
+      "lines": [
+        8
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Banner and tomb: public rallying point ends in burial; glory passes through death.",
       "lines": [
         10
       ],
       "readingKind": "first"
     },
     {
-      "text": "Revelation is selective; ignorance can be a divine gift.",
+      "text": "Revelation is a concealment strategy; God’s pedagogy humiliates competence.",
       "lines": [
         1
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Knowledge of God is gated by the Son’s will; access is personal, not procedural.",
+      "text": "Knowledge is gated by persons, not proofs; the Son controls access to the Father.",
       "lines": [
         2
-      ],
-      "readingKind": "gospel"
-    },
-    {
-      "text": "Beatitude relocates blessedness to perception—seeing as participation.",
-      "lines": [
-        3
       ],
       "readingKind": "gospel"
     }
@@ -122,7 +115,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Lord our God, graciously receive our supplications and help us in our helplessness with your love; may the presence of your Son, now near at hand, renew us and free us from falling back into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 6,
       "label": "Lauds",
@@ -130,7 +123,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back into the old bondage of sin. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 9,
       "label": "Terce",
@@ -138,7 +131,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and set us free from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 12,
       "label": "Sext",
@@ -154,7 +147,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Lord our God, graciously receive our supplications and help us in our helplessness with your love; may the presence of your Son, now near at hand, renew us and free us from falling again into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "prayer": "Lord our God, graciously receive our supplications and help us in our helplessness with your love; may the presence of your Son, now near at hand, renew us and free us from falling back into the old bondage of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 18,
       "label": "Vespers",
@@ -162,7 +155,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Let us pray:\n\nLight up our night, Lord, and grant us peaceful rest; may we rise tomorrow in your name and be able to behold, in health and joy, the dawning of the new day. Through Jesus Christ our Lord.",
+      "prayer": "Let us pray:\n\nLight up our night, Lord, and grant us a peaceful rest; may we rise tomorrow in your name and, in health and joy, behold the dawning of the new day. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 21,
       "label": "Compline",
