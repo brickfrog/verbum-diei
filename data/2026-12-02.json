@@ -1,0 +1,265 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "4dabe463163a4d32c40490ee568c6ec2c84572fff375f6e85652ab0ff71e012a",
+        "inputSha256": "92f2954888319341a1962931154919752622843dd822088ddb59f5ccba8a97b4",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "29496de1947ad147fb3e2aa18cb917e33668b52b134d081d9bd23b34052e4b16",
+        "inputSha256": "a86471dd470db0cdad1485b1ba45c06232fc6068e17a1aa6994e13fbf823afde",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "606650b5cf5ecc8d498388144b5a5a70f09d4835bd19c67b25558a049362c53d",
+        "inputSha256": "ab472a2ffe718158ca6d5fcea79ffae46635ba8c2ed122c83715beb6d45980f4",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-02T14:19:09.134Z"
+  },
+  "commentary": {
+    "seminaVerbi": "The mountain-feast where death is unmade has a close cousin in the Vedic soma rite: a drink that is more than drink, a shared elixir that leans toward immortality. Speculation: Isaiah’s “wine purified from the lees” feels like a psychological image of desire clarified, the intoxicant stripped of its dregs.\n\nThe “web” over all nations resembles Māyā in Advaita Vedānta and the Buddhist net of delusion: a covering that is not merely ignorance but an active weaving that holds bodies and minds to fear. Speculation: the tearing of the veil reads like a sudden cognitive unbinding, the kind Zen calls kenshō, where the world is the same and yet the spell is broken.\n\nThe wiping of tears echoes Avalokiteśvara’s vow in Mahāyāna to hear the cries of the world; compassion is not sentiment but a force that reorganizes reality around the vulnerable. In Matthew, the feeding is that same compassion taking material form, akin to the Sikh langar where no one is sent away fasting and hierarchy is dissolved at the floor-level meal.\n\nThe surplus fragments parallel the baraka motif in Sufi accounts: blessing that increases by being given away. Speculation: the “seven” suggests a psyche moving toward wholeness, a Jungian completeness where lack is met not by hoarding but by distribution, and the crowd’s healing and eating become one integrated restoration.",
+    "excursus": "Isaiah’s banquet is not comfort food; it’s conquest dressed as hospitality. The marrow and clarified wine read like the body’s own richness, an obscene abundance staged on a mountain that also serves as an altar. The “web” over the nations is not merely sorrow; it is the shared spell that keeps everyone obedient to the same story. To tear it is to unmake the world’s common sense. Tears are wiped away the way blood is wiped away after the work is done.\n\nThen the hymn turns sharp: salvation is the satisfaction of people who have waited to be proven right. Joy arrives with a bootprint. Moab crushed like straw is the price tag on the feast, the reminder that someone must be made into chaff so others can taste fullness without guilt.\n\nMatthew stages the same mountain logic in miniature. The sick are “cast down” at his feet like offerings, and healing becomes a spectacle that binds the crowd tighter to the healer. Three days without food is not an accident; it’s a fast that manufactures need, a controlled deprivation that makes devotion feel like hunger.\n\nThe miracle is less multiplication than dependence. The disciples’ scarcity panic is part of the rite; their hands become the only channel. Everyone eats, everyone is filled, and what remains is carefully gathered—nothing wasted, nothing left outside the system. The fragments are the true sign: even surplus must be counted, controlled, and carried. The mountain feeds you, and in feeding you it claims you.",
+    "synthesis": "God’s reign is disclosed as a mountain-kingdom where death and disgrace are abolished and a gathered people are fed by ordered gift. The Messiah’s compassion is sovereign action that creates a healed, praising, and provisioned assembly.",
+    "gospel": [
+      {
+        "text": "The crowd’s praise names “the God of Israel,” framing the healings as covenantal disclosure rather than generic wonder; the miracles function as identification.",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "text": "Compassion is narrated as governance: Jesus refuses to dismiss a gathered people into vulnerability, so provision becomes part of his rule over the assembly.",
+        "lines": [
+          4
+        ]
+      },
+      {
+        "text": "The question about loaves elicits inventory, then seating: the multitude is organized into a receiving body, implying that gift requires a formed order.",
+        "lines": [
+          6,
+          7
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The oracle moves from provision to abolition: death is not managed but overthrown, and the public world is reconstituted by removing shame as a political fact.",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "text": "The community’s response is not discovery but recognition—waiting is treated as a mode of knowledge, and salvation as the vindication of that posture.",
+        "lines": [
+          4
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Eschatology served as cuisine: marrow, clarified wine—excess as sign.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Salvation as unbinding: covenantal veil becomes a strangling knot, then cut.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The same mountain hosts feast and threshing; mercy has a boot.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "He sits on the mountain: enthronement without court, authority without spectacle.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "They are “cast” at his feet—human bodies treated like petitions.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Desert arithmetic: scarcity voiced as objection, not as prayer.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Thanksgiving precedes multiplication; order is liturgical before it is logistical.",
+      "lines": [
+        8
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Fragments counted: abundance leaves evidence, not just satisfaction.",
+      "lines": [
+        9
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and he himself may serve us at the eternal banquet. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and he himself may serve us at the eternal banquet. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord Jesus Christ, you are meek and humble of heart and you offer those who come to you a yoke that is easy and a burden that is light; deign, then, to accept the desires and the deeds of the day we have now ended. May we rest during the night, so that, with body and spirit renewed, we may persevere steadfastly in your service. You who live and reign for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And the Lord of hosts shall make unto all people in this mountain, a feast of fat things, a feast of wine, of fat things full of marrow, of wine purified from the lees.",
+        "And he shall destroy in this mountain the face of the bond with which all people were tied, and the web that he began over all nations.",
+        "He shall cast death down headlong for ever: and the Lord God shall wipe away tears from every face, and the reproach of his people he shall take away from off the whole earth: for the Lord hath spoken it.",
+        "And they shall say in that day: Lo, this is our God, we have waited for him, and he will save us: this is the Lord, we have patiently waited for him, we shall rejoice and be joyful in his salvation.",
+        "For the hand of the Lord shall rest in this mountain: and Moab shall be trodden down under him, as straw is broken in pieces with the wain."
+      ],
+      "lineRefs": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 25:6-10",
+      "reference": "Isaiah 25:6-10",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And when Jesus had passed away from thence, he came nigh the sea of Galilee: and going up into a mountain, he sat there.",
+        "And there came to him great multitudes, having with them the dumb, the blind, the lame, the maimed, and many others: and they cast them down at his feet, and he healed them:",
+        "So that the multitudes marvelled seeing the dumb speak, the lame walk, the blind see: and they glorified the God of Israel.",
+        "And Jesus called together his disciples, and said: I have compassion on the multitudes, because they continue with me now three days, and have not what to eat, and I will not send them away fasting, lest they faint in the way.",
+        "And the disciples say unto him: Whence then should we have so many loaves in the desert, as to fill so great a multitude?",
+        "And Jesus said to them: How many loaves have you? But they said: Seven, and a few little fishes.",
+        "And he commanded the multitude to sit down upon the ground.",
+        "And taking the seven loaves and the fishes, and giving thanks, he brake, and gave to his disciples, and the disciples gave to the people.",
+        "And they did all eat, and had their fill. And they took up seven baskets full, of what remained of the fragments."
+      ],
+      "lineRefs": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 15:29-37",
+      "reference": "Matthew 15:29-37",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "FERIA",
+        "name": "Wednesday of the 1st week of Advent",
+        "key": "wednesdayOfThe1stWeekOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/02.html",
+    "title": "Gospel and Word of the Day - 2 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/02.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-02"
+}
