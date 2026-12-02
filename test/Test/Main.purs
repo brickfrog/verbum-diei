@@ -13,7 +13,7 @@ import Effect.Aff (Aff, attempt, bracket, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Class.Console (log)
 import Effect.Exception (error)
-import Main (emptyCommentary, fetchReadings, selectFeedItem, writeOutputs)
+import Main (alreadyPublished, emptyCommentary, fetchReadings, scheduledOutput, selectFeedItem, writeOutputs)
 import Node.FS.Sync as FS
 import VerbumDiei.Fs (readTextFile)
 import VerbumDiei.Bible (fetchBibleReading)
@@ -39,6 +39,46 @@ main = do
                ] \page -> do
             html <- liftEffect $ readTextFile (dir <> page.path)
             assertEqual page.path true (contains (Pattern ("<title>Verbum Diei · " <> page.date <> "</title>")) html)
+
+    test "only an ordinary scheduled run can preserve a published edition" do
+      let output = Just "step-output"
+      let scheduled = Just "schedule"
+      assertEqual "scheduled" output (scheduledOutput scheduled output Nothing [])
+      assertEqual "manual" Nothing (scheduledOutput (Just "workflow_dispatch") output Nothing [])
+      assertEqual "date" Nothing (scheduledOutput scheduled output (Just "2026-12-01") [])
+      assertEqual "correction" Nothing (scheduledOutput scheduled output Nothing [ { from: "John 1:1", to: "John 1:2" } ])
+      assertEqual "missing output" Nothing (scheduledOutput scheduled Nothing Nothing [])
+
+    test "preserves a complete matching edition and retries a changed or incomplete edition" do
+      let item =
+            { date: "2026-12-01", guid: "test-source", title: "", pubDate: "", descriptionHtml: "", readings: [] }
+      let reading =
+            { kind: "gospel", heading: "", reference: "John 1:1", bibleApiReference: "John 1:1"
+            , translation: { id: "test", name: "", note: "" }, lineRefs: [ "1" ], lines: [ "verse" ]
+            }
+      let commentary = emptyCommentary { synthesis = "summary", excursus = "reading", seminaVerbi = "seeds" }
+      let calls = [ "analysis", "heterodox_reading", "semina_verbi" ] <#>
+            \name -> { name, model: "example", inputSha256: "input", outputSha256: "output" }
+      let artifact =
+            { date: item.date, source: { guid: item.guid, title: "", itemUrl: "", rssUrl: "" }
+            , observances: { meta: { season: "", cycle: "", psalterWeek: "" }, celebrations: [] }
+            , readings: [ reading ], hoursOfPrayer: [], marginalia: [], commentary
+            , llm: { generatedAt: "", calls }
+            }
+      bracket (liftEffect $ FS.mkdtemp "test-published-")
+        (\dir -> liftEffect $ FS.rm' dir { recursive: true, force: true, maxRetries: 0, retryDelay: 0 }) \dir -> do
+          assertEqual "missing edition" false =<< liftEffect (alreadyPublished dir item [ reading ])
+          liftEffect $ writeOutputs dir artifact
+          assertEqual "matches" true =<< liftEffect (alreadyPublished dir item [ reading ])
+          assertEqual "changed verse" false =<< liftEffect (alreadyPublished dir item [ reading { lines = [ "corrected verse" ] } ])
+          assertEqual "changed source" false =<< liftEffect (alreadyPublished dir (item { guid = "different" }) [ reading ])
+          liftEffect $ writeOutputs dir (artifact { llm = artifact.llm { calls = Array.take 2 calls } })
+          assertEqual "missing call" false =<< liftEffect (alreadyPublished dir item [ reading ])
+          liftEffect $ writeOutputs dir (artifact { commentary = commentary { excursus = "" } })
+          assertEqual "empty commentary" false =<< liftEffect (alreadyPublished dir item [ reading ])
+          liftEffect $ writeOutputs dir artifact
+          liftEffect $ FS.unlink (dir <> "/d/" <> item.date <> "/index.html")
+          assertEqual "missing page" false =<< liftEffect (alreadyPublished dir item [ reading ])
 
     test "rejects a publish target without a usable date or readings" do
       let item = { date: "2026-11-27", guid: "sample", title: "", pubDate: "", descriptionHtml: "", readings: [] }

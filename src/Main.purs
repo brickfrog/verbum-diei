@@ -20,12 +20,12 @@ import Effect (Effect)
 import Effect.Aff (Aff, attempt, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Class.Console (log)
-import Effect.Exception (error, message)
+import Effect.Exception (error, message, try)
 import Node.Process as Process
 import VerbumDiei.Artifact (Artifact, Commentary, HourEntry, Reading, ReadingKind, decodeStoredArtifact, defaultHoursOfPrayer, encodeArtifact, firstReadingKind, gospelKind)
 import VerbumDiei.Bible (fetchBibleReading)
 import VerbumDiei.Breviarium (OfficeOption, OfficePayload, getOfficePayload)
-import VerbumDiei.Fs (ensureDir, readDir, readTextFile, writeTextFile)
+import VerbumDiei.Fs (appendTextFile, ensureDir, readDir, readTextFile, writeTextFile)
 import VerbumDiei.Http (fetchText)
 import VerbumDiei.Json (stringifyPretty)
 import VerbumDiei.Observances (getObservances)
@@ -63,6 +63,49 @@ run = do
       Right it -> pure it
 
     readings <- fetchReadings overrides item
+    event <- liftEffect $ Process.lookupEnv "GITHUB_EVENT_NAME"
+    output <- liftEffect $ Process.lookupEnv "GITHUB_OUTPUT"
+    skip <- case scheduledOutput event output targetDate overrides of
+      Nothing -> pure false
+      Just path -> liftEffect do
+        published <- alreadyPublished ".published" item readings
+        when published $ appendTextFile path "skipped=true\n"
+        pure published
+    if skip then log ("Preserving complete published edition for " <> item.date <> ".")
+    else generateEdition item readings
+
+-- Only the scheduled workflow may skip publication; explicit corrections
+-- and ordinary local or manual workflow runs always regenerate.
+scheduledOutput :: Maybe String -> Maybe String -> Maybe String -> Array Override -> Maybe String
+scheduledOutput event output targetDate overrides
+  | event == Just "schedule" && targetDate == Nothing && Array.null overrides =
+      output >>= \path -> if trim path == "" then Nothing else Just path
+  | otherwise = Nothing
+
+alreadyPublished :: String -> FeedItem -> Array Reading -> Effect Boolean
+alreadyPublished directory item readings = do
+  files <- try do
+    raw <- readTextFile (directory <> "/data/" <> item.date <> ".json")
+    html <- readTextFile (directory <> "/d/" <> item.date <> "/index.html")
+    pure { raw, html }
+  pure case files of
+    Right { raw, html } | String.contains (Pattern ("<title>Verbum Diei · " <> item.date <> "</title>")) html ->
+      case decodeStoredArtifact raw of
+        Right artifact ->
+          artifact.date == item.date
+            && artifact.source.guid == item.guid
+            && artifact.readings == readings
+            && not (Array.null readings)
+            && trim artifact.commentary.synthesis /= ""
+            && trim artifact.commentary.excursus /= ""
+            && trim artifact.commentary.seminaVerbi /= ""
+            && Array.all (\name -> Array.any (\call -> call.name == name && call.outputSha256 /= "") artifact.llm.calls)
+                [ "analysis", "heterodox_reading", "semina_verbi" ]
+        Left _ -> false
+    _ -> false
+
+generateEdition :: FeedItem -> Array Reading -> Aff Unit
+generateEdition item readings = do
     observances <- liftEffect $ getObservances item.date
 
     generatedAt <- liftEffect nowIso

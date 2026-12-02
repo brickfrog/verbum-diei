@@ -1,5 +1,6 @@
 module VerbumDiei.Fs
-  ( ensureDir
+  ( appendTextFile
+  , ensureDir
   , readDir
   , readTextFile
   , writeTextFile
@@ -25,3 +26,7 @@ readTextFile = FS.readTextFile UTF8
 writeTextFile :: String -> String -> Effect Unit
 writeTextFile path contents =
   FS.writeTextFile UTF8 path contents
+
+appendTextFile :: String -> String -> Effect Unit
+appendTextFile path contents =
+  FS.appendTextFile UTF8 path contents

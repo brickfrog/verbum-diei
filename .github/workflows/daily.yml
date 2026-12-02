@@ -67,6 +67,7 @@ jobs:
           rsync -a .published/data/ public/data/
 
       - name: Generate
+        id: generate
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           VERBUM_OPENAI_MODEL: ${{ vars.VERBUM_OPENAI_MODEL }}
@@ -78,6 +79,7 @@ jobs:
           bun run generate
 
       - name: Publish to gh-pages
+        if: steps.generate.outputs.skipped != 'true'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
