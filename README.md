@@ -50,3 +50,18 @@ Outputs:
 - Run the workflow once (`Actions` → `Daily generate` → `Run workflow`) to create/update the `gh-pages` branch.
 - Configure Pages to deploy from the `gh-pages` branch (root).
 - `.github/workflows/daily.yml` runs daily, generates the site, and publishes `public/` to `gh-pages` (keeping `master` free of generated artifacts).
+
+### Missing-only recovery
+
+The daily UTC cron is unchanged. A manual run with `date` and `missing_only`
+only builds that absent date. After taking the same publishing lock as cron
+and checking out `gh-pages`, it skips if any artifact for the date already
+exists. An ordinary manual run (the default) remains available for deliberate
+corrections and citation overrides.
+
+An independent morning check can request the same missing-only run by updating
+`.github/verbum-recovery-date` on `verbum-watchdog` to the exact feed date. That
+branch is a signal, not a source branch: the workflow builds `master`. The
+monitor should check the dated artifacts, in-flight runs, and the Vatican
+feed first. A date already requested on the signal branch is not retried
+automatically. Run `bash scripts/test-missing-edition.sh` to test the guard.
