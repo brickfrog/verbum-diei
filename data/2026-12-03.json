@@ -1,0 +1,272 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "a78de05ae475fc5b78681f1ca9712561af31481643781fb796f8f205cdcfb8b6",
+        "inputSha256": "87dc26de05f84c2827c77dddd688191b3e63dcbbb17c1d39a31b23491c4020aa",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "4eee24716ff8e3eb5560dffab8a75e2b7675ef19c4bea68e93a103f9fdb17c2f",
+        "inputSha256": "74c7cce19a879e10cd055a428f4c12d3edde2953b888ab1ef62fe2b5bddd64cd",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "ea305b20ffd17c00b9b2636aeadb2fccccac0576c06a76296ec9c76b3a185975",
+        "inputSha256": "dd45c74869142fcbc646b69f4d29f7267dd4256482226ff8be3fc01ad05152fe",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-03T12:58:48.747Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s gates that admit the truthful and Matthew’s rock that holds under weather both treat integrity as architecture: reality tests the soul the way storms test a building. This is close to Stoic prohairesis, where only what is chosen in accord with reason is unassailable, and to Epictetus’s image of being fortified from within. It also echoes the Bhagavad Gita’s insistence that devotion without enacted duty is self-deception, and the Tao Te Ching’s preference for what is low and yielding over the “high city” of pride that invites collapse. Speculation: the “feet of the poor” treading down the lofty resembles Buddhist reversals where humility and non-clinging outlast status, and Sufi futuwwa where sincerity is proved by conduct, not by proclamations.",
+    "excursus": "These passages are not consolations; they are fantasies of control dressed as piety. Isaiah sings a city into being—walls, bulwarks, gates—because the singer is afraid of what leaks in: doubt, hunger, the memory of being conquered. “Open ye the gates” sounds generous until you hear the condition: only the “just nation” may enter, only the ones who “keepeth the truth.” Peace is not a gift here; it is a reward for correct hoping, a narcotic earned by loyalty. The “old error” is declared dead the way an anxious mind declares a temptation dead: by naming it, by forcing it to stay buried.\n\nThen comes the real desire: humiliation of the high. The high city is dragged down to dust so the poor can step on it. This is not meekness; it is revenge made holy. The needy do not merely survive; they get the pleasure of treading. The text admits what polite religion hides: the oppressed crave not only justice but reversal, the sweet moment when the boot changes feet.\n\nMatthew sharpens the dread. “Lord, Lord” is the sound of someone trying to buy safety with intimacy, with the right address, the right fervor. It doesn’t work. The criterion is obedience, not affection. The storm parable isn’t about weather; it’s about exposure. Life will test what you built, and the test is violent, indifferent, humiliating. Rock and sand are not moral categories so much as psychic ones: the rock is submission to an external will, a structure you don’t get to redesign; the sand is self-invention, improvisation, charm.\n\nPut together, the readings confess a dark bargain. If you want peace and a city that stands, you must accept a gate that excludes, a God who topples rivals, and a life built on commands rather than desire. The cost of belonging is the death of “Lord, Lord”—the death of persuasion—and the reward is the right to watch someone else’s proud architecture collapse.",
+    "synthesis": "God admits and preserves only what is founded on obedience to his will; all rival heights and hollow professions are brought down and exposed.",
+    "gospel": [
+      {
+        "text": "Matthew sets a criterion of belonging that bypasses religious performance: the decisive distinction is not between insiders and outsiders but between practitioners and spectators. The teaching makes discipleship measurable—will enacted—rather than merely professed.",
+        "lines": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "text": "The parable treats crisis as an eschatological audit: weather functions as the impartial examiner of what was built. The difference between rock and sand is not aesthetic but ontological—what can bear reality when it arrives.",
+        "lines": [
+          2,
+          3,
+          5
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "Isaiah frames salvation as civic order: a song becomes a constitution, and the Lord is named as the enduring guarantor of stability. The passage relocates security from geopolitics to divine permanence, making worship the public logic of the city.",
+        "lines": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "The oracle’s politics run downward: God’s action reverses the social gradient, transferring agency to those normally trampled. Judgment is depicted as a reallocation of space—who gets to stand where—rather than mere private recompense.",
+        "lines": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Strength is a city, yet its true architecture is “a saviour”: person as fortification.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Gates open to a moral category (“just nation”), not an ethnicity; truth is the passport.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Peace is doubled, as if to seal it; it is credited to hope, not to arms.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Vertical pride meets vertical judgment: “high” is answered by “lay low…to the dust.”",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The poor inherit demolition rights; the last word is a footstep.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Liturgical address (“Lord, Lord”) is exposed as noise; entry is keyed to obedience.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Hearing is insufficient; wisdom is construction—words translated into load-bearing acts.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The storm is not punishment but proof; foundations are revealed under pressure.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Same materials, different ground: the failure is not ignorance but refusal to do.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "“Great” fall: collapse has a public magnitude; sand does not fail quietly.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, you willed that many nations should come to the knowledge of your name through the preaching of Saint Francis Xavier; pour into us his generous zeal for the spread of the faith, and grant that your Church may find her joy in evangelizing all peoples. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, you willed that many nations should come to the knowledge of your name through the preaching of Saint Francis Xavier; instill in us his generous zeal for the spread of the faith, and grant that your Church may find her joy in evangelizing all peoples. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power, Lord, and come to our help with your might; may your love and your forgiveness hasten the salvation that our sins delay. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power, Lord, and come to our aid with your might; may your love and your forgiveness hasten the salvation that our sins delay. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power, Lord, and come to help us with your might; may your love and your forgiveness hasten the salvation that our sins delay. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, you willed that many nations should come to the knowledge of your name through the preaching of Saint Francis Xavier; instill in us his generous zeal for the spread of the faith, and grant that your Church may find her joy in evangelizing all peoples. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord our God, grant us a restful sleep that restores our strength, now worn down by the day’s work; so that, strengthened by your help, we may always serve you with our whole body and spirit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "In that day shall this canticle be sung in the land of Juda. Sion the city of our strength a saviour, a wall and a bulwark shall be set therein.",
+        "Open ye the gates, and let the just nation, that keepeth the truth, enter in.",
+        "The old error is passed away: thou wilt keep peace: peace, because we have hoped in thee.",
+        "You have hoped in the Lord for evermore, in the Lord God mighty for ever.",
+        "For he shall bring down them that dwell on high, the high city he shall lay low. He shall bring it down even to the ground, he shall pull it down even to the dust.",
+        "The foot shall tread it down, the feet of the poor, the steps of the needy."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 26:1-6",
+      "reference": "Isaiah 26:1-6",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "Not every one that saith to me, Lord, Lord, shall enter into the kingdom of heaven: but he that doth the will of my Father who is in heaven, he shall enter into the kingdom of heaven.",
+        "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock,",
+        "And the rain fell, and the floods came, and the winds blew, and they beat upon that house, and it fell not, for it was founded on a rock.",
+        "And every one that heareth these my words and doth them not, shall be like a foolish man that built his house upon the sand,",
+        "And the rain fell, and the floods came, and the winds blew, and they beat upon that house, and it fell, and great was the fall thereof."
+      ],
+      "lineRefs": [
+        "21",
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 7:21,24-27",
+      "reference": "Matthew 7:21,24-27",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "WHITE",
+        "source": "g",
+        "rank": "MEMORIAL",
+        "name": "Saint Francis Xavier, Priest",
+        "key": "saintFrancisXavierPriest"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/03.html",
+    "title": "Gospel and Word of the Day - 3 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/03.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-03"
+}
