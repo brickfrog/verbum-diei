@@ -1,0 +1,264 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "2ba00dd3fdafefabf5c7650b0418630f24293e3a312b87f0cb9530b292b15b7a",
+        "inputSha256": "6058587858da12a56f2c2021e4756bea9337df09ea9c23cd610f182a4b086d66",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "38432390ed4f6e715766556ce1d06887ddb5c91afc6f1f09fd5973c22e1f774f",
+        "inputSha256": "bf324c9b7d4f88ed0cdf80a8794f260b0c4977e27673fbd60cd2410348d74577",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "84550d81c0cc4be7f26648bcb1207b47e399c47d285052c952a201f4a1e115f3",
+        "inputSha256": "f67838d11d2f4f18701645dad8c3f3972485ce76116efc4d3165d1525b165b9c",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-04T02:00:18.057Z"
+  },
+  "commentary": {
+    "seminaVerbi": "The deaf hearing “the book” and the blind seeing reads like psyche rethreading itself: perception returns when the inner censor collapses. That maps, speculatively, onto Plato’s anamnesis, where learning is recollection, and onto Zen’s kenshō, where what changes is not the world but the faculty that meets it.\n\nThe downfall of the scorner and the ones “watching for iniquity” resembles the unmasking of the superego’s petty prosecutors. In Buddhist terms, it echoes the kleshas losing their jurisdiction; in Stoic terms, the tyrant is the false judgment, and its fall is the return of assent to what is.\n\n“Meek” and “poor” gaining joy suggests a reversal where deprivation becomes a kind of uncluttered attention. That has cousins in the Daoist praise of the uncarved block and in Sufi faqr, poverty as radical receptivity.\n\nThe two blind men insisting on mercy, then disobeying the command to silence, feels like a conflict between interior transformation and social contagion. Speculatively, it parallels the Eleusinian logic of secrecy strained by ecstasy, and the yogic idea that siddhi should be concealed because it distorts the self—yet the healed psyche wants witness, because recognition completes the repair.",
+    "excursus": "Isaiah promises perception like a weather change: landscape flips, the deaf hear “the book,” the blind see, the meek get joy. But the mood is not comfort; it is exposure. The ones “cut off” are not monsters, just technicians of speech who “made men sin by word” and rigged the gate so the reprover is shamed. Salvation arrives as a purge of language. The dread is that your inner life has been coached by scorners, and the cure is not gentleness but a forced clarity.\n\nMatthew stages that clarity as desire. Two blind men chase Jesus with a title, “Son of David,” the old political dream. He drags them indoors, away from the crowd, and makes belief a condition, like consent and like a test. He touches their eyes, opens them, then demands secrecy. That command is the tell: the miracle isn’t a public proof; it’s an intimate violence that can’t survive publicity without turning into propaganda.\n\nThey disobey immediately, because sight is not neutral. To see is to want the world to reorganize around what you’ve seen. Their new vision produces noise, not silence. The text’s tension is that healing doesn’t make people obedient; it makes them contagious. God’s name is “sanctified” not by decorum but by the irrepressible leak of desire into speech—the very medium Isaiah says can damn you.",
+    "synthesis": "God reverses the order of perception and status: the afflicted are made capable of hearing, seeing, and sanctifying, while the manipulators of speech and judgment are cut down. Christ’s healings are messianic signs granted through faith yet governed by his authority, not by public demand.",
+    "gospel": [
+      {
+        "text": "Matthew stages a messianic confession (“Son of David”) that is tested by a direct question and followed by a gag order. The narrative tension is deliberate: recognition is granted, but control of the sign is asserted. The miracle is not offered as spectacle; it is a credential that Jesus regulates, even when the recipients refuse regulation.",
+        "lines": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The passage moves from sensory repair to social reordering: joy and rejoicing are assigned to the meek and poor, while sanctification is framed as a generational public act (“children… in the midst”). The endpoint is not merely comfort but a reconstituted community where understanding and law are learned by those formerly misaligned—error and murmuring are treated as correctable conditions, not permanent identities.",
+        "lines": [
+          3,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Lebanon demoted; Carmel promoted. Geography as verdict.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Book precedes sight: revelation is the instrument, not the reward.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Power collapses in three names: victor, scorner, watcher. Predation has offices.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Sin engineered by speech; justice sabotaged at the gate. Language becomes a trap.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Redemption of Abraham invoked as legal precedent for Jacob’s face.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "They name him before they see him: “Son of David” as a liturgical claim.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "He relocates the miracle indoors; faith is interrogated, not assumed.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Faith is treated as measure, not merit: the scale of reception.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Opened eyes, closed mouth. The command cuts against publicity.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Disobedience becomes evangelism; the healed cannot keep the secret.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power and come, Lord; may your saving arm deliver us from the dangers that threaten us because of our sins. You who live and reign with the Father in the unity of the Holy Spirit, God, for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power and come, Lord; may your saving arm deliver us from the dangers that threaten us because of our sins. You who live and reign with the Father in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power and come, Lord; may your saving arm deliver us from the dangers that threaten us because of our sins. You who live and reign for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power and come, Lord; may your saving arm deliver us from the dangers that threaten us because of our sins. You who live and reign for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power and come, Lord; may your saving arm deliver us from the dangers that threaten us because of our sins. You who live and reign for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Stir up your power and come, Lord; may your saving arm deliver us from the dangers that threaten us because of our sins. You who live and reign with the Father in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord, almighty God, since by our rest we are going to imitate your Son who rested in the tomb, we ask you that, when we rise tomorrow, we may also imitate him by rising to a new life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "Is it not yet a very little while, and Libanus shall be turned into charmel, and charmel shall be esteemed as a forest?",
+        "And in that day the deaf shall hear the words of the book, and out of darkness and obscurity the eyes of the blind shall see.",
+        "And the meek shall increase their joy in the Lord, and the poor men shall rejoice in the Holy One of Israel.",
+        "For he that did prevail hath failed, the scorner is consumed, and they are all cut off that watched for iniquity:",
+        "That made men sin by word, and supplanted him that reproved them in the gate, and declined in vain from the just.",
+        "Therefore thus saith the Lord to the house of Jacob, he that redeemed Abraham: Jacob shall not now be confounded, neither shall his countenance now be ashamed:",
+        "But when he shall see his children, the work of my hands in the midst of him sanctifying my name, and they shall sanctify the Holy One of Jacob, and shall glorify the God of Israel:",
+        "And they that erred in spirit, shall know understanding, and they that murmured, shall learn the law."
+      ],
+      "lineRefs": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 29:17-24",
+      "reference": "Isaiah 29:17-24",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And as Jesus passed from thence, there followed him two blind men crying out and saying, Have mercy on us, O Son of David.",
+        "And when he was come to the house, the blind men came to him. And Jesus saith to them, Do you believe, that I can do this unto you? They say to him, Yea, Lord.",
+        "Then he touched their eyes, saying, According to your faith, be it done unto you.",
+        "And their eyes were opened, and Jesus strictly charged them, saying, See that no man know this.",
+        "But they going out, spread his fame abroad in all that country."
+      ],
+      "lineRefs": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 9:27-31",
+      "reference": "Matthew 9:27-31",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [
+          "DOCTOR_OF_THE_CHURCH"
+        ],
+        "color": "PURPLE",
+        "source": "g",
+        "rank": "OPT_MEMORIAL",
+        "name": "Saint John Damascene, Priest and Doctor",
+        "key": "saintJohnDamascenePriestAndDoctor"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/04.html",
+    "title": "Gospel and Word of the Day - 4 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/04.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-04"
+}
