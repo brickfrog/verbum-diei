@@ -1,0 +1,275 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "3a59ddeb64ba6a3f3e64e5def680cf162f91fe1b88b5f811cd3084630f1a73c4",
+        "inputSha256": "3e4a07d5125395f06831df9d2e754100bd782fa4e4f9e7fbf29794b65c91bffb",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "44f5d9294be90b0882a8a553fb781daa22b00b41ba3ea369621d4fc2f5f5406f",
+        "inputSha256": "211eba3c16956ac01eed3b20e46b1e8f6af9636a9d8d169365d642ed76324c79",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "3188f62f840e45d815fb5ab4fbf9701fe7c6f19dc9ca6d8a1181d6e217f36624",
+        "inputSha256": "b5d49d3bd57e7f6f869352d26affa807c2f224ee22093efcb9fc403da0f2a82d",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-05T09:01:47.725Z"
+  },
+  "commentary": {
+    "seminaVerbi": "The voice “behind thy back” that corrects the next step has the texture of the daimonion in Socrates: not a doctrine, a restraint, an interior check that keeps the soul from a wrong turn. Speculation: the “teacher” who no longer flees reads like the stable presence of the guru in the Upanishadic line, when instruction stops being intermittent and becomes an abiding witness.\n\nThe sevenfold light and the binding of a wound echo Zoroastrian frashokereti, a world made lucid and mended, not merely consoled. The rivers on high places resemble the Pure Land image of waters that appear where they should not, a landscape re-patterned by compassion.\n\nThe compassion for sheep without a shepherd and the sending of workers parallels the bodhisattva vow in Mahayana: seeing mass distress, one multiplies hands and medicine rather than retreating into private purity. The power over “unclean spirits” sits close to shamanic extraction rites in Siberian and Amazonian traditions, where illness is treated as an invasive agency; speculation: the text psychologizes this as the restoration of agency and coherence.\n\nForgiveness coupled to walking mirrors yogic and Buddhist karma-work where insight must somatize: the mind’s release proves itself in the body’s freedom. The crowd’s fear and praise resemble the Daoist sense that true de is uncanny—virtue as a force that startles because it rearranges what seemed fixed.",
+    "excursus": "Isaiah’s comfort is not tenderness; it is surveillance that finally stops pretending to be absent. The “teacher” returns and will not flee, and the voice comes from behind your back, the worst angle for freedom. “This is the way” is not an invitation but a narrowing, a corridor with walls called right and left. Even the promised abundance tastes like rationing: spare bread, short water, just enough to keep you obedient and alive.\n\nThen the landscape turns hallucinatory with reward: rivers on every high hill, sun sevenfold. But it arrives “in the day of the slaughter of many, when the tower shall fall.” The brightness is powered by collapse. Healing is bound to spectacle; the wound is bound up only after the world has been made to bleed loudly enough.\n\nMatthew intensifies the same desire. Compassion looks like hunger for a harvest: people are “distressed” and “lying,” and the answer is workers, not rest. Authority multiplies by delegation; power over bodies and spirits is handed out like tools. The miracle is staged as proof, and the crowd’s fear is the honest response: not gratitude, but dread at “such power to men.” Forgiveness and healing become indistinguishable technologies, and the bed you carried becomes evidence you now belong to the system that lifted you.\n\nBoth texts offer rescue that feels like being claimed. The shepherd arrives, and the sheep stop wandering, not because they are safe, but because they are finally watched, directed, and made useful.",
+    "synthesis": "God’s mercy is exercised as rule: he heals by judging, guides by commanding, and extends his authority through commissioned men. The kingdom’s compassion is not mere feeling but delegated power that binds wounds and remits sins.",
+    "gospel": [
+      {
+        "text": "Jesus’ circuit of teaching-preaching-healing establishes a comprehensive claim over Israel’s life: mind, allegiance, and flesh. The command to pray for laborers is not piety-padding; it is the hinge between his solitary ministry and an institutional expansion.",
+        "lines": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "The inserted dispute about forgiving sins versus making the paralytic walk frames healing as a public verification of invisible authority. The miracle is an argument: bodily restoration functions as evidence that the Son of Man’s jurisdiction reaches guilt itself.",
+        "lines": [
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The oracle ties restoration to ordinary economies: seed, rain, bread, fodder. Salvation is not abstracted from agriculture; it reorders production and appetite, making even animal feed a sign of peace.",
+        "lines": [
+          4,
+          5
+        ]
+      },
+      {
+        "text": "The passage refuses a clean separation between consolation and catastrophe. The same Lord who answers the cry also times rivers and light to a “day” marked by collapse; healing is presented as a post-judgment reconstruction, not a sentimental reversal.",
+        "lines": [
+          1,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Tears are not denied; they are terminated by reply. Mercy is keyed to sound: “voice of thy cry.”",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Austere provision—“spare bread,” “short water”—yet the real famine is instruction; the Teacher’s presence is the surplus.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Guidance comes from behind: the unseen director. Freedom is narrowed to a single path; deviation is the real danger.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Water on heights, but only “in the day of the slaughter.” Fertility is scheduled by judgment; the tower’s fall irrigates.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Cosmic overexposure—moon like sun, sun sevenfold—paired with medicine: light as bandage, radiance as suturing.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Compassion is triggered by posture: “distressed,” “lying.” The problem is not wolves but leaderlessness.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Abundance is not the issue; staffing is. The kingdom advances by workers, not spectators.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Delegated authority: power over spirits and bodies. The mission is not advice but jurisdiction.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Fear and praise converge when power is seen to be transferable—God’s force lodged in men.",
+      "lines": [
+        9
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who to deliver mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who to deliver mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who to free mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who to free mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who to free mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth with eager hearts to meet your Son, do not allow the cares of this world to hinder us; guide us to him with divine wisdom, that we may share fully in his life. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nAfter First Vespers of Sunday or of solemnities that coincide with Sunday:\n\nKeep us, Lord, through this night, and grant that tomorrow, as the new day dawns, the celebration of Sunday may fill us with the joy of the resurrection of your Son. Who lives and reigns for ever and ever. Amen.\n\nAfter Vespers of solemnities that do not coincide with Sunday:\n\nVisit, Lord, this room; drive far from it the snares of the enemy. Let your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shall hear, he will answer thee.",
+        "And the Lord will give you spare bread, and short water: and will not cause thy teacher to flee away from thee any more, and thy eyes shall see thy teacher.",
+        "And thy ears shall hear the word of one admonishing thee behind thy back: This is the way, walk ye in it: and go not aside neither to the right hand, nor to the left.",
+        "And rain shall be given to thy seed, wheresoever thou shalt sow in the land: and the bread of the corn of the land shall be most plentiful, and fat. The lamb in that day shall feed at large in thy possession:",
+        "And thy oxen, and the ass colts that till the ground, shall eat mingled provender as it was winnowed in the floor.",
+        "And there shall be upon every high mountain, and upon every elevated hill rivers of running waters in the day of the slaughter of many, when the tower shall fall.",
+        "And the light of the moon shall be as the light of the sun, and the light of the sun shall be sevenfold, as the light of seven days: in the day when the Lord shall bind up the wound of his people, and shall heal the stroke of their wound."
+      ],
+      "lineRefs": [
+        "19",
+        "20",
+        "21",
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 30:19-21,23-26",
+      "reference": "Isaiah 30:19-21,23-26",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And Jesus went about all the cities and towns, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every disease, and every infirmity.",
+        "And seeing the multitudes, he had compassion on them: because they were distressed, and lying like sheep that have no shepherd.",
+        "Then he saith to his disciples, The harvest indeed is great, but the labourers are few.",
+        "Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.",
+        "And having called his twelve disciples together, he gave them power over unclean spirits, to cast them out, and to heal all manner of diseases, and all manner of infirmities.",
+        "Whether is easier, to say, Thy sins are forgiven thee: or to say, Arise, and walk?",
+        "But that you may know that the Son of man hath power on earth to forgive sins, (then said he to the man sick of the palsy,) Arise, take up thy bed, and go into thy house.",
+        "And he arose, and went into his house.",
+        "And the multitude seeing it, feared, and glorified God that gave such power to men."
+      ],
+      "lineRefs": [
+        "9:35",
+        "9:36",
+        "9:37",
+        "9:38",
+        "10:1",
+        "9:5",
+        "9:6",
+        "9:7",
+        "9:8"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 9:35–10:1,5,6-8",
+      "reference": "Matthew 9:35–10:1,5,6-8",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "FERIA",
+        "name": "Saturday of the 1st week of Advent",
+        "key": "saturdayOfThe1stWeekOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week I",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/05.html",
+    "title": "Gospel and Word of the Day - 5 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/05.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-05"
+}
