@@ -2,57 +2,58 @@
   "llm": {
     "calls": [
       {
-        "outputSha256": "3a59ddeb64ba6a3f3e64e5def680cf162f91fe1b88b5f811cd3084630f1a73c4",
-        "inputSha256": "3e4a07d5125395f06831df9d2e754100bd782fa4e4f9e7fbf29794b65c91bffb",
+        "outputSha256": "470163a62ef001d8de4981b0db040a045cbe0926b79b3afa51e9cd9a175082ed",
+        "inputSha256": "8d7ee012fa08dfff6324c0d43869e7d7968d38ace79b6b9b300a015842068e0f",
         "model": "gpt-5.2",
         "name": "analysis"
       },
       {
-        "outputSha256": "44f5d9294be90b0882a8a553fb781daa22b00b41ba3ea369621d4fc2f5f5406f",
-        "inputSha256": "211eba3c16956ac01eed3b20e46b1e8f6af9636a9d8d169365d642ed76324c79",
+        "outputSha256": "c5f45df0ffb93cfa4ecde403c8be94ae8345c57fe1397defc3f9d10969939def",
+        "inputSha256": "2f83bc7562d376dc23b2b77c0593ea71fa0f8d05122c470b0c012e6471e66728",
         "model": "gpt-5.2",
         "name": "heterodox_reading"
       },
       {
-        "outputSha256": "3188f62f840e45d815fb5ab4fbf9701fe7c6f19dc9ca6d8a1181d6e217f36624",
-        "inputSha256": "b5d49d3bd57e7f6f869352d26affa807c2f224ee22093efcb9fc403da0f2a82d",
+        "outputSha256": "ea16ea6d475f4c90f3344401d183cef6e59f0e849c88fba21862e4361efad24f",
+        "inputSha256": "6db61cf9e423d92f58523e21098aef56ec5163ae9361a647fb78adb49caa7433",
         "model": "gpt-5.2",
         "name": "semina_verbi"
       }
     ],
-    "generatedAt": "2026-12-05T09:01:47.725Z"
+    "generatedAt": "2026-12-05T13:34:34.705Z"
   },
   "commentary": {
-    "seminaVerbi": "The voice “behind thy back” that corrects the next step has the texture of the daimonion in Socrates: not a doctrine, a restraint, an interior check that keeps the soul from a wrong turn. Speculation: the “teacher” who no longer flees reads like the stable presence of the guru in the Upanishadic line, when instruction stops being intermittent and becomes an abiding witness.\n\nThe sevenfold light and the binding of a wound echo Zoroastrian frashokereti, a world made lucid and mended, not merely consoled. The rivers on high places resemble the Pure Land image of waters that appear where they should not, a landscape re-patterned by compassion.\n\nThe compassion for sheep without a shepherd and the sending of workers parallels the bodhisattva vow in Mahayana: seeing mass distress, one multiplies hands and medicine rather than retreating into private purity. The power over “unclean spirits” sits close to shamanic extraction rites in Siberian and Amazonian traditions, where illness is treated as an invasive agency; speculation: the text psychologizes this as the restoration of agency and coherence.\n\nForgiveness coupled to walking mirrors yogic and Buddhist karma-work where insight must somatize: the mind’s release proves itself in the body’s freedom. The crowd’s fear and praise resemble the Daoist sense that true de is uncanny—virtue as a force that startles because it rearranges what seemed fixed.",
-    "excursus": "Isaiah’s comfort is not tenderness; it is surveillance that finally stops pretending to be absent. The “teacher” returns and will not flee, and the voice comes from behind your back, the worst angle for freedom. “This is the way” is not an invitation but a narrowing, a corridor with walls called right and left. Even the promised abundance tastes like rationing: spare bread, short water, just enough to keep you obedient and alive.\n\nThen the landscape turns hallucinatory with reward: rivers on every high hill, sun sevenfold. But it arrives “in the day of the slaughter of many, when the tower shall fall.” The brightness is powered by collapse. Healing is bound to spectacle; the wound is bound up only after the world has been made to bleed loudly enough.\n\nMatthew intensifies the same desire. Compassion looks like hunger for a harvest: people are “distressed” and “lying,” and the answer is workers, not rest. Authority multiplies by delegation; power over bodies and spirits is handed out like tools. The miracle is staged as proof, and the crowd’s fear is the honest response: not gratitude, but dread at “such power to men.” Forgiveness and healing become indistinguishable technologies, and the bed you carried becomes evidence you now belong to the system that lifted you.\n\nBoth texts offer rescue that feels like being claimed. The shepherd arrives, and the sheep stop wandering, not because they are safe, but because they are finally watched, directed, and made useful.",
-    "synthesis": "God’s mercy is exercised as rule: he heals by judging, guides by commanding, and extends his authority through commissioned men. The kingdom’s compassion is not mere feeling but delegated power that binds wounds and remits sins.",
+    "seminaVerbi": "The “voice behind you” that corrects your drift reads like the daimonion of Socrates: not a lecture, a check on self-betrayal, an inner veto that keeps a life from sliding into convenient error. It also resembles the Upanishadic antaryamin, the “inner guide” felt as direction rather than doctrine. Speculation: the text is naming conscience as a living presence—experienced as other-than-me, yet intimate.\n\nThe compassion that turns a crowd into a harvest echoes the bodhisattva vow in Mahayana Buddhism: seeing beings as stranded and responding with skilled, practical mercy, not mere sentiment. The pairing of healing and instruction parallels Ayurveda’s and Tibetan medicine’s moral-psychic dimension of illness: cure as reintegration, not just repair.\n\n“Freely received, freely give” has a clear kinship with dana in Buddhism and seva in Sikhism: gift as discipline against possessiveness, service as the purification of power. The restriction to “lost sheep” can be read, psychologically, like the Zen insistence on beginning where you actually are: start with the nearest wound, the familiar language of need, before universalizing.\n\nThe imagery of rivers on high places and intensified light recalls Taoist inner alchemy’s talk of circulating waters and refining luminosity, and also Sufi descriptions of nur, light that expands as the heart is healed. Speculation: abundance here is not prosperity but perception—when the wound binds, the world brightens, and guidance becomes audible.",
+    "excursus": "Isaiah offers consolation that feels like captivity with better lighting. The promise begins by policing grief: you will not weep, because someone will answer fast enough to stop the crying. Even the “teacher” returns not as a liberator but as surveillance made intimate, a voice behind your back correcting every swerve. The abundance is lush and bodily—fat bread, animals feeding at large—yet it arrives in the same breath as “the day of the slaughter of many,” when towers fall and rivers run on every hill. Healing comes with a glare: the moon turned solar, the sun sevenfold, an exposure so total it borders on punishment. The wound is bound up, but the scar is kept in the open.\n\nMatthew sharpens the unease by turning compassion into recruitment. The crowds are helpless sheep, so the solution is not rest but labor: harvest, workers, deployment. Power is handed down—over spirits, disease, death—yet the mission is narrowed with a hard gate: not them, not those cities, only the lost sheep of Israel. Desire for wholeness becomes a territorial project. “Freely give” sounds pure until you notice what is being given is authority, and authority always wants a field, a boundary, and a voice behind you saying, This is the way.",
+    "synthesis": "God answers the cry of his wounded people by restoring right instruction and by authorizing messengers whose works publicly certify the nearness of his reign. The kingdom arrives as ordered mercy: guidance, judgment, and healing bound together under delegated authority.",
     "gospel": [
       {
-        "text": "Jesus’ circuit of teaching-preaching-healing establishes a comprehensive claim over Israel’s life: mind, allegiance, and flesh. The command to pray for laborers is not piety-padding; it is the hinge between his solitary ministry and an institutional expansion.",
+        "text": "Jesus’ circuit of teaching-preaching-healing culminates in a two-step strategy: petition (“pray…send forth”) and proclamation (“kingdom…at hand”). The kingdom is advanced by commissioned speech and enacted signs, not by mere sympathy.",
         "lines": [
           1,
-          4
+          4,
+          8
         ]
       },
       {
-        "text": "The inserted dispute about forgiving sins versus making the paralytic walk frames healing as a public verification of invisible authority. The miracle is an argument: bodily restoration functions as evidence that the Son of Man’s jurisdiction reaches guilt itself.",
+        "text": "The initial focus on Israel frames the works—healing, raising, cleansing, exorcism—as covenantal restoration before expansion. The miracles function as public evidence that the announced reign is operative, and that the messengers carry the King’s warrant.",
         "lines": [
-          6,
           7,
-          8
+          8,
+          9
         ]
       }
     ],
     "reading": [
       {
-        "text": "The oracle ties restoration to ordinary economies: seed, rain, bread, fodder. Salvation is not abstracted from agriculture; it reorders production and appetite, making even animal feed a sign of peace.",
+        "text": "The oracle ties restored communion with God to ordinary economies: sowing, rain, fodder, and animal strength. Renewal is not an escape from material order but its reordering—fertility becomes a sign that instruction has returned and the land is no longer under judgment.",
         "lines": [
           4,
           5
         ]
       },
       {
-        "text": "The passage refuses a clean separation between consolation and catastrophe. The same Lord who answers the cry also times rivers and light to a “day” marked by collapse; healing is presented as a post-judgment reconstruction, not a sentimental reversal.",
+        "text": "The passage holds together mercy and catastrophe: pity and answered prayer coexist with “tower” falling and “slaughter.” The healing promised is not denial of historical rupture; it is God’s act of reconstituting a people after their defenses fail.",
         "lines": [
           1,
           6,
@@ -63,63 +64,70 @@
   },
   "marginalia": [
     {
-      "text": "Tears are not denied; they are terminated by reply. Mercy is keyed to sound: “voice of thy cry.”",
+      "text": "Tears are answered, not explained; response replaces rationale.",
       "lines": [
         1
       ],
       "readingKind": "first"
     },
     {
-      "text": "Austere provision—“spare bread,” “short water”—yet the real famine is instruction; the Teacher’s presence is the surplus.",
+      "text": "Scarcity is pedagogy: “spare bread” with an un-fleeing teacher.",
       "lines": [
         2
       ],
       "readingKind": "first"
     },
     {
-      "text": "Guidance comes from behind: the unseen director. Freedom is narrowed to a single path; deviation is the real danger.",
+      "text": "Guidance comes from behind—command without spectacle; the narrow way is auditory.",
       "lines": [
         3
       ],
       "readingKind": "first"
     },
     {
-      "text": "Water on heights, but only “in the day of the slaughter.” Fertility is scheduled by judgment; the tower’s fall irrigates.",
+      "text": "Water on heights, but “in the day of slaughter”: consolation threaded through collapse.",
       "lines": [
         6
       ],
       "readingKind": "first"
     },
     {
-      "text": "Cosmic overexposure—moon like sun, sun sevenfold—paired with medicine: light as bandage, radiance as suturing.",
+      "text": "Sevenfold light after binding wounds: illumination is a consequence of healing, not its cause.",
       "lines": [
         7
       ],
       "readingKind": "first"
     },
     {
-      "text": "Compassion is triggered by posture: “distressed,” “lying.” The problem is not wolves but leaderlessness.",
+      "text": "Compassion is triggered by misrule: sheep imagery indicts absent shepherds.",
       "lines": [
         2
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Abundance is not the issue; staffing is. The kingdom advances by workers, not spectators.",
+      "text": "Harvest language turns pity into logistics: need becomes mission.",
       "lines": [
         3
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Delegated authority: power over spirits and bodies. The mission is not advice but jurisdiction.",
+      "text": "Authority is delegated, not admired: power over spirits and sickness is issued as equipment.",
       "lines": [
         5
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Fear and praise converge when power is seen to be transferable—God’s force lodged in men.",
+      "text": "A closed route at first: mission begins with borders and exclusions.",
+      "lines": [
+        6
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "“Freely” is the rule of exchange: gift forbids monetization.",
       "lines": [
         9
       ],
@@ -129,7 +137,7 @@
   "hoursOfPrayer": [
     {
       "source": "breviarium+openai",
-      "prayer": "Lord God, who to deliver mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "prayer": "Lord God, who to free mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 0,
       "label": "Matins",
@@ -137,7 +145,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Lord God, who to deliver mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+      "prayer": "Lord God, who to deliver mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 6,
       "label": "Lauds",
@@ -161,7 +169,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Lord God, who to free mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through Jesus Christ our Lord.",
+      "prayer": "Lord God, who to deliver mankind from the ancient slavery of sin sent your Son into this world, grant that we who devoutly await his coming may attain the grace of true freedom. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 15,
       "label": "Nones",
@@ -221,10 +229,10 @@
         "Then he saith to his disciples, The harvest indeed is great, but the labourers are few.",
         "Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.",
         "And having called his twelve disciples together, he gave them power over unclean spirits, to cast them out, and to heal all manner of diseases, and all manner of infirmities.",
-        "Whether is easier, to say, Thy sins are forgiven thee: or to say, Arise, and walk?",
-        "But that you may know that the Son of man hath power on earth to forgive sins, (then said he to the man sick of the palsy,) Arise, take up thy bed, and go into thy house.",
-        "And he arose, and went into his house.",
-        "And the multitude seeing it, feared, and glorified God that gave such power to men."
+        "These twelve Jesus sent: commanding them, saying: Go ye not into the way of the Gentiles, and into the city of the Samaritans enter ye not.",
+        "But go ye rather to the lost sheep of the house of Israel.",
+        "And going, preach, saying: The kingdom of heaven is at hand.",
+        "Heal the sick, raise the dead, cleanse the lepers, cast out devils: freely have you received, freely give."
       ],
       "lineRefs": [
         "9:35",
@@ -232,18 +240,18 @@
         "9:37",
         "9:38",
         "10:1",
-        "9:5",
-        "9:6",
-        "9:7",
-        "9:8"
+        "10:5",
+        "10:6",
+        "10:7",
+        "10:8"
       ],
       "translation": {
         "note": "Public Domain",
         "name": "Douay-Rheims 1899 American Edition",
         "id": "dra"
       },
-      "bibleApiReference": "Matthew 9:35–10:1,5,6-8",
-      "reference": "Matthew 9:35–10:1,5,6-8",
+      "bibleApiReference": "Matthew 9:35-10:1,10:5,6-8",
+      "reference": "Matthew 9:35-10:1,10:5,6-8",
       "heading": "From the Gospel according to Matthew",
       "kind": "gospel"
     }
