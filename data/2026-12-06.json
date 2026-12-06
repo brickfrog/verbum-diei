@@ -1,0 +1,287 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "3793d3d61ef077ccfd814e268459ca6a92af3051dfca7d2f6ff2479605264b64",
+        "inputSha256": "bcbeddc1ed2addcee0604f711cccc77f955698a86962333f176c92236e859b6b",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "b59fb8af0ca1eaab9495709a30ec2435330c70de28f8156a5b79fa10d51c4e69",
+        "inputSha256": "70093f5d44c68322dd9536f6fa5ca0d5737692b9610efa1d4d03f003b4574277",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "b9c3e7b88c6693cb10073db1b4b91cbadc5fca668f315727617ac9b5475b44a7",
+        "inputSha256": "d44815395b91abf8b84618d12800d23da38971b78da54b7376bc180c47a32ada",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-06T08:52:18.454Z"
+  },
+  "commentary": {
+    "seminaVerbi": "The desert voice is the psyche’s corrective: when a culture fattens on noise, meaning returns as austerity. John’s costume is not quaint; it is refusal. He makes himself a sign that appetite can be retrained, that confession is not humiliation but the clearing of debris so a truer self can arrive. The “straight path” is inner alignment: the crookedness is self-deception, the roughness is unintegrated fear; leveling mountains and lifting valleys is the equalizing work of honesty.\n\nComfort is not sedation but verdict: exile ends when the person stops bargaining with guilt and accepts forgiveness as a new ground of action. The shepherd image is the counterweight to the strong arm: power that gathers rather than crushes. Water baptism is the threshold ritual; spirit baptism is the deeper reordering, the ignition of agency that is no longer driven by shame.\n\nSemina Verbi: John’s wilderness discipline resembles the Hindu sannyasi and the Buddhist bhikkhu, where renunciation clarifies perception and speech becomes medicine. The leveling of heights and lows echoes the Daoist return to simplicity and the Stoic work of apatheia, an inner evenness that makes the “path” walkable. Confession as cleansing has kinship with Islamic tawba and the Jewish teshuvah, both a turning that is more than regret. Speculation: the promised “Spirit” functions like prana or qi as a symbol for life-force reorganizing the person from within, not as metaphor but as experiential claim.",
+    "excursus": "“Comfort” here is not tenderness; it is sedative. Jerusalem is told her debt is paid, but the line about receiving “double” gives the game away: this is not forgiveness, it is bookkeeping after a beating. The consolation comes with an invoice and a warning that the same hand that struck can strike again.\n\nThe desert voice doesn’t announce a homecoming; it orders a demolition. Valleys raised, mountains lowered, crooked straightened: the world is bulldozed into a military road. Desire hides inside that geometry—people long to be made simple, to have their inner knots flattened by an arriving force.\n\n“Behold your God” is dread dressed as good news. He comes “with strength,” his arm “shall rule,” reward and work in front of him like trophies. The shepherd image is not soft-focus; it is possession. Lambs are gathered in an arm, pressed to a chest, carried whether they want it or not.\n\nMark makes the same dynamic intimate. John’s wild costume and diet are not quaint holiness; they are a rebuke to a domesticated city. Everyone goes out to him because confession is a controlled humiliation, a way to prepay punishment and feel clean.\n\nThen the sharper threat: water is only rehearsal. The one coming brings Spirit, which means invasion. The “beginning” is not an opening scene; it is the first cut of a new order, and the desire for it is inseparable from fear of what it will do to you.",
+    "synthesis": "God’s coming is both royal judgment and shepherding mercy, and it is accessed through repentance that yields to the Spirit’s baptism.",
+    "gospel": [
+      {
+        "text": "Mark begins by placing his narrative under prior text: the event is presented as fulfillment, not novelty; the messenger is scripted before he appears.",
+        "lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "text": "The crowd’s movement to the Jordan is an enacted exodus in reverse—Jerusalem goes out; the new entry into the people of God is marked not by boundary-crossing into land but by cleansing and Spirit.",
+        "lines": [
+          5,
+          8
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The oracle moves from interior repair (“heart”) to public disclosure: the end is not merely pardon but revelation—history made legible as God’s speech.",
+        "lines": [
+          3,
+          5
+        ]
+      },
+      {
+        "text": "The advent is described in two registers—arm and shepherd—so that judgment and care are not competing attributes but a single mode of divine presence.",
+        "lines": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Comfort is commanded, not suggested; God speaks in the imperative.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Forgiveness is framed as debt-settlement: “double” paid, account closed.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The desert becomes a liturgical site; absence is where the road begins.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Creation is regraded: the world is earthworked for a royal arrival.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Good tidings require altitude and volume; fear is treated as a technical fault.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Rule and tenderness share one arm; sovereignty expressed as carrying.",
+      "lines": [
+        8
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "“Beginning” is a claim of genesis; the title is already a verdict.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Penance is not mood but rite; remission is attached to water and word.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "John’s costume is a protest against softness; his diet is the wilderness made edible.",
+      "lines": [
+        6
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The forerunner’s greatness is measured by self-abasement.",
+      "lines": [
+        7
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Water is preliminary; Spirit is the real element of the coming baptism.",
+      "lines": [
+        8
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth with eager hearts to meet your Son, do not allow the cares of this world to hinder us; guide us to him with divine wisdom, so that we may share fully in his life. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth eagerly to meet your Son, do not allow the cares of this world to hinder us; guide us to him with divine wisdom, that we may share fully in his life. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth eagerly to meet your Son, do not allow the cares of this world to hinder us; guide us to him with divine wisdom, that we may share fully in his life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth eagerly to meet your Son, do not allow the cares of this world to hinder us; guide us to him with divine wisdom, that we may share fully in his life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth eagerly to meet your Son, do not allow the cares of this world to hinder us; guide us to him with divine wisdom, that we may share fully in his life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty Lord, rich in mercy, as we go forth eagerly to meet your Son, do not let the cares of this world hinder us; guide us to him with divine wisdom, so that we may share fully in his life. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nAfter Second Vespers of Sunday or of solemnities that coincide with Sunday:\n\nHumbly we ask you, Lord, that after celebrating this day the mysteries of the resurrection of your Son, we may rest without any fear in your peace, and tomorrow rise with joy to sing your praises once again. Through Jesus Christ our Lord. Amen.\n\nAfter Vespers of solemnities that do not coincide with Sunday:\n\nVisit, Lord, this room; drive far from it the snares of the enemy; may your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "Be comforted, be comforted, my people, saith your God.",
+        "Speak ye to the heart of Jerusalem, and call to her: for her evil is come to an end, her iniquity is forgiven: she hath received of the hand of the Lord double for all her sins.",
+        "The voice of one crying in the desert: Prepare ye the way of the Lord, make straight in the wilderness the paths of our God.",
+        "Every valley shall be exalted, and every mountain and hill shall be made low, and the crooked shall become straight, and the rough ways plain.",
+        "And the glory of the Lord shall be revealed, and all flesh together shall see, that the mouth of the Lord hath spoken.",
+        "Get thee up upon a high mountain, thou that bringest good tidings to Sion: lift up thy voice with strength, thou that bringest good tidings to Jerusalem: lift it up, fear not. Say to the cities of Juda: Behold your God:",
+        "Behold the Lord God shall come with strength, and his arm shall rule: Behold his reward is with him and his work is before him.",
+        "He shall feed his flock like a shepherd: he shall gather together the lambs with his arm, and shall take them up in his bosom, and he himself shall carry them that are with young."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "9",
+        "10",
+        "11"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 40:1-5,9-11",
+      "reference": "Isaiah 40:1-5,9-11",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "The beginning of the gospel of Jesus Christ, the Son of God.",
+        "As it is written in Isaias the prophet: Behold I send my angel before thy face, who shall prepare the way before thee.",
+        "A voice of one crying in the desert: Prepare ye the way of the Lord; make straight his paths.",
+        "John was in the desert, baptizing and preaching the baptism of penance, unto remission of sins.",
+        "And there went out to him all the country of Judea and all they of Jerusalem and were baptized by him in the river of Jordan, confessing their sins.",
+        "And John was clothed camel's hair, and a leathern girdle about his loins: and he ate locusts and wild honey.",
+        "And he preached, saying: There cometh after me one mightier than I, the latchet of whose shoes I am not worthy to stoop down and loose.",
+        "I have baptized you with water: but he shall baptize you with the Holy Ghost."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Mark 1:1-8",
+      "reference": "Mark 1:1-8",
+      "heading": "From the Gospel according to Mark",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "SUNDAY",
+        "name": "2nd Sunday of Advent",
+        "key": "2ndSundayOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week II",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/06.html",
+    "title": "Gospel and Word of the Day - 6 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/06.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-06"
+}
