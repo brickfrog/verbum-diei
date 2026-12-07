@@ -1,0 +1,282 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "88a24c365d88bf493f08770d906c72d668a9a0fea34f14363da2323967917c07",
+        "inputSha256": "aee8cdc8bc8935d64205a65ca7e0144ce147eaa226d659600e7eabfe6fd8440d",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "1b0c2fe2b4211adcb39a6881aa63e60165918d7c4ffa02085e8286aaa79ed770",
+        "inputSha256": "d853c399fdfea945ce8f90ec2ff42fff4c66e3d1eca9ea5c47b4112199c91eb3",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "a679e3e5d46777671c2880d569e19793322075f4f3c1fe8047537459c683c872",
+        "inputSha256": "da82617d7cbd1a14d9fe215c2657e0203f740f52ce52149b6a30a775100365dd",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-07T09:49:44.658Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s desert that flowers reads like psyche after trauma: numb terrain rehydrated, sensation returning, the body’s stuckness releasing into gait and song. The “holy way” is a narrowed attention, a protected corridor where compulsions and predators don’t get traction; it’s what happens when fear stops governing perception and the world becomes navigable again.\n\nLuke’s roof-breaking is collective agency cracking a sealed system. The paralysis is not only muscle but social immobility, and the friends supply the missing will. Forgiveness lands first because shame is the deeper spasm; when the inner accusation loosens, the body can risk movement. The scandal is that authority is relocated from the tribunal to the bedside.\n\nSemina Verbi: The desert-water reversal echoes Taoist imagery of yielding water overcoming hardness, and Sufi language of the heart’s wasteland turning to garden under remembrance; speculative, but the affect matches. The “straight way” resembles the Buddhist Noble Eightfold Path as a guarded course that prevents wandering into harm, without making the traveler “clever.” The roof-entry has kinship with Zen’s abrupt interventions and with Hindu bhakti’s insistence that devotion can bypass gatekeepers; speculative, but it honors the same intuition that mercy is not rationed by procedure.",
+    "excursus": "Isaiah’s paradise reads like a threat dressed as consolation. The desert blooms, yes, but only after “revenge of recompense.” The tenderness is conditional; the world is remade by force. Even the “holy way” is an exclusion zone: the unclean barred, the fools fenced out, the lion edited from the story. Joy is promised as a kind of border control, grief expelled like a contaminant.\n\nLuke stages the same anxiety inside a room. The paralyzed man is not healed first; he is accused first, by implication. “Thy sins are forgiven” lands like a diagnosis that turns illness into evidence. The friends tear a hole in the roof because the official doorway is guarded by experts, and the body cannot pass inspection. Jesus then performs power twice: he reads their thoughts, and he makes the man stand, not merely to help him but to win an argument.\n\nThe dread is that wholeness requires permission. The desire is to be carried anyway, to be lowered into the center, to have the verdict reversed in public. The bed he shoulders is not just proof of healing; it is the relic of his former sentence, carried home as a warning: you may walk, but you will remember what it cost to be declared clean.",
+    "synthesis": "God’s salvation is not only repair of bodies and landscapes but the public exercise of divine authority that forgives sins and reorders the world. The Holy One establishes a guarded way for the delivered and proves his jurisdiction by making the invisible verdict visible.",
+    "gospel": [
+      {
+        "text": "The scene is a jurisdictional contest: legal experts sit as auditors while Jesus acts as judge. By reading thoughts and issuing a public command, he collapses the distance between invisible verdict and visible outcome, forcing the crowd to treat healing as a sign of authority rather than a mere marvel.",
+        "lines": [
+          1,
+          5,
+          6,
+          8,
+          10
+        ]
+      },
+      {
+        "text": "The friends’ labor frames faith as corporate action, but the decisive act is Jesus’ declaration and command. The narrative binds forgiveness and bodily restoration to the same speaker, making the miracle function as a credential for a claim that otherwise would remain disputable.",
+        "lines": [
+          2,
+          4,
+          8
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The oracle stages a reversal of creation: named places and elements (mountain glory, desert water) are reassigned as if the world is being re-authored. The point is not comfort but regime-change in reality’s order—fertility, perception, and habitation are redistributed by divine initiative.",
+        "lines": [
+          2,
+          6,
+          7
+        ]
+      },
+      {
+        "text": "The imperatives and promises form a liturgy of rehabilitation: hands, knees, eyes, ears, gait—human faculties are restored in sequence, then the environment is rendered safe. Deliverance is depicted as a comprehensive reconstitution of agency, not merely escape.",
+        "lines": [
+          3,
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Desolation is not denied; it is made to sing.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Salvation arrives with “revenge”: mercy with teeth.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "A “holy way” that excludes: purity is a border.",
+      "lines": [
+        8
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Joy is worn “upon their heads”: a public crown, not a private mood.",
+      "lines": [
+        10
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "They enter by violence of ingenuity; the roof becomes a door.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "He answers paralysis with absolution: the deeper immobility is guilt.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The question is a trap: speech itself is an act of power.",
+      "lines": [
+        7
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The bed is carried out as evidence; the former burden becomes testimony.",
+      "lines": [
+        9
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, you who made Saint Ambrose, bishop, an illustrious teacher of the Catholic faith and an admirable example of apostolic courage, raise up in the midst of your people men who, living according to your will, may govern your Church with wisdom and strength. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, you made Saint Ambrose, bishop, an illustrious teacher of the Catholic faith and a wonderful example of apostolic courage; raise up in the midst of your people men who, living according to your will, may govern your Church with wisdom and strength. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, may our supplications rise into your presence, and fulfill in your servants the desire to come to know fully the wondrous mystery of the incarnation of your Son. Who lives and reigns for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, may our supplications rise into your presence, and fulfill in your servants the desire to come to know fully the wondrous mystery of the incarnation of your Son. Who lives and reigns for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, may our supplications rise into your presence, and fulfill in your servants the desire to come to know in fullness the wondrous mystery of the incarnation of your Son. Who lives and reigns for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, you made the bishop Saint Ambrose an illustrious teacher of the Catholic faith and an admirable example of apostolic courage; raise up in the midst of your people men who, living according to your will, may govern your Church with wisdom and strength. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nGrant, Lord, to our weary bodies the rest they need, and make the seed of the kingdom that by our work we have sown today grow and come to fruition for the harvest of eternal life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "The land that was desolate and impassable shall be glad, and the wilderness shall rejoice, and shall flourish like the lily.",
+        "It shall bud forth and blossom, and shall rejoice with joy and praise: the glory of Libanus is given to it: the beauty of Carmel, and Saron, they shall see the glory of the Lord, and the beauty of our God.",
+        "Strengthen ye the feeble hands, and confirm the weak knees.",
+        "Say to the fainthearted: Take courage, and fear not: behold your God will bring the revenge of recompense: God himself will come and will save you.",
+        "Then shall the eyes of the blind be opened, and the ears of the deaf shall be unstopped.",
+        "Then shall the lame man leap as a hart, and the tongue of the dumb shall be free: for waters are broken out in the desert, and streams in the wilderness.",
+        "And that which was dry land, shall become a pool, and the thirsty land springs of water. In the dens where dragons dwelt before, shall rise up the verdure of the reed and the bulrush.",
+        "And a path and a way shall be there, and it shall be called the holy way: the unclean shall not pass over it, and this shall be unto you a straight way, so that fools shall not err therein.",
+        "No lion shall be there, nor shall any mischievous beast go up by it, nor be found there: but they shall walk there that shall be delivered.",
+        "And the redeemed of the Lord shall return, and shall come into Sion with praise, and everlasting joy shall be upon their heads: they shall obtain joy and gladness, and sorrow and mourning shall flee away."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 35:1-10",
+      "reference": "Isaiah 35:1-10",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And it came to pass on a certain day, as he sat teaching, that there were also Pharisees and doctors of the law sitting by, that were come out of every town of Galilee and Judea and Jerusalem: and the power of the Lord was to heal them.",
+        "And behold, men brought in a bed a man who had the palsy: and they sought means to bring him in and to lay him before him.",
+        "And when they could not find by what way they might bring him in, because of the multitude, they went up upon the roof and let him down through the tiles with his bed into the midst before Jesus.",
+        "Whose faith when he saw, he said: Man, thy sins are forgiven thee.",
+        "And the scribes and Pharisees began to think, saying: Who is this who speaketh blasphemies? Who can forgive sins, but God alone?",
+        "And when Jesus knew their thoughts, answering he said to them: What is it you think in your hearts?",
+        "Which is easier to say: Thy sins are forgiven thee; or to say: Arise and walk?",
+        "But that you may know that the Son of man hath the power on earth to forgive sins (he saith to the sick of the palsy), I say to thee to: Arise, take up thy bed and go into thy house.",
+        "And immediately rising up before them, he took up the bed on which he lay: and he went away to his own house, glorifying God.",
+        "And all were astonished: and they glorified God. And they were filled with fear, saying: We have seen wonderful things to-day."
+      ],
+      "lineRefs": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Luke 5:17-26",
+      "reference": "Luke 5:17-26",
+      "heading": "From the Gospel according to Luke",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [
+          "DOCTOR_OF_THE_CHURCH"
+        ],
+        "color": "WHITE",
+        "source": "g",
+        "rank": "MEMORIAL",
+        "name": "Saint Ambrose, Bishop and Doctor",
+        "key": "saintAmbroseBishopAndDoctor"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week II",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/07.html",
+    "title": "Gospel and Word of the Day - 7 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/07.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-07"
+}
