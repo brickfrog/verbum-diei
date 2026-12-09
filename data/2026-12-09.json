@@ -1,0 +1,240 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "408d9ca53865e87192d0980b845ac857dca2c586e0bd1de7a9858d4a13be67d1",
+        "inputSha256": "62db606e9813ba5a60b0b0ffa0a8e28e41c6a858c18eaa287582c6a5258e1597",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "7003d929b75ab16e6f2cc2aa98db61f497a447eee03eb7f06230568681a723a3",
+        "inputSha256": "7abafcab671380e6a882df52563ba3a689db63689e149fab2cb2dcc77a493325",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "4562bf05c960a655186ef072efe66c4374af1a10c7fc1e94c0f87a3c6257ec05",
+        "inputSha256": "e8f7a0e8d1df4cd85f82ac3dcccce171db4d353b3107887153b57433618dfdcb",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-09T11:32:50.501Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s vastness that still counts each star by name brushes against Stoic providence: a rational cosmos where nothing is lost, and the mind steadies by consenting to what exceeds it. The promised renewal for the exhausted echoes Daoist wu-wei, where strain comes from forcing and strength returns when one stops wrestling the current; this is speculative, but the psychological move is similar. Matthew’s “yoke” as a chosen discipline that paradoxically lightens resembles Zen’s “great doubt/great faith” training: submission to a form that frees attention from self-occupation. It also rhymes with the Bhagavad Gita’s karma-yoga, action under a higher alignment that reduces the burden of anxious ownership; speculative, yet close in felt effect.",
+    "excursus": "Isaiah stages a cosmic intimidation: look up, count the stars, admit you are countable too. The comfort is barbed. The Holy One knows every name, which means your disappearance is not an accident but a noticed event. “My way is hid” is not corrected by tenderness but by scale; your complaint is answered with astronomy. The promise of strength comes with a humiliating premise: you are “them that are not,” a near-nothing to be propped up. Even youth collapses. The eagle is not a reward for virtue but an image of predation and distance, the fantasy of rising high enough to stop feeling.\n\nMatthew sharpens the seduction. Rest is offered, but only by trading one weight for another: a yoke. The language is erotic in its gentleness—meek, humble, close—yet it is still an instrument of control fitted to your shoulders. “Sweet” is the word of someone who has learned to like captivity, to call submission relief because the alternative is the terror of carrying yourself. These texts don’t abolish burden; they teach desire to choose the burden that watches you, names you, and never lets you be missing.",
+    "synthesis": "God’s transcendence does not distance him from the weary; it grounds his capacity to sustain them. Christ gives rest by binding the burdened to himself in obedient learning, making the yoke truly light.",
+    "gospel": [
+      {
+        "text": "Jesus does not abolish obligation; he relocates it into discipleship (“learn of me”). The rest promised is not leisure but a new regime of obedience ordered by his character, so that the same life-task is borne under a different lordship.",
+        "lines": [
+          1,
+          2
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The passage argues from Creatorhood to providence: the One who made “the ends of the earth” is not subject to fatigue, therefore Israel’s inference of divine neglect is irrational. Human vigor, even at its peak, is structurally unreliable; the text uses that collapse to force a choice between creaturely limits and divine constancy.",
+        "lines": [
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "The question is a demolition: comparison itself is treated as blasphemy.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Cosmos as census: numbered host, named units; omnipotence shown as administration.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Complaint is epistemic: hidden way, ignored judgment—God accused of misplacing a file.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Strength is donated, not discovered; “to them that are not” makes need a kind of nothingness.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Eagle-wings are not escape but endurance; the miracle is sustained motion.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Imperative plus promise: approach replaces self-management; refreshment is granted, not achieved.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Yoke offered by the meek: authority arrives without theatrics; pedagogy framed as rest.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Paradox sharpened: burden remains, but its weight is redefined by the bearer.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, almighty God, you command us to prepare the way for Christ the Lord; do not allow us, who await the saving coming of him who comes to heal us of all our evils, to falter in our weakness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, almighty God, you command us to prepare the way for Christ the Lord; do not allow us, in our weakness, to grow faint, we who await the saving coming of him who comes to heal us of all our ills. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, almighty God, you command us to prepare the way for Christ the Lord; do not allow us, in our weakness, to grow weary as we await the saving coming of him who comes to heal us of all our ills. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, almighty God, you command us to prepare the way for Christ the Lord; do not allow us, in our weakness, to grow faint as we await the saving coming of him who comes to heal us of all our ills. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, almighty God, you command us to prepare the way for Christ the Lord; do not allow us, in our weakness, to grow faint as we await the saving coming of him who comes to heal us of all our ills. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, almighty God, you command us to prepare the way for Christ the Lord; do not allow us, in our weakness, to grow faint, we who await the saving coming of him who comes to heal us of all our ills. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord Jesus Christ, you are meek and humble of heart and you offer those who come to you a yoke that is easy and a burden that is light; deign, then, to accept the desires and the deeds of the day we have now ended. Grant that we may rest during the night, so that, with body and spirit renewed, we may persevere steadfastly in your service. You who live and reign for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And to whom have ye likened me, or made me equal, saith the Holy One?",
+        "Lift up your eyes on high, and see who hath created these things: who bringeth out their host by number, and calleth them all by their names: by the greatness of his might, and strength, and power, not one of them was missing.",
+        "Why sayest thou, O Jacob, and speakest, O Israel: My way is hid from the Lord, and my judgment is passed over from my God?",
+        "Knowest thou not, or hast thou not heard? the Lord is the everlasting God, who hath created the ends of the earth: he shall not faint, nor labour, neither is there any searching out of his wisdom.",
+        "It is he that giveth strength to the weary, and increaseth force and might to them that are not.",
+        "You shall faint, and labour, and young men shall fall by infirmity.",
+        "But they that hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint."
+      ],
+      "lineRefs": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 40:25-31",
+      "reference": "Isaiah 40:25-31",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "Come to me all you that labor and are burdened, and I will refresh you.",
+        "Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: And you shall find rest to your souls.",
+        "For my yoke is sweet and my burden light."
+      ],
+      "lineRefs": [
+        "28",
+        "29",
+        "30"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 11:28-30",
+      "reference": "Matthew 11:28-30",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "g",
+        "rank": "OPT_MEMORIAL",
+        "name": "Saint Juan Diego Cuauhtlatoatzin",
+        "key": "saintJuanDiegoCuauhtlatoatzin"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week II",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/09.html",
+    "title": "Gospel and Word of the Day - 9 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/09.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-09"
+}
