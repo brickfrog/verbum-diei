@@ -1,0 +1,247 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "291f7defa868192b8f6773a6e194c3862a61214c3ca22004dd6fe8bd1701639d",
+        "inputSha256": "15d4e55f72dac9f342fd69ed658886c22d0caa1564162aadcde3f6d6840913ab",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "ddce617b74871476a8913cbb78ba3a611122d9722e487d495eef068543c76f1c",
+        "inputSha256": "8497931a87c576945620a0a81cb91eac731bed7f2660db7a67597b090bd8ca3e",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "fa3978e1360e05e0a85382ce42fccc596f346e29a196921dafe7843f24fd2860",
+        "inputSha256": "56c43d84552494ddbaa8872a51a80a38b50055a8051cf7bbfc669132081bc50c",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-10T11:30:47.078Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s hand-grip is attachment language: the frightened self is steadied by an external strength until it can internalize steadiness. The insult “worm” is not contempt but a ruthless naming of felt smallness; the cure is not flattery but agency. The “threshing sledge with teeth” is the moment a humiliated psyche discovers force and uses it to pulverize what once looked immovable. Mountains become chaff: the scale of threat collapses when fear is metabolized into purpose.\n\nThe water imagery is not comfort; it is reorganization. Rivers in high places violate expectation, like meaning arriving where the mind had declared it impossible. Planting a mixed grove in wasteland reads like deliberate complexity returning after trauma’s simplification. The point is perception: seeing and knowing together, a community regaining shared reality.\n\nMatthew turns this inward and sharp. John is the last figure who can stand outside the kingdom and point to it; he is maximal greatness within the old economy of heroic witness. But the kingdom’s new metric is participation, not prominence: the “least” inside it is greater because he lives what John only heralds. “The kingdom suffers violence” names the cost of transition: to enter is to let the old self be broken open, and the “violent” are those willing to do that breaking, not sadists but the resolute.\n\nSemina Verbi: the desert made to bloom echoes Taoist reversal, where the low and barren become the site of the Dao’s power (speculation). The threshing of mountains resembles the Bhagavad Gita’s call to fierce, disciplined action against inner armies, not hatred but clarity. The least-greater-than-great paradox rhymes with Zen’s preference for beginner’s mind over spiritual celebrity. The “ears to hear” feels close to Sufi sama‘, the trained listening that turns words into transformation (speculation).",
+    "excursus": "Isaiah’s comfort is a grip, not a caress. “Fear not” is what you say to something already panicking, something called a worm, something kept alive by being handled. The promise isn’t dignity; it’s weaponization. You will be fitted with teeth like a saw and made useful by your capacity to shred. Salvation arrives as appetite.\n\nEven the water is aggressive. Rivers are forced into high hills, fountains punched into flat land, a desert made to perform fertility on command. The planted trees read like trophies of control, proof that the hand can remake what resists. The needy are heard, but on the condition that their thirst becomes a stage for power.\n\nMatthew sharpens it: the kingdom doesn’t drift in like dawn; it’s taken in a brawl. John is the greatest and still obsolete, because the new order measures greatness by proximity to the seizure, not by holiness. “Elias” is not a gentle return but a signal that the old script is being rewritten under pressure.\n\nTogether they confess a dark desire: to be small enough to be grabbed, desperate enough to be remade, violent enough to belong. The invitation is not to peace but to a kind of holy takeover, where dread is the doorway and force is the proof that something real has arrived.",
+    "synthesis": "God’s reign overturns natural measures of worth and remakes creation as a public sign. Entry into that reign is contested and requires receptive hearing to recognize its fulfillment.",
+    "gospel": [
+      {
+        "text": "Jesus places John as the terminus of the old economy (“until John,” 3) and then issues an interpretive demand (“ears,” 5). The point is not John’s biography but the hinge he represents: prophecy culminates, and the hearer is judged by whether he can recognize the transition when it arrives.",
+        "lines": [
+          3,
+          5
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The passage is framed by grasp and proof: God takes the hand (1), refuses abandonment in drought (5), and aims at public cognition—“see…know…understand” (8). Deliverance is not private comfort but a demonstrable act meant to terminate rival explanations. The transformation of landscape functions as evidence that the same hand that holds also creates.",
+        "lines": [
+          1,
+          5,
+          8
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "“worm” and “dead”: election speaks in the register of contempt; mercy begins with accurate scale.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "A threshing sledge with “teeth”: the saved are weaponized; weakness is not preserved, it is repurposed.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Mountains become chaff; the only stable object left is the Name in which joy is permitted.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Hydrology reversed: rivers on “high hills,” fountains in “plains.” Creation is re-ordered, not merely supplied.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "An inventory of trees in the wrong place: the wilderness is made to look like a curated garden, by fiat.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Greatest by birth, surpassed by kingdom: natural rank is annulled by a new metric.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The kingdom is seized, not admired; it arrives as a contested good.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "John as Elijah only “if you will receive it”: fulfillment is offered, not forced; refusal is possible.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Awaken, Lord, our hearts and move them to prepare the ways of your Son, so that through the mystery of his coming we may serve you with purity of spirit. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Awaken, Lord, our hearts and move them to prepare the ways of your Son, so that through the mystery of his coming we may serve you with purity of spirit. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Awaken our hearts, Lord, and move them to prepare the ways of your Son, so that through the mystery of his coming we may serve you with purity of spirit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Awaken our hearts, Lord, and move them to prepare the ways of your Son, so that through the mystery of his coming we may serve you with purity of spirit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Awaken our hearts, Lord, and move them to prepare the ways of your Son, so that through the mystery of his coming we may serve you with purity of spirit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Awaken our hearts, Lord, and move them to prepare the ways of your Son, so that through the mystery of his coming we may serve you with purity of spirit. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord our God, grant us a restful sleep that restores our strength, now worn down by the day’s work; so that, strengthened by your help, we may always serve you with our whole body and spirit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "For I am the Lord thy God, who take thee by the hand, and say to thee: Fear not, I have helped thee.",
+        "Fear not, thou worm of Jacob, you that are dead of Israel: I have helped thee, saith the Lord: and thy Redeemer the Holy One of Israel.",
+        "I have made thee as a new thrashing wain, with teeth like a saw: thou shalt thrash the mountains, and break them in pieces: and shalt make the hills as chaff.",
+        "Thou shalt fan them, and the wind shall carry them away, and the whirlwind shall scatter them: and thou shalt rejoice in the Lord, in the Holy One of Israel thou shalt be joyful.",
+        "The needy and the poor seek for waters, and there are none: their tongue hath been dry with thirst. I the Lord will hear them, I the God of Israel will not forsake them.",
+        "I will open rivers in the high hills, and fountains in the midst of the plains: I will turn the desert into pools of waters, and the impassable land into streams of waters.",
+        "I will plant in the wilderness the cedar, and the thorn, and the myrtle, and the olive tree: I will set in the desert the fir tree, the elm, and the box tree together:",
+        "That they may see and know, and consider, and understand together that the hand of the Lord hath done this, and the Holy One of Israel hath created it."
+      ],
+      "lineRefs": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 41:13-20",
+      "reference": "Isaiah 41:13-20",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "Amen I say to you, there hath not risen among them that are born of women a greater than John the Baptist: yet he that is the lesser in the kingdom of heaven is greater than he.",
+        "And from the days of John the Baptist until now, the kingdom of heaven suffereth violence, and the violent bear it away.",
+        "For all the prophets and the law prophesied until John:",
+        "And if you will receive it, he is Elias that is to come.",
+        "He that hath ears to hear, let him hear."
+      ],
+      "lineRefs": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 11:11-15",
+      "reference": "Matthew 11:11-15",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "g",
+        "rank": "OPT_MEMORIAL",
+        "name": "Our Lady of Loreto",
+        "key": "ourLadyOfLoreto"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week II",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/10.html",
+    "title": "Gospel and Word of the Day - 10 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/10.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-10"
+}
