@@ -1,0 +1,240 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "52080df2e790e9ff048c2ca67ba60a8b9943962d9282da155416dd9b27e528bf",
+        "inputSha256": "b3fdd61a58fdddf04d85504eb36be67533a60ea92301541eddb6abed0ddd7f93",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "4f2a5b030acea9dae59f0102f98b55ee0b75421f9cccb1fedf92059955c64cae",
+        "inputSha256": "fa3e89bb0d7265f0b44374758e74399ac9e58cd951e27413dc9e8c842f07726f",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "71a855f04f85c349abf327702cec1a12c2c9491e20df6a74c18521621a3630de",
+        "inputSha256": "528b4f22aaf0e7fb47fda7ba77948e84a0755311eb37bcaa7d57e21eb80dd853",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-11T11:29:49.850Z"
+  },
+  "commentary": {
+    "seminaVerbi": "This is the psyche’s refusal of any medicine it didn’t prescribe. The voice that “teaches profitable things” is conscience as craft: not a scold but a trainer of attention, offering a way of walking that would have become second nature, a river-habit of peace. The tragedy is not punishment but missed conditioning; the self that won’t be taught forfeits the calm momentum it could have had.\n\nMatthew sharpens it into social psychology: a generation addicted to veto. Whatever tune is played, it answers with contempt, because contempt preserves the illusion of autonomy. Ascetic discipline gets pathologized; convivial presence gets moralized. The complaint is the point. “Wisdom” isn’t an argument but an outcome: a life that bears fruit exposes the critics as sterile.\n\nSemina Verbi: Stoicism’s prohairesis hears the same call to be trained by what is “profitable,” and its peace-as-flow echoes the river image. Buddhism’s middle way parallels the rejection of both austerity and indulgence as mere poses, though it’s speculation to map “wisdom’s children” onto karmic fruits. Confucian self-cultivation likewise treats harmony as the accrued result of heeding ritual and instruction, not as a mood. Sufism’s adab, the schooling of the heart, matches the idea that guidance is a way of walking, while the market-place hecklers resemble the nafs that mocks every path to keep its throne.",
+    "excursus": "Isaiah speaks like a lover who cannot stop rewriting the past. “I would have given you peace,” he says, not as promise but as reproach, dangling the alternate life they could have had: river-peace, wave-justice, endless descendants. The tenderness is real, but it is weaponized. The God who “teaches profitable things” also keeps the ledger of what you failed to become, and the threat hides inside the blessing: your name survives only “before my face.” Stay seen, or vanish.\n\nMatthew turns that same pressure into social theater. The generation is not rebellious; it is bored, impossible to satisfy, addicted to critique. Asceticism looks like possession; enjoyment looks like vice. They demand a performance that will let them feel superior either way. John refuses desire; Jesus accepts it; both are punished because the crowd’s real desire is to remain unmoved.\n\n“Wisdom is justified by her children” lands like a cold comfort. Truth will not be recognized by the critics in the marketplace, only by what it produces—changed lives, compromised purity, messy mercy. The dread is that you can miss it and still feel righteous. The desire is that someone might finally stop playing and actually dance, or mourn, or obey—not to earn peace, but to stop needing the complaint to stay alive.",
+    "synthesis": "God’s instruction is ordered to peace and continuity, but a hardened audience will condemn both austerity and mercy to preserve its refusal. Wisdom is vindicated not by popular verdicts but by the concrete fruits she produces.",
+    "gospel": [
+      {
+        "text": "Jesus diagnoses a generation that treats revelation as entertainment to be curated; the point is not that the messengers differ, but that the audience reserves the right to nullify any claim by labeling it.",
+        "lines": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "John and Jesus function as paired witnesses whose opposite disciplines expose the same hostile interpretive habit: the crowd’s speech manufactures guilt regardless of evidence, revealing a prior commitment to unbelief.",
+        "lines": [
+          3,
+          4
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The oracle presents divine law as instruction ordered to human flourishing, then exposes the cost of missed receptivity: the good offered is not abstract righteousness but a stable public order (peace/justice) that would have propagated through generations.",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "The threatened loss is covenantal continuity—name and seed—so judgment is not mere punishment but the unraveling of a promised history when the people refuse the form of life that sustains it.",
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Redeemer speaks as pedagogue: profit and path, not mere pardon.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Counterfactual peace: obedience would have made calm a natural force, not a mood.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Fecundity tied to fidelity; erasure is framed as proximity—\"before my face.\"",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The market as tribunal: public space becomes the place of judgment.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Refusal in both keys—festive and funereal—signals not taste but resistance.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Asceticism is pathologized: holiness rebranded as possession.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Sociability is criminalized: mercy read as appetite; verdicts contradict yet persist.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, keep your people watchful as they await the coming of your Son, so that, following the teachings of our Savior, we may go out to meet him when he comes, with our lamps lit. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, may your people keep watch as they await the coming of your Son, so that, following the teachings of our Savior, we may go out to meet him when he comes, with our lamps lit. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, keep your people watchful as they await the coming of your Son, so that, following the teachings of our Savior, we may go out to meet him when he comes, with our lamps lit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, keep your people watchful as they await the coming of your Son, so that, following the teachings of our Savior, we may go out to meet him when he comes, with our lamps lit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, keep your people watchful as they await the coming of your Son, so that, following the teachings of our Savior, we may go out to meet him when he comes, with our lamps lit. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord, may your people remain watchful as they await the coming of your Son, so that, following the teachings of our Savior, we may go out to meet him when he comes, with our lamps lit. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord, almighty God: since by our rest we are going to imitate your Son who rested in the tomb, we ask you that, when we rise tomorrow, we may also imitate him by rising to a new life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "Thus saith the Lord thy redeemer, the Holy One of Israel: I am the Lord thy God that teach thee profitable things, that govern thee in the way that thou walkest.",
+        "O that thou hadst hearkened to my commandments: thy peace had been as a river, and thy justice as the waves of the sea,",
+        "And thy seed had been as the sand, and the offspring of thy bowels like the gravel thereof: his name should not have perished, nor have been destroyed from before my face."
+      ],
+      "lineRefs": [
+        "17",
+        "18",
+        "19"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 48:17-19",
+      "reference": "Isaiah 48:17-19",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "But whereunto shall I esteem this generation to be like? It is like to children sitting in the market place.",
+        "Who crying to their companions say: We have piped to you, and you have not danced: we have lamented, and you have not mourned.",
+        "For John came neither eating nor drinking; and they say: He hath a devil.",
+        "The Son of man came eating and drinking, and they say: Behold a man that is a glutton and a wine drinker, a friend of publicans and sinners. And wisdom is justified by her children."
+      ],
+      "lineRefs": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 11:16-19",
+      "reference": "Matthew 11:16-19",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "g",
+        "rank": "OPT_MEMORIAL",
+        "name": "Saint Damasus I, Pope",
+        "key": "saintDamasusIPope"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week II",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/11.html",
+    "title": "Gospel and Word of the Day - 11 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/11.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-11"
+}
