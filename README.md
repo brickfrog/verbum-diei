@@ -8,6 +8,12 @@ Daily “Word of the Day” (Vatican News RSS) rendered as a static page with:
 - liturgical observances (local calc via `romcal`)
 - Hours of Prayer sourced via `breviarium` (Spanish source text; optional English translation at build time)
 
+## Illuminations
+
+Each daily page selects an illustration from [the SVG artwork](public/illuminations.svg) using the stored romcal season and primary celebration. Feast keys override the seasonal illustration. To add one, give a new group in the SVG the class `seal` and a unique ID, then map the celebration key to that ID in `emblemFor` in [Site.purs](src/VerbumDiei/Site.purs). The central disc has radius 50 and is centered at the origin.
+
+EB Garamond and UnifrakturCook are served locally under the [SIL Open Font License](public/fonts/). With JavaScript disabled, the calendar, readings, verse links and all seven prayers remain available.
+
 ## Setup
 
 - Install deps: `bun install`

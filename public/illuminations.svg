@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-232 -64 464 128">
+  <style>
+  .seal { display: none }
+  .seal:target { display: inline }
+  svg:has(#advent:target, #lent:target) { --flower: #624169; --bud: #906b91; --leaf: #546053 }
+  svg:has(#holy-week:target, #good-friday:target) { --flower: #831e23; --bud: #98392d; --leaf: #605731 }
+  svg:has(#ordinary:target) { --flower: #bd8227; --bud: #7b332c }
+  svg:has(#christmas:target, #epiphany:target) { --leaf: #245044; --bud: #ba832d }
+  svg:has(#mary:target, #ascension:target) { --flower: #365c7b; --bud: #9a6422 }
+</style>
+  <defs>
+    <g id="leaf">
+      <path d="M0 0Q3 -17 24 -13Q19 2 0 0" fill="var(--leaf, #48624c)" stroke="#6a582e"/>
+      <path d="M0 0L19 -11" stroke="#e3bd66"/>
+    </g>
+    <g id="petal">
+      <path d="M0 0C-16 -14 1 -21 5 -13Q9 -8 0 0" stroke="#74301c" stroke-width=".7"/>
+    </g>
+    <g id="rose">
+      <use href="#petal" transform="rotate(0)"/>
+      <use href="#petal" transform="rotate(60)"/>
+      <use href="#petal" transform="rotate(120)"/>
+      <use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(240)"/>
+      <use href="#petal" transform="rotate(300)"/>
+      <circle r="4.6" fill="#e5b147" stroke="#805328"/>
+      <circle r="1.7" fill="#774622"/>
+    </g>
+    <g id="star" fill="#bd8d36">
+      <path d="M0 -7Q1 -1 5 0Q1 1 0 7Q-1 1 -5 0Q-1 -1 0 -7"/>
+    </g>
+    <g id="vine">
+      <path d="M49 21C80 43 121 31 119 1C117 -28 77 -25 80 -4C81 10 101 11 100 0M55 8C79 -49 117 -45 142 -8S200 27 215 -1M121 -26Q156 -43 169 -24T153 0M116 15Q143 2 155 23T190 25" fill="none" stroke="#a37930" stroke-width="1.7"/>
+      <use href="#leaf" transform="translate(57 23) rotate(19) scale(0.9)"/>
+      <use href="#leaf" transform="translate(69 30) rotate(66) scale(0.85)"/>
+      <use href="#leaf" transform="translate(75 -23) rotate(-15) scale(0.9)"/>
+      <use href="#leaf" transform="translate(102 -35) rotate(43) scale(0.7)"/>
+      <use href="#leaf" transform="translate(115 18) rotate(72) scale(0.9)"/>
+      <use href="#leaf" transform="translate(129 -24) rotate(-20) scale(0.85)"/>
+      <use href="#leaf" transform="translate(173 10) rotate(-10) scale(0.82)"/>
+      <use href="#leaf" transform="translate(188 10) rotate(45) scale(0.8)"/>
+      <use href="#leaf" transform="translate(202 9) rotate(-42) scale(0.85)"/>
+      <use href="#leaf" transform="translate(147 14) rotate(164) scale(0.62)"/>
+      <use href="#leaf" transform="translate(69 -12) rotate(115) scale(0.6)"/>
+      <use href="#rose" x="151" y="-13" fill="var(--flower, #a63a26)"/>
+      <use href="#rose" transform="translate(94 0) scale(.66)" fill="var(--bud, #365c7b)"/>
+      <use href="#rose" transform="translate(170 29) scale(.5)" fill="var(--bud, #365c7b)"/>
+      <use href="#star" x="68" y="-33"/>
+      <use href="#star" x="128" y="34"/>
+      <use href="#star" x="224" y="-9"/>
+      <use href="#star" x="194" y="-28"/>
+      <g fill="#bb8423">
+        <circle cx="74" cy="16" r="3"/>
+        <circle cx="110" cy="-44" r="3"/>
+        <circle cx="201" cy="22" r="2.7"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#vine"/>
+  <use href="#vine" transform="scale(-1 1)"/>
+  <circle r="57" fill="#c69a46" stroke="#805424"/>
+  <circle r="54" fill="none" stroke="#f9edc7" stroke-width="2.6" stroke-dasharray="1 4"/>
+  <circle r="50" fill="#233e51" stroke="#805424"/>
+  <defs>
+    <path id="rays" d="M0 -47V-34 M6 -43L5 -35 M13 -45L10 -34 M18 -40L14 -32" stroke="#d5a449" stroke-width=".9"/>
+    <path id="flame" d="M0 0Q-15 -7 -3 -20L0 -28Q0 -19 6 -14Q13 -4 0 0" fill="#b73321" stroke="#e4a441"/>
+    <path id="cross" d="M-4 35V-12H-23V-20H-4V-34H4V-20H23V-12H4V35Z" fill="#e5ae49" stroke="#fff2bb"/>
+    <path id="spark" d="M0 -35L5 -6L24 -19L10 -3L32 0L9 4L22 20L5 8L0 38L-5 8L-22 20L-9 4L-32 0L-10 -3L-24 -19L-5 -6Z" fill="#fff3c7" stroke="#e5ae49"/>
+    <g id="ear" fill="#e8b859" stroke="#8c5c27" stroke-width=".6">
+      <path d="M0 28V-27" stroke="#f4da93" stroke-width="2"/>
+      <path d="M0 -19Q-7 -24 0 -36Q7 -24 0 -19"/>
+      <path id="grain" d="M0 -7Q-10 -9 -9 -22Q0 -17 0 -7M0 -7Q10 -9 9 -22Q0 -17 0 -7"/>
+      <use href="#grain" y="10"/>
+      <use href="#grain" y="20"/>
+    </g>
+    <path id="palm" d="M0 32Q-2 19 -12 8L-3 13L-14 -7L-4 0L-10 -20L-3 -12L0 -34L4 -12L10 -20L4 0L14 -7L3 13L12 8Q3 17 0 32" fill="#809055" stroke="#eac574"/>
+    <path id="thorn" d="M-15 -24Q0 -34 15 -24L8 -33L9 -27L-6 -28L-10 -36L-10 -27Z" fill="#bb8640" stroke="#ffd889"/>
+    <path id="cloud" d="M-32 0Q-30 -7 -20 -6Q-15 -21 1 -13Q11 -25 19 -9Q28 -9 32 0Z" fill="#fff6da" stroke="#d7aa5c"/>
+  </defs>
+  <use href="#rays" transform="rotate(0)"/>
+  <use href="#rays" transform="rotate(32)"/>
+  <use href="#rays" transform="rotate(64)"/>
+  <use href="#rays" transform="rotate(96)"/>
+  <use href="#rays" transform="rotate(128)"/>
+  <use href="#rays" transform="rotate(160)"/>
+  <use href="#rays" transform="rotate(192)"/>
+  <use href="#rays" transform="rotate(224)"/>
+  <use href="#rays" transform="rotate(256)"/>
+  <use href="#rays" transform="rotate(288)"/>
+  <use href="#rays" transform="rotate(320)"/>
+  <g class="seal" id="easter">
+    <g stroke="#bd9042" stroke-width="1.8">
+      <path d="M-9 32L10 -42M4 -36L15 -33"/>
+      <path d="M8 -29Q18 -34 34 -22L30 -5Q18 -16 4 -11Z" fill="#b13c25" stroke="#edc16d" stroke-width=".8"/>
+      <path d="M18 -28L14 -11M6 -21Q18 -25 32 -15" stroke="ivory" stroke-width="2.7"/>
+    </g>
+    <circle cx="-19" cy="-12" r="15" fill="#deb054" stroke="#ffe49b"/>
+    <circle cx="-19" cy="-12" r="12" fill="none" stroke="#ae702b"/>
+    <g fill="#fff8db" stroke="#543a22" stroke-width="1.1" stroke-linejoin="round">
+      <path d="M-14 9L-16 27L-24 30L-12 30L-5 11M2 10L16 28L10 31H22L16 8M-5 10L-1 27L-7 29H3L4 10"/>
+      <path d="M-22 -9Q-23 2 -17 11Q-14 17 -7 14Q-3 18 3 14Q9 16 13 12L25 19L21 29H28L30 17L22 8Q27 -3 19 -4Q14 -9 10 -6Q5 -10 0 -6Q-6 -9 -10 -5L-14 -14Z"/>
+      <path d="M-14 -15Q-19 -23 -25 -15L-33 -8Q-31 -3 -25 -5L-18 -9M-16 -15Q-6 -20 -8 -14Q-10 -11 -16 -12"/>
+      <path d="M-9 2q3 4 5 0m7 -3q3 4 6 0m-9 8q3 4 6 0m6 -3q3 4 6 0" stroke="#b49254" fill="none"/>
+    </g>
+    <circle cx="-24" cy="-12" r="1.3"/>
+    <path d="M-33 32Q0 27 33 32Q0 38 -33 32" fill="#cda251"/>
+  </g>
+  <g class="seal" id="ordinary">
+    <use href="#ear" transform="translate(-13 7) rotate(-29) scale(.8)"/>
+    <use href="#ear" transform="translate(13 7) rotate(29) scale(.8)"/>
+    <use href="#ear"/>
+    <path d="M-9 14L8 20M9 14L-8 20" stroke="#bc4928" stroke-width="3"/>
+  </g>
+  <g class="seal" id="advent">
+    <path d="M-9 32V-5Q0 -2 9 -5V32Z" fill="#fff2ca" stroke="#e3ac4e"/>
+    <path d="M0 -3V-15M-16 32H16" stroke="#ba8835" stroke-width="3"/>
+    <use href="#flame" y="-8"/>
+    <path d="M0 -10Q-7 -15 1 -23Q8 -12 0 -10" fill="#ffee95"/>
+    <use href="#star" x="-20" y="-7"/>
+    <use href="#star" x="21" y="-20"/>
+  </g>
+  <g class="seal" id="christmas">
+    <use href="#spark" transform="translate(0 -19) scale(.47)"/>
+    <circle cx="-14" cy="4" r="10" fill="#e9b346"/>
+    <circle cx="-14" cy="4" r="6" fill="#ffe1a2" stroke="#754322"/>
+    <path d="M-11 9Q0 -7 21 7L19 14H-12" fill="ivory" stroke="#be9046"/>
+    <path d="M-29 7L-17 21H17L29 7ZM-18 31L14 13M18 31L-14 13" fill="#955129" stroke="#f0be64" stroke-width="3"/>
+  </g>
+  <g class="seal" id="epiphany">
+    <use href="#spark"/>
+    <circle r="6" fill="#d49d3c"/>
+  </g>
+  <g class="seal" id="lent">
+    <use href="#cross" transform="scale(.63)"/>
+    <use href="#thorn" transform="rotate(0)"/>
+    <use href="#thorn" transform="rotate(60)"/>
+    <use href="#thorn" transform="rotate(120)"/>
+    <use href="#thorn" transform="rotate(180)"/>
+    <use href="#thorn" transform="rotate(240)"/>
+    <use href="#thorn" transform="rotate(300)"/>
+  </g>
+  <g class="seal" id="holy-week">
+    <use href="#palm" transform="translate(-9 0) rotate(-33)"/>
+    <use href="#palm" transform="translate(9 0) rotate(33)"/>
+    <use href="#cross" transform="scale(.68)"/>
+  </g>
+  <g class="seal" id="good-friday">
+    <circle cy="-15" r="18" stroke="#d6a658" fill="#912722"/>
+    <use href="#cross"/>
+    <path d="M0 -32V34M-21 -16H21" stroke="#8d4521" stroke-width="2"/>
+  </g>
+  <g class="seal" id="ascension">
+    <use href="#cross" transform="translate(0 -11) scale(.75)"/>
+    <use href="#cloud" y="26"/>
+    <use href="#cloud" transform="translate(-4 34) scale(.63)"/>
+  </g>
+  <g class="seal" id="pentecost">
+    <use href="#flame" transform="translate(0 36) scale(.64)"/>
+    <use href="#flame" transform="translate(-17 28) scale(.48)"/>
+    <use href="#flame" transform="translate(17 28) scale(.48)"/>
+    <path d="M0 -15L-8 -24L-5 -14Q-28 -14 -32 -28Q-34 -9 -26 -6L-32 -7Q-26 5 -9 2L-6 10L0 17L6 10L9 2Q26 5 32 -7L26 -6Q34 -9 32 -28Q28 -14 5 -14L8 -24Z" fill="#fffae2" stroke="#dbb96e"/>
+    <circle cy="7" r="6" fill="ivory"/>
+    <path d="M-3 11L0 17L3 11" fill="#e4ac37"/>
+  </g>
+  <g class="seal" id="mary">
+    <path d="M-29 7Q0 44 29 7Q0 62 -29 7" fill="#fff6ce" stroke="#d09335"/>
+    <use href="#spark" transform="translate(0 -7) scale(.65)"/>
+    <use href="#star" x="-25" y="-13"/>
+    <use href="#star" x="25" y="-13"/>
+  </g>
+  <g class="seal" id="chalice">
+    <circle cy="-19" r="16" fill="#fff9dc" stroke="#d7a03e"/>
+    <path d="M-6 -22H6M0 -28V-11" stroke="#a66b26" stroke-width="2"/>
+    <path d="M-22 -4H22Q19 12 3 14V24L17 30H-17L-3 24V14Q-19 12 -22 -4" fill="#e6ae48" stroke="#fff1b7"/>
+    <circle cy="17" r="4" fill="#9f2e21" stroke="#ffefba"/>
+  </g>
+  <g class="seal" id="saints">
+    <path d="M-24 16L-31 -14L-14 -3L-13 -20L0 -5L13 -20L14 -3L31 -14L24 16Z" fill="#e8b456" stroke="#fff2bd"/>
+    <path d="M-23 11H23" stroke="#972c20" stroke-width="4"/>
+    <use href="#star" y="-24"/>
+    <use href="#star" y="27"/>
+  </g>
+  <g class="seal" id="trinity" fill="none" stroke-width="4">
+    <circle cy="-12" r="19" stroke="#f7ce66"/>
+    <circle cx="-12" cy="10" r="19" stroke="#fff6d2"/>
+    <circle cx="12" cy="10" r="19" stroke="#e89558"/>
+    <path d="M-19 -12A19 19 0 0 0 0 7" stroke="#f7ce66"/>
+  </g>
+  <g class="seal" id="heart">
+    <use href="#flame" transform="translate(0 -7) scale(.96)"/>
+    <use href="#cross" transform="translate(0 -22) scale(.39)"/>
+    <path d="M0 31C-39 4 -23 -20 0 -5C23 -20 39 4 0 31" fill="#b43523" stroke="#fac85b" stroke-width="2"/>
+    <path d="M-23 2Q0 13 23 2M-22 8Q0 -2 22 8M-16 0L-13 10M-5 0L-2 12M8 0L10 10M17 0L20 8" fill="none" stroke="#f6d076" stroke-width="1.5"/>
+  </g>
+  <g class="seal" id="baptism">
+    <path d="M0 -33C-3 -21 -17 -12 -17 0A17 17 0 0 0 17 0C17 -12 3 -21 0 -33" fill="#92c9d8" stroke="#fff3cf" stroke-width="2"/>
+    <path d="M-11 -3Q-14 6 -6 9" stroke="white" fill="none" stroke-width="2.5"/>
+    <path d="M-30 18Q-21 25 -14 20Q-7 16 0 20T14 20T30 18M-22 25Q-16 31 -8 27T7 27T22 25" stroke="#e2b155" fill="none" stroke-width="2"/>
+  </g>
+</svg>

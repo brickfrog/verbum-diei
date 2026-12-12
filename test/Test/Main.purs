@@ -17,6 +17,8 @@ import Main (alreadyPublished, emptyCommentary, fetchReadings, scheduledOutput, 
 import Node.FS.Sync as FS
 import VerbumDiei.Fs (readTextFile)
 import VerbumDiei.Bible (fetchBibleReading)
+import VerbumDiei.Observances (getObservances)
+import VerbumDiei.Site (renderArtifactPage)
 import VerbumDiei.Rss (parseWordOfDayFeed)
 
 main :: Effect Unit
@@ -79,6 +81,37 @@ main = do
           liftEffect $ writeOutputs dir artifact
           liftEffect $ FS.unlink (dir <> "/d/" <> item.date <> "/index.html")
           assertEqual "missing page" false =<< liftEffect (alreadyPublished dir item [ reading ])
+
+    test "selects the illuminated leaf from the season and feast, with no empty gloss" do
+      art <- liftEffect $ readTextFile "public/illuminations.svg"
+      for_ [ { date: "2026-01-04", emblem: "epiphany" }
+           , { date: "2026-01-11", emblem: "baptism" }
+           , { date: "2026-02-06", emblem: "ordinary" }
+           , { date: "2026-02-18", emblem: "lent" }
+           , { date: "2026-03-29", emblem: "holy-week" }
+           , { date: "2026-04-02", emblem: "chalice" }
+           , { date: "2026-04-03", emblem: "good-friday" }
+           , { date: "2026-04-05", emblem: "easter" }
+           , { date: "2026-05-14", emblem: "ascension" }
+           , { date: "2026-05-24", emblem: "pentecost" }
+           , { date: "2026-05-31", emblem: "trinity" }
+           , { date: "2026-06-12", emblem: "heart" }
+           , { date: "2026-08-15", emblem: "mary" }
+           , { date: "2026-11-01", emblem: "saints" }
+           , { date: "2026-12-22", emblem: "advent" }
+           , { date: "2026-12-25", emblem: "christmas" }
+           , { date: "2027-03-28", emblem: "easter" }
+           ] \sample -> do
+        observances <- liftEffect $ getObservances sample.date
+        html <- liftEffect $ renderArtifactPage
+          { assetPrefix: "../../", homeHref: "../../", archiveHref: "../../archive/", recentDates: [], permalinkHref: "./" }
+          { date: sample.date, source: { guid: "", title: "", itemUrl: "", rssUrl: "" }
+          , observances, readings: [], hoursOfPrayer: [], marginalia: [], commentary: emptyCommentary
+          , llm: { generatedAt: "", calls: [] }
+          }
+        assertEqual sample.date true (contains (Pattern ("../../illuminations.svg#" <> sample.emblem <> "\"")) html)
+        assertEqual sample.emblem true (contains (Pattern ("class=\"seal\" id=\"" <> sample.emblem <> "\"")) art)
+        assertEqual "no blank commentary" false (contains (Pattern "commentary") html)
 
     test "rejects a publish target without a usable date or readings" do
       let item = { date: "2026-11-27", guid: "sample", title: "", pubDate: "", descriptionHtml: "", readings: [] }
