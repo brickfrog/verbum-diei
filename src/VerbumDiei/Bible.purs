@@ -14,7 +14,7 @@ import Data.Array.NonEmpty as NEA
 import Data.Char as Char
 import Data.Either (Either(..))
 import Data.Maybe (Maybe(..), fromMaybe)
-import Data.String (joinWith)
+import Data.String (Pattern(..), joinWith, stripPrefix)
 import Data.String.CodeUnits as CodeUnits
 import Data.Tuple (Tuple(..))
 import Data.Traversable (traverse)
@@ -102,7 +102,32 @@ fetchBibleReading reference = do
             result <- liftEffect $ fetchBibleReadingFromData book citation citationRefs
             case result of
               Left errMsg -> throwError (error errMsg)
-              Right reading -> pure reading
+              Right reading -> case applyVettedVerseCut reading of
+                Left errMsg -> throwError (error errMsg)
+                Right excerpt -> pure excerpt
+
+-- DRA stores whole verses. These exact lectionary readings have known cuts,
+-- checked against the source excerpt. Fail rather than widening the text if
+-- a future Bible data update changes the expected clause boundary.
+applyVettedVerseCut :: BibleReading -> Either String BibleReading
+applyVettedVerseCut reading =
+  case reading.reference of
+    "Isaiah 61:1-2a,10-11" ->
+      cut "2" "To proclaim the acceptable year of the Lord" ", and the day of vengeance"
+    "Numbers 24:2-7,15-17a" ->
+      cut "17" "I shall see him, but not now: I shall behold him, but not near. A STAR SHALL RISE out of Jacob and a sceptre shall spring up from Israel" ": and shall strike the chiefs of Moab"
+    _ -> Right reading
+  where
+  cut verse keep next =
+    case Array.findIndex (_ == verse) reading.lineRefs of
+      Just idx
+        | Array.length (Array.filter (_ == verse) reading.lineRefs) == 1
+        , Just line <- Array.index reading.lines idx
+        , Just _ <- stripPrefix (Pattern (keep <> next)) line
+        , Just lines <- Array.updateAt idx (keep <> ".") reading.lines
+        , Just lineRefs <- Array.updateAt idx (verse <> "a") reading.lineRefs ->
+            Right (reading { lines = lines, lineRefs = lineRefs })
+      _ -> Left ("Unexpected DRA clause boundary for " <> reading.reference)
 
 fetchBibleReadingFromData :: String -> String -> Array CitationRef -> Effect (Either String BibleReading)
 fetchBibleReadingFromData bookRaw citation citationRefs = do

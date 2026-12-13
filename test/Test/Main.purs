@@ -13,7 +13,7 @@ import Effect.Aff (Aff, attempt, bracket, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Class.Console (log)
 import Effect.Exception (error)
-import Main (alreadyPublished, emptyCommentary, fetchReadings, scheduledOutput, selectFeedItem, writeOutputs)
+import Main (alreadyPublished, emptyCommentary, fetchReadings, renderPromptInput, scheduledOutput, selectFeedItem, writeOutputs)
 import Node.FS.Sync as FS
 import VerbumDiei.Fs (readTextFile)
 import VerbumDiei.Bible (fetchBibleReading)
@@ -132,6 +132,42 @@ main = do
         (selectFeedItem Nothing [ item { readings = Array.take 1 item.readings } ])
       assertEqual "missing first reading" (Left "No first reading found for 2026-12-12")
         (selectFeedItem Nothing [ item { readings = Array.drop 1 item.readings } ])
+
+    test "renders the two vetted DRA verse parts in the page and model input" do
+      for_ [ { date: "2026-12-13", book: "Isaiah", citation: "61:1-2a, 10-11", comma: "61,1-2a.10-11"
+             , reference: "Isaiah 61:1-2a,10-11", verse: "2a", keep: "acceptable year of the Lord.", omit: "day of vengeance" }
+           , { date: "2026-12-14", book: "Numbers", citation: "24:2-7, 15-17a", comma: "24,2-7.15-17a"
+             , reference: "Numbers 24:2-7,15-17a", verse: "17a", keep: "sceptre shall spring up from Israel.", omit: "chiefs of Moab" }
+           ] \sample -> do
+        for_ [ sample.citation, sample.comma ] \citation -> do
+          let xml = "<rss><channel><item><guid>https://www.vaticannews.va/en/word-of-the-day/"
+                    <> (if sample.date == "2026-12-13" then "2026/12/13" else "2026/12/14")
+                    <> ".html</guid><description><![CDATA[<p>A reading from the Book of "
+                    <> sample.book <> "<br />" <> citation <> "</p>"
+                    <> "<p>From the Gospel according to John<br />1:6-8, 19-28</p>]]></description></item></channel></rss>"
+          item <- case selectFeedItem (Just sample.date) (parseWordOfDayFeed xml).items of
+            Left why -> throwError (error why)
+            Right it -> pure it
+          readings <- fetchReadings [] item
+          assertEqual "source references" [ sample.reference, "John 1:6-8,19-28" ] (map _.reference readings)
+          assertEqual "partial label" true (Array.any (Array.elem sample.verse <<< _.lineRefs) readings)
+          let prompt = renderPromptInput readings
+          assertEqual "prompt includes intended clause" true (contains (Pattern sample.keep) prompt)
+          assertEqual "prompt excludes continuation" false (contains (Pattern sample.omit) prompt)
+          observances <- liftEffect $ getObservances sample.date
+          html <- liftEffect $ renderArtifactPage
+            { assetPrefix: "../../", homeHref: "../../", archiveHref: "../../archive/", recentDates: [], permalinkHref: "./" }
+            { date: sample.date, source: { guid: "", title: "", itemUrl: "", rssUrl: "" }
+            , observances, readings, hoursOfPrayer: [], marginalia: [], commentary: emptyCommentary
+            , llm: { generatedAt: "", calls: [] }
+            }
+          assertEqual "HTML includes intended clause" true (contains (Pattern sample.keep) html)
+          assertEqual "HTML excludes continuation" false (contains (Pattern sample.omit) html)
+      isaiah <- fetchBibleReading "Isaiah 61:2"
+      numbers <- fetchBibleReading "Numbers 24:17"
+      assertEqual "whole verses are unchanged" true
+        (Array.any (contains (Pattern "day of vengeance")) isaiah.lines
+          && Array.any (contains (Pattern "chiefs of Moab")) numbers.lines)
 
     test "parses 'and' as a verse separator" do
       reading <- fetchBibleReading "John 20:1 and 2-8"

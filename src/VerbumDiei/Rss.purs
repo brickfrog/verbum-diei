@@ -222,7 +222,8 @@ parseReadingFromParagraph paragraph = do
         "gospel"
       else
         "first"
-    bibleApiReference = trim (resolvedBook <> " " <> resolvedCitation)
+    citation = fromMaybe resolvedCitation (supportedPartialCitation resolvedBook splitResult.citation)
+    bibleApiReference = trim (resolvedBook <> " " <> citation)
     draReference = adventIsaiahDraReference resolvedBook splitResult.citation
   if resolvedBook == "" || resolvedCitation == "" then
     Nothing
@@ -231,10 +232,24 @@ parseReadingFromParagraph paragraph = do
       { kind
       , heading
       , book: resolvedBook
-      , citation: resolvedCitation
+      , citation
       , bibleApiReference
       , draReference
       }
+
+-- Only preserve markers for passages whose DRA boundaries we have vetted.
+supportedPartialCitation :: String -> String -> Maybe String
+supportedPartialCitation book citation =
+  let key = citation
+        # normalizeCitationWithParts
+        # CodeUnits.toCharArray
+        # Array.filter (\c -> not (isSpaceChar c) && c /= '\x00A0')
+        # map (\c -> if c == '–' || c == '—' then '-' else toLowerChar c)
+        # CodeUnits.fromCharArray
+  in case book, key of
+    "Isaiah", "61:1-2a,10-11" -> Just key
+    "Numbers", "24:2-7,15-17a" -> Just key
+    _, _ -> Nothing
 
 -- | Match the complete lectionary citation before dropping verse-part markers.
 -- | Modern 63:19b alone is DRA 64:1; the intervening DRA 64:2 is not read.
@@ -268,7 +283,7 @@ parseCommaCitationLine line = do
         verses <- Array.index parts 1
         pure (chapter <> ":" <> joinWith "," (split (Pattern ".") verses))
   segments <- traverse convertSegment
-    (split (Pattern ";") (stripTrailingPunctuation (normalizeCitation result.citation)))
+    (split (Pattern ";") (normalizeCitationWithParts result.citation))
   let citation = joinWith "; " segments
   case parseCitation citation of
     Left _ -> Nothing
@@ -813,12 +828,14 @@ tokenHasDigitOrColon token =
     Array.any (\c -> isDigitChar c || c == ':') chars
 
 normalizeCitation :: String -> String
-normalizeCitation citation =
+normalizeCitation = stripLetterSuffix <<< normalizeCitationWithParts
+
+normalizeCitationWithParts :: String -> String
+normalizeCitationWithParts citation =
   citation
     # stripParens
     # collapseSpaces
     # repairMangledDash
-    # stripLetterSuffix
     # stripTrailingPunctuation
     # removeSpacesAfterComma
     # trim
