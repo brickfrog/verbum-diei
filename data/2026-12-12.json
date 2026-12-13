@@ -1,0 +1,249 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "02bc99f66ed86c90835c703ab3f08816797a9d971f19632431504011cc51376f",
+        "inputSha256": "8caebb9ae97d161aafc78d136cf252174ac6398f6b18cac455aa369ae25d9b3b",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "3d50ecfc6edd2ee5825cbac8a339a2d0606787d494f1cfdccca8d375b271ae85",
+        "inputSha256": "7d2f18726e55590b7b9ee9f969afcd4a9e175efd44dead8ece56d99d76b476fc",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "98962b235c0ac609acfe2bcc1d266f199a4360f24e38f3682369f7f3e6fb3ba8",
+        "inputSha256": "93d4fb12fe57d2519d6e8863cec7721ce47bd319a30e057ca02207d28adf691a",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-13T00:57:37.037Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Elijah as fire is the psyche’s image of speech that purifies by scorching: a word that does not persuade but sears, like the Vedic Agni as messenger between worlds, or the Daoist “true fire” of inner alchemy that burns off falsity. The famine reads as the withdrawal of psychic nourishment when a community refuses its own conscience; in Greek myth Demeter’s famine likewise follows a violated bond, and in Buddhist terms it resembles the drying up of merit when craving rules. The chariot and whirlwind suggest ascent by intensity rather than by argument, close to the shamanic “sky-journey” (speculation) and to the Platonic idea that eros, when purified, becomes a vehicle.\n\nThe promise that Elijah returns to reconcile father and son is a repair of inheritance: the older self and the newer self brought back into one story. Confucian filial piety aims at harmony across generations; Hindu pitṛ–ṛṇa, the debt to ancestors, imagines a similar moral tether. In Matthew, “Elijah already came” as John is the archetype of the forerunner: the one who carries the heat but not the crown, like Virgil guiding Dante to the threshold, or the bodhisattva who prepares a path others complete. The tragedy is recognition: the community cannot read its own symbols when they arrive in ordinary flesh, a theme that also haunts the Sufi figure of Khidr, the hidden guide mistaken for trouble (speculation).",
+    "excursus": "Sirach sells Elijah as pure combustion: a man whose speech is a weapon, whose holiness is indistinguishable from catastrophe. Famine, fire, reduction to “a small number” aren’t side effects; they are the point. The text calls this magnification. It’s the old erotic of power: the crowd admires what could annihilate it, and names that admiration “blessing.”\n\nThen Matthew snaps the fantasy. The disciples want the clean sequence—first the fixer, then the kingdom. Jesus answers like a clinician: the “restorer” already came and you did not recognize him, because recognition would demand change. You used him instead. John is Elijah without the spectacle, the same demand stripped of fireworks, and that makes him easier to dispose of. The promise of restoration becomes a pretext for violence: we keep waiting for the right prophet so we can keep killing the ones we have.\n\nElijah’s return is not comfort but dread: the human wish for a savior who burns others on our behalf, and the equally human reflex to crush the actual messenger when he asks for repentance. The chariot of fire is the dream; the beheading is the truth. And Jesus places himself in that truth: not the one who ends suffering by force, but the one who will be treated “whatsoever they had a mind.”",
+    "synthesis": "God’s promised restoration arrives in recognizable forms, but the unrepentant misread it and convert it into persecution. Prophetic office is continuous across persons, and rejection of the forerunner prefigures rejection of the Christ.",
+    "gospel": [
+      {
+        "text": "Jesus grants the eschatological claim (“shall come”) while collapsing it into realized history (“already come”), turning prophecy into a test of perception rather than a calendar. The point is not to satisfy scribal chronology but to disclose a recurring mechanism: God sends restoration; the uncomprehending answer with arbitrary power, and that same mechanism will meet the Messiah.",
+        "lines": [
+          2,
+          3
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "Sirach frames Elijah as a public measure of divine action: his “magnified” status is not private sanctity but a benchmark that exposes human pretension (“who can glory”). The closing beat blesses witnesses, implying that proximity to such a figure is itself a judgment on an age: some endure him, others cannot.",
+        "lines": [
+          4,
+          7
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Fire is his ontology; speech is combustion.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Envy shrinks a people; refusal of commandment becomes demographic.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Heaven is a door; the prophet holds the key by delegated word.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Ascent is not escape but spectacle: fire carries fire.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "He is filed in time’s court: wrath, reconciliation, restoration—three legal verbs.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The question is about sequence; the anxiety is about legitimacy.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "“Restore” is the hinge-word: not novelty but repair.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Recognition fails; violence follows; the pattern is transferable to the Son of Man.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Understanding arrives as identification: office without costume.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, may the radiance of your glory, Christ your Son, dawn in our hearts, so that his coming may drive away the darkness of sin and reveal us as children of the light. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, may the radiance of your glory, Christ your Son, dawn in our hearts, so that his coming may drive away the darkness of sin and reveal us as children of the light. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, may the radiance of your glory, Christ your Son, dawn in our hearts, so that his coming may drive away the darkness of sin and reveal us as children of the light. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, may the radiance of your glory, Christ your Son, dawn in our hearts, so that his coming may drive away the darkness of sin and reveal us as children of the light. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Almighty God, may the radiance of your glory, Christ your Son, dawn in our hearts, so that his coming may drive away the darkness of sin and reveal us as children of the light. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "You see, Lord, how your people await with faith the feast of your Son’s birth; grant that we may come to Christmas, the feast of joy and salvation, and be able to celebrate it with overflowing gladness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nAfter First Vespers of Sunday or of solemnities that coincide with Sunday:\n\nKeep us, Lord, through this night, and grant that tomorrow, as the new day dawns, the celebration of Sunday may fill us with the joy of the resurrection of your Son. Who lives and reigns for ever and ever. Amen.\n\nAfter Vespers of solemnities that do not coincide with Sunday:\n\nVisit, Lord, this room; drive far from it the snares of the enemy. Let your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And Elias the prophet stood up, as a fire, and his word burnt like a torch.",
+        "He brought a famine upon them, and they that provoked him in their envy, were reduced to a small number, for they could not endure the commandments of the Lord.",
+        "By the word of the Lord he shut up the heaven, and he brought down fire from heaven thrice.",
+        "Thus was Elias magnified in his wondrous works. And who can glory like to thee?",
+        "Who wast taken up in a whirlwind of fire, in a chariot of fiery horses.",
+        "Who art registered in the judgments of times to appease the wrath of the Lord, to reconcile the heart of the father to the son, and to restore the tribes of Jacob.",
+        "Blessed are they that saw thee, and were honoured with thy friendship."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "9",
+        "10",
+        "11"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Sirach 48:1-4,9-11",
+      "reference": "Sirach 48:1-4,9-11",
+      "heading": "A reading from the Book of Sirach",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And his disciples asked him, saying: Why then do the scribes say that Elias must come first?",
+        "But he answering, said to them: Elias indeed shall come, and restore all things.",
+        "But I say to you, that Elias is already come, and they knew him not, But have done unto him whatsoever they had a mind. So also the Son of man shall suffer from them.",
+        "Then the disciples understood, that he had spoken to them of John the Baptist."
+      ],
+      "lineRefs": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 17:10-13",
+      "reference": "Matthew 17:10-13",
+      "heading": "From the Gospel according to Mattew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "WHITE",
+        "source": "n",
+        "rank": "FEAST",
+        "name": "Our Lady of Guadalupe",
+        "key": "ourLadyOfGuadalupe"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week II",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/12.html",
+    "title": "Gospel and Word of the Day - 12 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/12.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-12"
+}
