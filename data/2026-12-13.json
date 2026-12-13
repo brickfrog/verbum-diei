@@ -2,33 +2,33 @@
   "llm": {
     "calls": [
       {
-        "outputSha256": "6f75788ad14829235d55b5bbca3958206ba9f5823bb29b4e817b1d5ede823c23",
-        "inputSha256": "d036bbdaf0a89a054de3f94775d5b2757d7be0f4fbf198af4d2bedb155ab0a77",
+        "outputSha256": "6d6a92e2c2afa7e19e69fe60d17eafc9328e9f7a6bee71848c24d9bcd868f2c9",
+        "inputSha256": "4e8bdb467a7e733ff5c0bfb2d0398c3d5809577c2dcb46a5b25a743a238ca5ab",
         "model": "gpt-5.2",
         "name": "analysis"
       },
       {
-        "outputSha256": "b8789ccd32410c96c689e26d0d097f42f7fbe3f92183e6d6a1af89635f6dfbf2",
-        "inputSha256": "d8c8e2bf90b7ef0c9058912c6373291599e197bf6b4ca4e856da04458a41d249",
+        "outputSha256": "d891f3ea55cb1cbac6e55f706e077b16c8288bbbc675a424e9b23358fa53d01d",
+        "inputSha256": "089b4875f0a8f515c40a5b5f55c41ec0396bf55697b2951174454ff3e770056f",
         "model": "gpt-5.2",
         "name": "heterodox_reading"
       },
       {
-        "outputSha256": "15a2ae9a522562422c5df5d0414293382dbe978f576c2b5884f546cc723127d8",
-        "inputSha256": "2dc553a5d9a9d644745fe0caf559b5ed8f82c4b9e13e25661af75a86513353fd",
+        "outputSha256": "c5642beab8ec114f99e4facdc94e7807bf9fa6bc8152206b7d50d8ff2c1ae5b7",
+        "inputSha256": "feda850849bb6d7eb5aa8014f31d5846de15571d5300851e612aad5faaf6289c",
         "model": "gpt-5.2",
         "name": "semina_verbi"
       }
     ],
-    "generatedAt": "2026-12-13T11:29:58.231Z"
+    "generatedAt": "2026-12-13T18:33:32.927Z"
   },
   "commentary": {
-    "seminaVerbi": "The anointed speaker and the self-effacing witness share one psyche: vocation without possession. One voice bears a force larger than the ego, and the ego survives by refusing the crown. That refusal is not modesty; it is a discipline against inflation, the kind that turns mission into messiah-complex.\n\nSpeculation: Isaiah’s “acceptable year” has the contour of a social reset, akin to the Hindu idea of dharma restored when order frays, or the Confucian “rectification of names” where public roles are re-aligned with truth. The “garments” of salvation read like an initiation robe: in Sufism the khirqa passed from guide to disciple, in Buddhism the kashaya marking renunciation—outer cloth as inner reorientation.\n\nJohn’s insistence “I am not” echoes apophatic traditions that protect the real by stripping titles: the via negativa in Dionysius, the Zen refusal to grasp the moon by the finger. His “voice in the wilderness” resembles the Daoist sage who acts by non-appropriation, letting the Way speak through him rather than claiming authorship.\n\nWater as threshold appears cross-culturally as controlled dissolution: mikveh, ghusl, the Ganges, Shinto misogi. Here it functions psychologically as consent to be unmade a little, so a truer center can arrive “in the midst of you” unrecognized.",
-    "excursus": "Isaiah speaks like someone intoxicated by a role. The “Spirit upon me” is not comfort first but possession: an anointing that drafts the self into a script of release, healing, proclamation. It is tender language with a blade hidden in it, because the acceptable year and the day of vengeance are fused in one breath. The meek are promised good news, but the promise is also a threat: history will be rearranged, and rearrangements always break bones.\n\nThen the voice turns suddenly to clothing, jewelry, crowns. Salvation is not described as peace but as costume, public and glittering, a new skin that must be worn. Justice “springs forth” like a garden, natural and inevitable, yet gardens are cultivated, fenced, weeded. The praise before all nations has the chill of spectacle: redemption as something you must be seen in.\n\nJohn in the Gospel is the counter-image, the man who refuses the costume. He is interrogated the way power interrogates anyone who attracts attention: name yourself, claim a title, enter our categories so we can manage you. His repeated “I am not” is not humility; it is resistance. He will not let their desire for a savior pin a badge on him.\n\nYet he keeps baptizing. He denies being the light, but he still stages the scene where people come, strip down, and submit to water. He wants transformation without the trap of identity. His dread is that the human hunger for deliverance always attaches to a face and makes an idol. So he points to someone “in the midst of you, whom you know not,” as if the real danger is recognition: once you know, you can domesticate.\n\nIsaiah dreams of justice erupting into view; John insists the decisive thing is already standing among you, anonymous, unclaimed, unmanageable. Between them is the tension of desire: we want salvation to arrive dressed and named, but the texts whisper that it comes as an invasion—beautiful, vindictive, and unrecognizable until it has already undone you.",
-    "synthesis": "God’s salvation arrives as both mercy and judgment, publicly reordering persons and peoples. True witness refuses messianic identity and exists to disclose the already-present Christ whom the world does not know.",
+    "seminaVerbi": "Isaiah’s “anointed” voice that frees captives and clothes the self in a new identity has close cousins in the bodhisattva vow of Mahayana Buddhism: compassion as a commissioned task, liberation as public work, and the “garments” as a changed mode of being rather than a private mood. The image of justice sprouting like seed also echoes Daoist ziran, the sense that right order grows when aligned with the Way; speculation: the text’s confidence in moral springtime feels like a cultivated spontaneity, nature taught to bear fruit.\n\nJohn’s refusal of grand titles, choosing instead to be only a voice, resembles the Sufi discipline of effacement (fana): the self thinning so the Real can be heard. His role as witness rather than source parallels the Zen finger-pointing-at-the-moon trope: authority that insists on its own non-identity. The “one among you whom you do not know” can be read alongside Advaita’s claim that the sought is already present as the nearest, most overlooked fact of awareness; speculation: the narrative uses ignorance not as insult but as the ordinary blindness of familiarity.\n\nThe wilderness cry and the straightening of a way has a Stoic flavor too: prohairesis as inner road-building, clearing what blocks assent to the good. And the water rite as threshold practice finds analogues in Hindu tirtha and Jewish mikveh: not magic, but a bodily rehearsal of readiness, the psyche consenting to be reoriented.",
+    "excursus": "Isaiah speaks like someone high on vocation, but it’s not calm piety; it’s possession. “The spirit… is upon me” lands like an invasion that rewires the self into a public instrument. The promise is release, healing, an “acceptable year,” yet the tone is oddly coercive: salvation comes as clothing put on you, justice as a robe tightened, a bridegroom crowned whether he feels like a king or a captive. Desire is everywhere—jewels, garments, springing gardens—but it’s desire disciplined into display. Praise “before all nations” isn’t privacy; it’s exposure.\n\nJohn in the Gospel is the psychological counterpart: the man who refuses identity because identity would be a theft. Under interrogation he sheds titles the way a penitent sheds excuses. Not Christ, not Elijah, not the prophet—only a voice. A voice is pure function, and that purity is a kind of dread: to exist only as signal, to be nothing but the corridor someone else walks through.\n\nAnd then the sharpest tension: he baptizes anyway. He performs the act without the sanctioned name, as if authority is less about credentials than about the ache of imminence. “One in the midst of you, whom you know not” is the unnerving line; the unknown isn’t far off, it’s already standing among them, hidden by their need to categorize. Isaiah wants justice to bloom like a garden; John suggests it arrives like a stranger in your own room. The good news here is not comfort but displacement: you will be dressed, named, redirected, and the light you think you’re waiting for has already been watching you from inside the crowd.",
+    "synthesis": "God inaugurates salvation by anointed proclamation and hidden presence, and he orders his servants to be witnesses whose authority consists in pointing away from themselves to the One already among his people.",
     "gospel": [
       {
-        "text": "John is introduced as a commissioned man, then immediately placed under interrogation by institutional religion; the narrative stages a jurisdictional conflict between sentness from God and credentialing from Jerusalem. The repeated questioning presses for category and authorization, while the closing geographic note (“beyond the Jordan”) marks a liminal space where new authority operates outside the center.",
+        "text": "John’s role is juridical: sent, examined, and recorded under interrogation by authorized delegations. The narrative treats testimony as contested speech in a public forum, locating revelation within institutional scrutiny and geographic specificity rather than private mysticism.",
         "lines": [
           1,
           2,
@@ -39,110 +39,111 @@
         ]
       },
       {
-        "text": "John’s self-description relocates identity into citation and direction: he exists to straighten a way, not to occupy it. The scandal is epistemic: the decisive figure is already present yet unrecognized, so the crisis is not absence of revelation but failure of perception.",
+        "text": "The dispute over baptism exposes the logic of authority: rites demand credentials. John answers by relocating authority from office to proximity—someone already stands among them—so the crisis is not lack of information but misrecognition of the present.",
         "lines": [
-          8,
-          11
+          10,
+          11,
+          12
         ]
       }
     ],
     "reading": [
       {
-        "text": "The passage frames redemption as a public regime-change: a calendrical proclamation (“year”) and a cosmic horticulture (“spring forth”) that relocates justice from courtroom to creation. The agent speaks in the first person, but the outcome is explicitly the Lord’s act, pushing the reader from charismatic figure to divine causality.",
+        "text": "The passage frames redemption as a public proclamation with concrete effects—release, healing, restoration—then names its horizon as a divinely set season, not an open-ended project.",
         "lines": [
-          2,
-          4
+          1,
+          2
         ]
       },
       {
-        "text": "The mission moves from social repair (meek/captive) to liturgical transfiguration (garments/robe). The same God who opens prisons also re-clothes persons for visibility among nations; restoration is meant to be seen and to reorder communal honor.",
+        "text": "The speaker’s joy is grounded in divine investiture, and the closing image universalizes it: what is given to one becomes a pattern God causes to appear “before all the nations,” shifting from personal deliverance to cosmic visibility.",
         "lines": [
-          1,
-          3
+          3,
+          4
         ]
       }
     ]
   },
   "marginalia": [
     {
-      "text": "Anointing precedes speech; mission is not self-assigned.",
+      "text": "Anointing is assignment: Spirit precedes speech; mission is not self-chosen.",
       "lines": [
         1
       ],
       "readingKind": "first"
     },
     {
-      "text": "Meek, contrite, captive, shut up: four kinds of incapacity; grace targets the blocked.",
+      "text": "The meek and the captive are paired: lowliness and bondage as one field of address.",
       "lines": [
         1
       ],
       "readingKind": "first"
     },
     {
-      "text": "“Acceptable year” paired with “vengeance”: mercy has an edge; consolation is not amnesty.",
+      "text": "“Acceptable year” compresses time: a calendar becomes judgment and mercy.",
       "lines": [
         2
       ],
       "readingKind": "first"
     },
     {
-      "text": "Salvation and justice worn, not merely declared; righteousness as clothing, not mood.",
+      "text": "Salvation worn, justice draped: interior change rendered as public clothing.",
       "lines": [
         3
       ],
       "readingKind": "first"
     },
     {
-      "text": "Bridegroom/bride imagery: public splendor, not private piety.",
+      "text": "Bridegroom/bride imagery doubles the metaphor: honor and beauty are given, not achieved.",
       "lines": [
         3
       ],
       "readingKind": "first"
     },
     {
-      "text": "Justice grows like a bud: organic inevitability, not bureaucratic decree.",
+      "text": "Justice is botanical: it grows; it is not merely decreed.",
       "lines": [
         4
       ],
       "readingKind": "first"
     },
     {
-      "text": "Negation guards truth: the witness is defined by what he is not.",
+      "text": "Negation guards the center: the witness must not become the object.",
       "lines": [
         3
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Confession here is refusal of a title; humility as accuracy.",
+      "text": "Confession here is subtraction: identity clarified by refusal.",
       "lines": [
         5
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "Three denials (Christ/Elias/Prophet): identity stripped to function.",
+      "text": "Three titles rejected; expectation is catalogued, then emptied.",
       "lines": [
         6
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "A “voice” not a “word”: instrumentality; sound that points away.",
+      "text": "A voice, not a face: self reduced to sound serving a road.",
       "lines": [
         8
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "The unknown one stands “in the midst”: proximity without recognition.",
+      "text": "Presence hidden “in the midst”: ignorance can coexist with proximity.",
       "lines": [
         11
       ],
       "readingKind": "gospel"
     },
     {
-      "text": "“After me” yet “preferred before me”: temporal order inverted by rank.",
+      "text": "Preference before chronology: rank precedes arrival; unworthiness is the proper measure.",
       "lines": [
         12
       ],
@@ -152,7 +153,7 @@
   "hoursOfPrayer": [
     {
       "source": "breviarium+openai",
-      "prayer": "You see, Lord, how your people await in faith the feast of your Son’s birth; grant that we may come to Christmas, the feast of joy and salvation, and be able to celebrate it with overflowing gladness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "prayer": "You see, Lord, how your people await in faith the feast of your Son’s birth; grant that we may come to Christmas, a feast of joy and salvation, and be able to celebrate it with overflowing gladness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 0,
       "label": "Matins",
@@ -184,7 +185,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "You see, Lord, how your people await with faith the feast of your Son’s birth; grant that we may reach Christmas, the feast of joy and salvation, and be able to celebrate it with overflowing gladness. Through Jesus Christ our Lord.",
+      "prayer": "You see, Lord, how your people await with faith the feast of your Son’s birth; grant that we may reach Christmas, the feast of joy and salvation, and be able to celebrate it with overflowing joy. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 15,
       "label": "Nones",
@@ -192,7 +193,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "You see, Lord, how your people await with faith the feast of your Son’s birth; grant that we may come to Christmas, the feast of joy and salvation, and be able to celebrate it with overflowing gladness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "prayer": "You see, Lord, how your people await with faith the feast of your Son’s birth; grant that we may come to Christmas, the feast of joy and salvation, and be able to celebrate it with overflowing gladness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
       "minuteLocal": 0,
       "hourLocal": 18,
       "label": "Vespers",
@@ -200,7 +201,7 @@
     },
     {
       "source": "breviarium+openai",
-      "prayer": "Let us pray:\n\nAfter Second Vespers of Sunday or of solemnities that coincide with Sunday:\n\nHumbly we ask you, Lord, that after celebrating this day the mysteries of the resurrection of your Son, we may rest without any fear in your peace, and tomorrow rise joyful to sing your praises once again. Through Jesus Christ our Lord. Amen.\n\nAfter Vespers of solemnities that do not coincide with Sunday:\n\nVisit, Lord, this room: drive far from it the snares of the enemy; may your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
+      "prayer": "Let us pray:\n\nAfter Second Vespers of Sunday or of solemnities that fall on Sunday:\n\nHumbly we ask you, Lord, that after celebrating this day the mysteries of the Resurrection of your Son, we may rest without fear in your peace, and tomorrow rise with joy to sing your praises once again. Through Jesus Christ our Lord. Amen.\n\nAfter Vespers of solemnities that do not fall on Sunday:\n\nVisit, Lord, this room; drive far from it the snares of the enemy. Let your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
       "minuteLocal": 0,
       "hourLocal": 21,
       "label": "Compline",
@@ -211,13 +212,13 @@
     {
       "lines": [
         "The spirit of the Lord is upon me, because the Lord hath anointed me: he hath sent me to preach to the meek, to heal the contrite of heart, and to preach a release to the captives, and deliverance to them that are shut up.",
-        "To proclaim the acceptable year of the Lord, and the day of vengeance of our God: to comfort all that mourn:",
+        "To proclaim the acceptable year of the Lord.",
         "I will greatly rejoice in the Lord, and my soul shall be joyful in my God: for he hath clothed me with the garments of salvation: and with the robe of justice he hath covered me, as a bridegroom decked with a crown, and as a bride adorned with her jewels.",
         "For as the earth bringeth forth her bud, and as the garden causeth her seed to shoot forth: so shall the Lord God make justice to spring forth, and praise before all the nations."
       ],
       "lineRefs": [
         "1",
-        "2",
+        "2a",
         "10",
         "11"
       ],
@@ -226,8 +227,8 @@
         "name": "Douay-Rheims 1899 American Edition",
         "id": "dra"
       },
-      "bibleApiReference": "Isaiah 61:1-2,10-11",
-      "reference": "Isaiah 61:1-2,10-11",
+      "bibleApiReference": "Isaiah 61:1-2a,10-11",
+      "reference": "Isaiah 61:1-2a,10-11",
       "heading": "A reading from the Book of Isaiah",
       "kind": "first"
     },
