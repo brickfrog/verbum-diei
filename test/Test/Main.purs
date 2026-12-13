@@ -118,6 +118,21 @@ main = do
       assertEqual "empty readings" (Left "No readings found for 2026-11-27") (selectFeedItem Nothing [ item ])
       assertEqual "missing date" (Left "Invalid date in RSS item sample") (selectFeedItem Nothing [ item { date = "" } ])
 
+    test "resolves the Vatican December 12 comma citations without filling the gap" do
+      let feed = parseWordOfDayFeed december12FeedXml
+      item <- case selectFeedItem (Just "2026-12-12") feed.items of
+        Left why -> throwError (error why)
+        Right it -> pure it
+      assertEqual "references" [ "Sirach 48:1-4,9-11", "Matthew 17:10-13" ]
+        (map _.bibleApiReference item.readings)
+      readings <- fetchReadings [] item
+      assertEqual "verse groups" [ [ "1", "2", "3", "4", "9", "10", "11" ], [ "10", "11", "12", "13" ] ]
+        (map _.lineRefs readings)
+      assertEqual "missing Gospel" (Left "No Gospel found for 2026-12-12")
+        (selectFeedItem Nothing [ item { readings = Array.take 1 item.readings } ])
+      assertEqual "missing first reading" (Left "No first reading found for 2026-12-12")
+        (selectFeedItem Nothing [ item { readings = Array.drop 1 item.readings } ])
+
     test "parses 'and' as a verse separator" do
       reading <- fetchBibleReading "John 20:1 and 2-8"
       assertEqual "lineRefs" expectedJohn20 reading.lineRefs
@@ -560,3 +575,14 @@ gluedRomansFeedXml =
     </item>
   </channel>
 </rss>"""
+
+-- | Reading headings and citations from the December 12, 2026 RSS item.
+december12FeedXml :: String
+december12FeedXml =
+  """<rss><channel><item>
+<guid>https://www.vaticannews.va/en/word-of-the-day/2026/12/12.html</guid>
+<description><![CDATA[
+<p>A reading from the Book of Sirach<br /> <i>Sir 48,1-4.9-11&nbsp;</i></p>
+<p>From the Gospel according to Mattew<br /> 17,10-13</p>
+<p>Commentary about Elijah [cf. Mt 17:3].</p>
+]]></description></item></channel></rss>"""

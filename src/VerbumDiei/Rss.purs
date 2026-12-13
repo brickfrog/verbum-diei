@@ -16,6 +16,7 @@ import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String (Pattern(..), joinWith, split)
 import Data.String.CodeUnits as CodeUnits
 import Data.String.Common (trim)
+import Data.Traversable (traverse)
 import VerbumDiei.Bible.Citation (parseCitation)
 
 type Feed =
@@ -188,11 +189,13 @@ parseReadingFromParagraph paragraph = do
   -- Commentary can contain inline scripture references, but it is not a
   -- reading heading and must never supply the first reading.
   guard ("reading" `Array.elem` headingWords || isGospelHeading heading)
-  idx <- citationIndex
-  rawCitationLine <- Array.index lines idx
+  splitResult <- case citationIndex >>= Array.index lines of
+    Just rawCitationLine ->
+      pure $ splitBookCitation
+        (if isVerseOnlyLine rawCitationLine then "1:" <> rawCitationLine else rawCitationLine)
+    Nothing ->
+      Array.head $ Array.mapMaybe parseCommaCitationLine (Array.drop 1 lines)
   let
-    citationLine = if isVerseOnlyLine rawCitationLine then "1:" <> rawCitationLine else rawCitationLine
-    splitResult = splitBookCitation citationLine
     -- Extract base book name (without ordinal prefix like "1 " or "2 ")
     headingBookBase = stripOrdinalPrefix headingBook
     headingBookBaseLower = toLowerString headingBookBase
@@ -250,6 +253,26 @@ adventIsaiahDraReference book citation =
       Just "Isaiah 63:16-17,64:1,3-8"
     else
       Nothing
+
+-- | Vatican News also prints "48,1-4.9-11": a comma separates the
+-- | chapter from the verses, and a dot separates verse groups. Convert only
+-- | a whole citation line beneath a reading heading, after the usual formats.
+parseCommaCitationLine :: String -> Maybe SplitCitation
+parseCommaCitationLine line = do
+  let result = splitBookCitation line
+  let convertSegment segment = do
+        let parts = split (Pattern ",") segment
+        guard (Array.length parts == 2)
+        chapter <- trim <$> Array.index parts 0
+        guard (chapter /= "" && allDigits chapter)
+        verses <- Array.index parts 1
+        pure (chapter <> ":" <> joinWith "," (split (Pattern ".") verses))
+  segments <- traverse convertSegment
+    (split (Pattern ";") (stripTrailingPunctuation (normalizeCitation result.citation)))
+  let citation = joinWith "; " segments
+  case parseCitation citation of
+    Left _ -> Nothing
+    Right _ -> Just (result { citation = citation })
 
 type SplitCitation =
   { book :: Maybe String
@@ -1141,6 +1164,7 @@ bookAliases =
   , { key: "mac", value: "Maccabees" }
   , { key: "mt", value: "Matthew" }
   , { key: "matt", value: "Matthew" }
+  , { key: "mattew", value: "Matthew" }
   , { key: "mk", value: "Mark" }
   , { key: "mrk", value: "Mark" }
   , { key: "lk", value: "Luke" }

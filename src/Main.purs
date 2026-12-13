@@ -405,6 +405,10 @@ selectFeedItem targetDate items = do
         Just it -> Right it
   if not (isIsoDate item.date) then Left ("Invalid date in RSS item " <> item.guid)
   else if Array.null item.readings then Left ("No readings found for " <> item.date)
+  else if not (Array.any (\r -> r.kind == "first") item.readings) then
+    Left ("No first reading found for " <> item.date)
+  else if not (Array.any (\r -> r.kind == "gospel") item.readings) then
+    Left ("No Gospel found for " <> item.date)
   else Right item
 
 -- | Preflight gates only on the item that will actually be published (the head,
