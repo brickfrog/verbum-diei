@@ -1,0 +1,284 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "fead751ef0502ab7ecb968d4eb0c20c760efe1456e4e7d5b7a85b8994f750fe7",
+        "inputSha256": "0d86df62ba0ed784c4ed1da434516929592907230d89913443857e4c8a63135a",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "dcf247b40a5e30cd621d47cf236ecf375da99f79ad745e17b15a13fc712bd097",
+        "inputSha256": "92d0195e0cfd02697084b40a5ce1d6ac4fac5cebaa0e6ca3324de961f3030a88",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "0048270bac412dd2dd67d2e4a99d17aa0d8829b92b98b433804e4755f8be8f14",
+        "inputSha256": "7ec9bb9842d0868e4d9ca845a7ceb24c9c3f5ecd58cce21b873a70cc2e72378a",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-14T11:27:40.297Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Balaam’s “stopped eye” that opens only when he falls reads like the shamanic wound: sight purchased by humiliation. It parallels the Norse Odin, who trades an eye for wisdom, and the Greek Tiresias, blinded into inner vision; speculation, but the same psychology of authority born from loss, not mastery.\n\nThe star and sceptre image also echoes astral kingship outside Israel: the Zoroastrian Saoshyant traditions of a coming renewer signaled in the heavens, and the Roman habit of reading imperial legitimacy in comets and portents. Different metaphysics, similar human need to locate political hope in the sky.\n\nIn the temple scene, Jesus refuses the trap by forcing his interrogators to choose between truth and safety. That resembles the Zen master’s counter-question that exposes attachment, and the Socratic elenchus that makes evasion visible. Authority here is not a credential but a capacity to unmask bad faith.",
+    "excursus": "Balaam is not a saintly mouthpiece; he is a hired eye trying to be paid to curse. Then the Spirit hits him like a seizure. He falls, his “stopped up” eye cracks open, and what comes out is unwilling praise, almost erotic in its attention to Israel’s tents: bodies at rest, ordered by tribes, a camp that looks like a garden because it is irrigated by desire and fear. The blessing isn’t gentle. Water and seed and kings being “removed” sit in the same breath. Beauty arrives as a threat. The star is not comfort; it is distance—“not now… not near”—a promise that keeps the longing alive by refusing to satisfy it.\n\nIn the temple, the priests want paperwork. Jesus gives them a trap shaped like a question, because authority is never neutral; it always exposes what you want to protect. Their answer, “We know not,” is not ignorance but self-preservation. They feel the crowd’s heat, the risk of naming what they already sense. Jesus’ refusal to answer is not coyness; it is contempt for authority-talk that is really about control. In both scenes, vision is forced. Balaam’s eye opens when he collapses. The leaders’ eyes stay shut because opening them would cost them their place. The dread is that truth doesn’t need your consent. The desire is that it might still choose you anyway.",
+    "synthesis": "God’s authority is not validated by institutional interrogation but disclosed through compelled witness and received judgment. Refusal to decide about God’s prior messenger renders one incapable of recognizing God’s present act.",
+    "gospel": [
+      {
+        "text": "The temple setting makes the dispute juridical: the custodians of the cult attempt to control action by controlling authorization, but their own legitimacy is exposed as dependent on public management rather than discernment.",
+        "lines": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "Jesus’ refusal is not evasion but verdict: when interlocutors will not render judgment about John, they disqualify themselves from judging Jesus; authority is shown to be inseparable from prior obedience.",
+        "lines": [
+          2,
+          5
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The oracle builds a geography of blessing—valleys, gardens, rivers—so Israel is imagined as a planted order rather than a wandering accident; the land-language functions as a claim that their arrangement is intended, not improvised.",
+        "lines": [
+          5
+        ]
+      },
+      {
+        "text": "The repetition of the self-introduction reframes the speech as deposition: the speaker is made into a witness under compulsion, and the content is presented as doctrine received, not poetry composed.",
+        "lines": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Vision begins with posture: tents, tribes, then invasion—Spirit \"rushing\".",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "The seer introduces himself as damaged: authority arrives through impairment.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Collapse precedes clarity; opened eyes are not a skill but an aftermath.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Beauty is political: the camp is praised as a formed people, not as scenery.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Fertility turns imperial: water, seed, then the dethroning of Agag.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Distance is built into prophecy: seen/not now; a star and sceptre as delayed force.",
+      "lines": [
+        9
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "They demand paperwork for holiness: authority reduced to provenance.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "He answers with a condition, not a defense; authority is tested by response.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "John is the hinge: the question is about origins, not credentials.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Their calculus is fear-based: trapped between truth and crowd-control.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "\"We know not\" is chosen ignorance; silence becomes judgment returned.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "O God, our Father, who made your priest Saint John of the Cross a perfect model of self-denial and love of the Cross, help us to imitate his life on earth, so that we may come to enjoy your glory in heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "God, our Father, who made your priest Saint John of the Cross a perfect model of self-denial and love of the cross, help us to imitate his life on earth, so that we may come to enjoy your glory in heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Hear our supplication, Lord, and illumine the darkness of our spirit with the grace of the coming of your Son. Who lives and reigns for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Hear our supplication, Lord, and illumine the darkness of our spirit with the grace of the coming of your Son. Who lives and reigns for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Hear our supplication, Lord, and illumine the darkness of our spirit with the grace of the coming of your Son. Who lives and reigns for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "O God, our Father, who made your priest Saint John of the Cross a perfect model of self-denial and love of the Cross, help us to imitate his life on earth, so that we may come to enjoy your glory in heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nGrant, Lord, to our weary bodies the rest they need, and make the seed of the kingdom that by our work we have sown today grow and come to fruition for the harvest of eternal life. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And lifting up his eyes, he saw Israel abiding in their tents by their tribes: and the spirit of God rushing upon him,",
+        "He took up his parable and said: Balaam the son of Beor hath said: The man hath said, whose eye is stopped up:",
+        "The bearer of the words of God hath said, he that hath beheld the vision of the Almighty, he that falleth, and so his eyes are opened:",
+        "How beautiful are thy tabernacles O Jacob, and thy tents, O Israel!",
+        "As woody valleys, as watered gardens near the rivers, as tabernacles which the Lord hath pitched, as cedars by the waterside.",
+        "Water shall flow out of his bucket, and his seed shall be in many waters. For Agag his king shall be removed, and his kingdom shall be taken away.",
+        "Therefore taking up his parable, again he said: Balaam the son of Beor hath said: The man whose eye is stopped up, hath said:",
+        "The hearer of the words of God hath said, who knoweth the doctrine of the Highest, and seeth the visions of the Almighty, who falling hath his eyes opened:",
+        "I shall see him, but not now: I shall behold him, but not near. A STAR SHALL RISE out of Jacob and a sceptre shall spring up from Israel."
+      ],
+      "lineRefs": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "15",
+        "16",
+        "17a"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Numbers 24:2-7,15-17a",
+      "reference": "Numbers 24:2-7,15-17a",
+      "heading": "A reading from the Book of Numbers",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And when he was come into the temple, there came to him, as he was teaching, the chief priests and ancients of the people, saying: By what authority dost thou these things? And who hath given thee this authority?",
+        "Jesus answering, said to them: I also will ask you one word, which if you shall tell me, I will also tell you by what authority I do these things.",
+        "The baptism of John, whence was it? From heaven or from men? But they thought within themselves, saying:",
+        "If we shall say, from heaven, he will say to us: Why then did you not believe him? But if we shall say, from men, we are afraid of the multitude: for all held John as a prophet.",
+        "And answering Jesus, they said: We know not. He also said to them: Neither do I tell you by what authority I do these things."
+      ],
+      "lineRefs": [
+        "23",
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 21:23-27",
+      "reference": "Matthew 21:23-27",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [
+          "DOCTOR_OF_THE_CHURCH"
+        ],
+        "color": "WHITE",
+        "source": "g",
+        "rank": "MEMORIAL",
+        "name": "Saint John of the Cross, Priest and Doctor",
+        "key": "saintJohnOfTheCrossPriestAndDoctor"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week III",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/14.html",
+    "title": "Gospel and Word of the Day - 14 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/14.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-14"
+}
