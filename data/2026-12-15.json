@@ -1,0 +1,271 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "9828e9ee0aa7a2ccb4cf8b90e3166e4b1fc6f8564f9d853a07eb35db355c4bb3",
+        "inputSha256": "ecda3c881df58cf54446dfb6d7f91c68236b4c02ef53594d380cdff69e702911",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "2c88055d9ccc310389a9a3cf8a49179073cf5cf415eaf99dbd84a9470f449cf6",
+        "inputSha256": "b95f34b4d45c1f1e4f0549d2d2daec360f0503c036a5b6da69af2a11bd28e332",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "ceeb055e9e01385c77d344327849a796420dd74e0e2f0b3d594e2377c5304a00",
+        "inputSha256": "14994905ebc3168e582cabfdc15ef9e131f7c7802ece7665567b99f4055cc51c",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-15T11:35:59.166Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Zephaniah’s “chosen lip” feels like Pentecost before the fact: not a new vocabulary but a new mouth, speech cured at its source. That impulse has cousins. In Confucian rectification of names, the social world heals when words and roles stop lying to each other. In Hindu mantra, the tongue is retrained until sound and intention stop fighting. In Sufi dhikr, the name on the lips becomes a lever that turns the self toward the Real. Speculation: all of them wager that corrupted speech is not a symptom but a cause, and that purification begins where breath becomes word.\n\nThe “poor and needy” remnant is not romantic poverty; it is ego-thinning. Buddhism’s kleshas drop when grasping loosens; the self that can’t stop boasting can’t stop suffering. Taoism’s uncarved block is strength without performance, a life that no longer needs the proud pose. Speculation: the text imagines moral truth as a nervous system that finally stops bracing, so the community can “lie down” without fear.\n\nMatthew’s two sons is pure psychology: the self that refuses out loud is at least in contact with its refusal, so it can turn; the self that agrees politely has already outsourced conscience to image. That maps cleanly onto Stoic insistence that progress is measured by deeds, not assent, and onto Zen’s suspicion of “understanding” that never becomes practice. Speculation: the publicans and harlots win not by being worse but by being less defended; shame has already broken their PR department, so repentance can get in.",
+    "excursus": "Zephaniah’s “dove” is not innocent; she’s a trained symbol that has learned to coo while refusing to listen. The woe lands on a city that has perfected the performance of tenderness. She will not be corrected because correction would cost her the one thing she loves: her proud voice, the right to narrate herself as chosen while staying untouched.\n\nSo the threat is surgical. God doesn’t just punish; he edits. A “chosen lip” is imposed, a new mouth for a people whose old speech was camouflage. Unity arrives as “one shoulder,” not as consensus but as forced proximity, bodies yoked together. Even the far-flung return—from beyond Ethiopia—feels less like romance than retrieval: the dispersed are gathered as an offering, the way a hunter brings back what ran.\n\nThe mercy is also an amputation. The “proud boasters” are removed, and with them the old exhilaration of being lifted up. What remains is a small, stripped community: poor, needy, unable to afford grand lies. Their innocence is not moral achievement; it’s exhaustion after the ego has been broken. They “lie down” because there is finally nothing left to defend.\n\nMatthew’s parable makes the same diagnosis in miniature. The first son’s “no” is honest desire speaking before the mask is fitted. His later obedience is not virtue; it’s surrender to a father he can’t escape. The second son’s “I go, sir” is pure erotic obedience, language that wants to be seen as good more than it wants to be good.\n\nThat is why the publicans and harlots go first. They are already past the point where respectable speech can save them. They don’t have a reputation to protect, so repentance is possible; it is simply the moment they stop auditioning. The dread in both readings is that God prefers the unvarnished refusal to the polished assent, because refusal can still be turned, while performance cannot. The kingdom opens not to the clean but to the ones whose mouths have finally failed them.",
+    "synthesis": "God’s will is measured by enacted repentance, not verbal compliance. The kingdom is populated by a purified remnant whose speech and deeds are remade by divine restoration.",
+    "gospel": [
+      {
+        "text": "The parable is a courtroom trap: the hearers pronounce the verdict on themselves by naming the doer of the will.",
+        "lines": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "John functions as the public criterion of righteousness; rejecting him is not ignorance but resistance to a known summons, exposing religious status as unreliable evidence of obedience.",
+        "lines": [
+          5
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The horizon widens beyond Judah: dispersed worshipers return with offering, implying judgment has already scattered and mercy now gathers.",
+        "lines": [
+          4
+        ]
+      },
+      {
+        "text": "The passage moves from liturgical repair (speech) to communal reconstitution (a remnant) to settled life (fear removed): restoration is not a mood but a reordered people.",
+        "lines": [
+          3,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "“Woe” aimed at a “redeemed” city: salvation does not cancel indictment; “dove” turned accusatory.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Four negations stack like a verdict: no hearing, no discipline, no trust, no approach—distance chosen, not suffered.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "“Chosen lip”: worship begins as re-made speech; unity is bodily—“one shoulder,” not one opinion.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Shame removed by subtraction: the “proud boasters” are the excised organ; the mountain no longer props ego.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "God’s residue is “poor and needy”: deprivation becomes the social form of hope.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Ethics described as mouth-work: no lies, no deceitful tongue; then animal peace—feed, lie down, unafraid.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Refusal becomes obedience by repentance; the hinge is “afterwards,” not the first word.",
+      "lines": [
+        2
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Polite assent masks null action; “Sir” is a fig leaf for inertia.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Kingdom order inverted: the disreputable enter first; precedence is moral, not ceremonial.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "They “saw” and still would not repent: evidence without conversion hardens into culpability.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, who through your Son have made us new creatures, look with love upon this work of your hands and, at the coming of Christ, your Only Begotten, cleanse us from the traces of our former life of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever. Amen.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, who through your Son have made us new creatures, look with love upon this work of your hands and, by the coming of Christ, your Only Begotten, cleanse us from the traces of our former life of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and set us free from falling back into the old bondage of sin. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back into the old bondage of sin. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, graciously receive our supplications and help us with your love in our helplessness; may the presence of your Son, now near at hand, renew us and free us from falling back again into the old bondage of sin. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, who through your Son have made us new creatures, look with love upon this work of your hands and, by the coming of Christ, your Only Begotten Son, cleanse us from the traces of our former life of sin. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nLight up our night, Lord, and grant us peaceful rest; may we rise tomorrow in your name and be able to behold, in health and joy, the dawning of the new day. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "Woe to the provoking and redeemed city, the dove.",
+        "She hath not hearkened to the voice, neither hath she received discipline: she hath not trusted in the Lord, she drew not near to her God.",
+        "Because then I will restore to the people a chosen lip, that all may call upon the name of the Lord, and may serve him with one shoulder.",
+        "From beyond the rivers of Ethiopia, shall my suppliants, the children of my dispersed people, bring me an offering.",
+        "In that day thou shalt not be ashamed for all thy doings, wherein thou hast transgressed against me for then I will take away out of the midst of thee thy proud boasters, and thou shalt no more be lifted up because of my holy mountain.",
+        "And I will leave in the midst of thee a poor and needy people: and they shall hope in the name of the Lord.",
+        "The remnant of Israel shall not do iniquity, nor speak lies, nor shall a deceitful tongue be found in their mouth: for they shall feed, and shall lie down, and there shall be none to make them afraid."
+      ],
+      "lineRefs": [
+        "1",
+        "2",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Zephaniah 3:1-2,9-13",
+      "reference": "Zephaniah 3:1-2,9-13",
+      "heading": "A reading from the Book of Zephaniah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "But what think you? A certain man had two sons: and coming to the first, he said: Son, go work to day in my vineyard.",
+        "And he answering, said: I will not. But afterwards, being moved with repentance, he went.",
+        "And coming to the other, he said in like manner. And he answering said: I go, Sir. And he went not.",
+        "Which of the two did the father's will? They say to him: The first. Jesus saith to them: Amen I say to you that the publicans and the harlots shall go into the kingdom of God before you.",
+        "For John came to you in the way of justice: and you did not believe him. But the publicans and the harlots believed him: but you, seeing it, did not even afterwards repent, that you might believe him."
+      ],
+      "lineRefs": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 21:28-32",
+      "reference": "Matthew 21:28-32",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "FERIA",
+        "name": "Tuesday of the 3rd week of Advent",
+        "key": "tuesdayOfThe3rdWeekOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week III",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/15.html",
+    "title": "Gospel and Word of the Day - 15 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/15.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-15"
+}
