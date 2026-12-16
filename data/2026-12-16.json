@@ -1,0 +1,243 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "a098e6b34ff8c5eeb8c25620537cad9fe62c16bc3de12ee6ba1527ffe231fb0c",
+        "inputSha256": "91758dd1a9af9468c440b978c3d4f83a514f05155604c9bf385daf864dc946ea",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "d2e0214b2d1d4f2f0eb84d41994e0e370237edf38c24b306d5b7cc020595da75",
+        "inputSha256": "3890ad517a45571fa03ac1a04f02a0d5b4e59b6698c3864ce29bc9d0c0fdc523",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "62bde7cdb3102656ee2b1fe92fa6806ded77f362a2ee6992e9219245cc1acd5b",
+        "inputSha256": "30d70b0175a63dd69cd5fb2fac2fe74a98325a72fbf9839237c4bfbcd8113e44",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-16T11:35:16.855Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Isaiah’s voice insists on a single source that contains opposites without apology: light and darkness, peace and calamity. That psychological move resembles the Daoist claim that the Dao births the ten thousand things and holds contraries in one stream; also the Stoic logos where what looks like “evil” is folded into a providential whole. Speculation: it reads like a mind refusing dissociation, forcing reality’s split experiences back into one authoring principle.\n\nThe “dew” image, justice falling like weather and a savior budding from earth, echoes Vedic and Upanishadic fertility metaphors where truth is rain and order is season, and also the Buddhist sense of dharma as something that “falls” when conditions ripen. Speculation: salvation is pictured less as invasion than as germination, an inner ecology turning.\n\nLuke stages doubt as a necessary developmental crisis: John demands a label; Jesus answers with changed bodies and restored senses, closer to a clinical outcome report than a manifesto. That is near to the Buddha’s pragmatic “come and see,” and to Confucian legitimacy proved by rectified life rather than rhetoric. “Not scandalized” names the stumbling block of unmet expectation: the psyche wants a conqueror; it gets a healer, and must revise its template for power.",
+    "excursus": "Isaiah speaks like a jealous artist refusing collaborators. He claims the whole palette: light and darkness, peace and evil. Not permission but ownership. The comfort is inseparable from the threat: if everything comes from one hand, then suffering is not an accident but a feature of the design. The universe is not a courtroom; it is a studio where the maker insists the mess is his signature.\n\nThen the voice turns seductive. “Drop down dew,” “bud forth a saviour.” Salvation is framed as weather, as fertility, as inevitability. But the price of that inevitability is empire: every knee, every tongue, not persuaded but bent. Desire is recruited into obedience; justice is made to sound like conquest.\n\nLuke gives the human recoil. John, the herald, is trapped in his own prophecy and suddenly wants an exit. “Or look we for another?” is the question of someone who has stared too long at a God who creates evil and wonders if the promised one will feel the same.\n\nJesus answers without theology, with symptoms. Bodies change; the poor hear good news. It is a reply that dodges the dread rather than resolving it. He offers evidence, not explanation, and ends with a warning disguised as a beatitude: blessed is the one who can swallow this without choking. The scandal is not that miracles fail to happen; it is that they happen under a reign that still demands surrender.",
+    "synthesis": "God’s uniqueness is not abstract; it is enacted as a universal claim over creation and history. Jesus’ identity is verified by the concrete works that manifest that claim in restorative judgment.",
+    "gospel": [
+      {
+        "text": "John’s inquiry exposes the gap between expectation and the actual mode of messianic arrival. Jesus answers indirectly by directing attention to observable reversals—healing, restoration, proclamation to the poor—so that recognition depends on reading deeds as fulfillment rather than demanding a self-asserting claim. The messiah is identified by enacted mercy that reorders social and bodily realities.",
+        "lines": [
+          1,
+          2,
+          3,
+          5
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The passage argues monotheism as public fact, not tribal preference: the Creator’s intent (“inhabited”) grounds a universal summons (“ends of the earth”). The repeated negation of alternatives (“no other”) is polemical and juridical, culminating in a courtroom reversal where resistance ends in shame and allegiance becomes the only coherent political order (“empire”).",
+        "lines": [
+          1,
+          4,
+          5,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Sovereignty without alibi: light/dark, peace/evil—no rival causes allowed.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Cosmos as womb: dew, rain, opened earth; salvation grows like a crop, not a coup.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Oath by self: justice as irreversible speech-act; the word does not boomerang.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Universal liturgy by compulsion of truth: knees and tongues drafted into confession.",
+      "lines": [
+        8
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Messiah measured by offense: the question is not evidence but the scandal of the answer.",
+      "lines": [
+        2,
+        6
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Miracles as citation, not spectacle: a catalogue that functions like a proof-text in flesh.",
+      "lines": [
+        4,
+        5
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, almighty God, that the now-near feast of the birth of your Son may strengthen us in this life and obtain for us the eternal reward. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever. Amen.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and he himself may serve us at the eternal banquet. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord our God, prepare our hearts by the power of your Spirit, so that when Jesus Christ, your Son, comes, he may find us worthy to sit at his table, and may he himself serve us at the eternal banquet. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\nLord Jesus Christ, you are meek and humble of heart and you offer those who come to you a yoke that is easy and a burden that is light; deign, then, to accept the desires and the deeds of the day we have now ended. Grant that we may rest during the night, so that, with body and spirit renewed, we may persevere steadfastly in your service. You who live and reign for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "That they may know who are from the rising of the sun, and they who are from the west, that there is none besides me. I am the Lord, and there is none else:",
+        "I form the light, and create darkness, I make peace, and create evil: I the Lord that do all these things.",
+        "Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him.",
+        "For thus saith the Lord that created the heavens, God himself that formed the earth, and made it, the very maker thereof: he did not create it in vain: he formed it to be inhabited. I am the Lord, and there is no other.",
+        "Tell ye, and come, and consult together: who hath declared this from the beginning, who hath foretold this from that time? Have not I the Lord, and there is no God else besides me? A just God and a saviour, there is none besides me.",
+        "Be converted to me, and you shall be saved, all ye ends of the earth: for I am God, and there is no other.",
+        "I have sworn by myself, the word of justice shall go out of my mouth, and shall not return:",
+        "For every knee shall be bowed to me, and every tongue shall swear.",
+        "Therefore shall he say: In the Lord are my justices and empire: they shall come to him, and all that resist him shall be confounded."
+      ],
+      "lineRefs": [
+        "6",
+        "7",
+        "8",
+        "18",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Isaiah 45:6-8,18,21-25",
+      "reference": "Isaiah 45:6-8,18,21-25",
+      "heading": "A reading from the Book of Isaiah",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And John's disciples told him of all these things.",
+        "And John called to him two of his disciples and sent them to Jesus, saying: Art thou he that art to come? Or look we for another?",
+        "And when the men were come unto him, they said: John the Baptist hath sent us to thee, saying: Art thou he that art to come? Or look we for another?",
+        "(And in that same hour, he cured many of their diseases and hurts and evil spirits: and to many that were blind he gave sight.)",
+        "And answering, he said to them: Go and relate to John what you have heard and seen: the blind see, the lame walk, the lepers are made clean, the deaf hear, the dead rise again, to the poor the gospel is preached.",
+        "And blessed is he whosoever shall not be scandalized in me."
+      ],
+      "lineRefs": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Luke 7:18-23",
+      "reference": "Luke 7:18-23",
+      "heading": "From the Gospel according to Luke",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "FERIA",
+        "name": "Wednesday of the 3rd week of Advent",
+        "key": "wednesdayOfThe3rdWeekOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week III",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/16.html",
+    "title": "Gospel and Word of the Day - 16 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/16.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-16"
+}
