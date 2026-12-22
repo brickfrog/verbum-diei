@@ -1,0 +1,241 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "7506d7fc6c5a7d81b04597eb707c8512c2e49969a71eae741776142f08eb330d",
+        "inputSha256": "3143b8298aec946f61e157a5529dcce639df0522d4743712dfcc59c19fe310ba",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "53d37d4d4754db52e49da77b16967333f6a540ac18fa145af833a234bf8231f6",
+        "inputSha256": "3f5a4634328a26eaaed4724fdb8b70c462d2a0965bf8839e53462b3b4d1ccd81",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "c087652ae0fe657cf692cfab8eaca82e02fab5e6d7d68af73f351424adcfcd8c",
+        "inputSha256": "364ae8a08b8f9203ddba48a45e0ecfb8053e420ba68eca7cccddb8d39e7a8b7f",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-22T07:32:17.739Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Hannah’s “lending” of the child reads like a ritualized way of surviving attachment: she turns private longing into public vow, converting anxiety into structure, grief into gift. That move echoes Hindu dāna, where what binds the heart is deliberately released into a larger order; and it resembles Buddhist renunciation, not as contempt for love but as training love to outgrow possession. Speculation: the offering functions psychologically as a controlled separation, a chosen loss that keeps meaning intact.\n\nMary’s song carries the same inner logic as the Daoist reversal where the low is lifted and the high is emptied, and as the Quranic theme of God raising the humble and confounding the arrogant. It also feels close to the Bhagavad Gita’s insistence that power belongs to the source, not the ego: the self becomes a clear instrument, and the world’s status ladder is treated as a mirage. The “three months” of staying with another woman suggests a feminine lineage of strength through proximity, akin to sangha or sisterhood traditions where courage is transmitted by shared dwelling rather than ideology. Speculation: the praise is not piety but a reordering of the psyche, a refusal to let fear define reality.",
+    "excursus": "Hannah buys her miracle back with meat and flour and wine, like bribing the universe to keep its side of the bargain. She calls it lending, but it is surrender under contract: the child is payment, not gift. The dread is that desire, once granted, becomes a creditor. She wanted a son to end her shame; now she must hand him to an old priest and watch her longing walk away in a small body.\n\nMary’s song is the same mechanism dressed as praise. She magnifies the Lord the way a frightened person talks themselves into believing the upheaval is justice. The rhetoric of toppled mighty and filled hungry is compensation fantasy for a girl whose body has been commandeered by a story larger than her. She calls herself blessed to make the loss of privacy and future feel like triumph.\n\nBoth women turn intimacy into liturgy: the child becomes an offering, the pregnancy becomes a manifesto. The holy is not gentle here; it is a force that takes what you love and then asks you to sing about it. Three months later Mary goes home, and the last line lands like a door closing: the ecstasy ends, the consequences remain.",
+    "synthesis": "God’s gifts are not possessions but commissions, and he vindicates the lowly by overturning the false securities of pride and wealth.",
+    "gospel": [
+      {
+        "text": "The canticle moves from doxology to covenant: praise opens into Israel’s story, Abraham’s promise, and a defined horizon of “for ever.” Then the poem ends in ordinary time—three months, a return home—showing that the cosmic claim is meant to inhabit domestic chronology.",
+        "lines": [
+          1,
+          2,
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "Anna’s speech is a legal identification and a receipt: she names herself, names the request, and names the grant. The narrative turns prayer into obligation—what is received must be rendered back, and the sanctuary becomes the place where private desire is converted into public service.",
+        "lines": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Weaning becomes severance; the gift arrives with inventory—calves, flour, wine—piety counted out.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Blood precedes custody: sacrifice frames the transfer of a life.",
+      "lines": [
+        2
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "“Lent” is the verb of relinquishment without ownership; worship follows the loss.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Humility is the axis; blessedness is public, not private.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "The battlefield is interior—“conceit of their heart”—and the rout is God’s.",
+      "lines": [
+        6
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Reversal is economic and moral at once: hunger satisfied, wealth evacuated.",
+      "lines": [
+        8
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Pour forth, Lord, your grace upon us, who by the angel’s announcement have come to know the incarnation of your Son, so that, through his Passion and his Cross, we may attain the glory of the Resurrection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who by the coming of your Son willed to redeem mankind condemned to death, grant that those who go to adore him, made a child in Bethlehem, may share in the blessings of his redemption. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who by the coming of your Son willed to redeem mankind sentenced to death, grant that those who go to adore him, made a child in Bethlehem, may share in the blessings of his redemption. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who by the coming of your Son willed to redeem mankind condemned to death, grant that those who go to adore him, made a child in Bethlehem, may share in the blessings of his redemption. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who by the coming of your Son willed to redeem mankind sentenced to death, grant that those who go to adore him, made a child in Bethlehem, may share in the blessings of his redemption. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Lord God, who by the coming of your Son willed to redeem mankind condemned to death, grant that those who go to adore him, made a child in Bethlehem, may share in the blessings of his redemption. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nLight up our night, Lord, and grant us peaceful rest; may we rise tomorrow in your name and be able to behold, in health and joy, the dawning of the new day. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And after she had weaned him, she carried him with her, with three calves, and three bushels of flour, and a bottle of wine, and she brought him to the house of the Lord in Silo. Now the child was as yet very young:",
+        "And they immolated a calf, and offered the child to Heli.",
+        "And Anna said: I beseech thee, my lord, as thy soul liveth, my lord: I am that woman, who stood before thee here praying to the Lord.",
+        "For this child did I pray, and the Lord hath granted me my petition, which I asked of him.",
+        "Therefore I also have lent him to the Lord all the days of his life, he shall be lent to the Lord. And they adored the Lord there. And Anna prayed, and said:"
+      ],
+      "lineRefs": [
+        "24",
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "1 Samuel 1:24-28",
+      "reference": "1 Samuel 1:24-28",
+      "heading": "A reading from the First Book of Samuel",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "And Mary said: My soul doth magnify the Lord.",
+        "And my spirit hath rejoiced in God my Saviour.",
+        "Because he hath regarded the humility of his handmaid: for behold from henceforth all generations shall call me blessed.",
+        "Because he that is mighty hath done great things to me: and holy is his name.",
+        "And his mercy is from generation unto generations, to them that fear him.",
+        "He hath shewed might in his arm: he hath scattered the proud in the conceit of their heart.",
+        "He hath put down the mighty from their seat and hath exalted the humble.",
+        "He hath filled the hungry with good things: and the rich he hath sent empty away.",
+        "He hath received Israel his servant, being mindful of his mercy.",
+        "As he spoke to our fathers: to Abraham and to his seed for ever.",
+        "And Mary abode with her about three months. And she returned to her own house."
+      ],
+      "lineRefs": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Luke 1:46-56",
+      "reference": "Luke 1:46-56",
+      "heading": "From the Gospel according to Luke",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [],
+        "color": "PURPLE",
+        "source": "l",
+        "rank": "FERIA",
+        "name": "Tuesday of the 4th week of Advent",
+        "key": "tuesdayOfThe4thWeekOfAdvent"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week IV",
+      "cycle": "Year B",
+      "season": "Advent"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/22.html",
+    "title": "Gospel and Word of the Day - 22 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/22.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-22"
+}
