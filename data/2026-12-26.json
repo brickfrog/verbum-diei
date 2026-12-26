@@ -1,0 +1,315 @@
+{
+  "llm": {
+    "calls": [
+      {
+        "outputSha256": "18795942ca91f20b3ed4f7356fc5c4798f33baf8b9528d28b9624f8183a79fa7",
+        "inputSha256": "063b045532ca8572769e11e8bf3fcdd116f00c35b76e217af2007708944f3708",
+        "model": "gpt-5.2",
+        "name": "analysis"
+      },
+      {
+        "outputSha256": "613f4249acc410df755f815abe8d53ee096a3b21c02004d67161c7617ec5457f",
+        "inputSha256": "3e45729c15e33e16785e32c3ddd581474a2966916687daf580f676341b1d101a",
+        "model": "gpt-5.2",
+        "name": "heterodox_reading"
+      },
+      {
+        "outputSha256": "c409868a61ce0e946421b7f336eac75969dfa1e87f66f6da6a7fdb0bf50b9b4a",
+        "inputSha256": "0d37c3b0e939d61e5c11117970d549292d19501b5a3384610f62b31e347793bd",
+        "model": "gpt-5.2",
+        "name": "semina_verbi"
+      }
+    ],
+    "generatedAt": "2026-12-26T07:16:31.856Z"
+  },
+  "commentary": {
+    "seminaVerbi": "Stephen’s calm inside a mob’s frenzy rhymes with Socrates before the dikasts: the unanswerable speaker forces the crowd to defend itself with noise, not reasons, and the punishment is as much psychic relief as civic policy. His vision functions like a last interior court of appeal, the psyche refusing to let the group’s verdict be final.\n\nHis prayer for his killers resembles the bodhisattva’s vow in Mahayana Buddhism to absorb harm without retaliation, not as passivity but as a deliberate interruption of karmic escalation. Speculation: the “receive my spirit” line behaves like a practiced dying-technique, akin to Tibetan phowa, where attention is trained to exit fear by fixing on a transcendent point.\n\nThe Gospel’s warning about betrayal inside the family echoes tragic law in Antigone and the Bhagavad Gita’s fratricidal horizon: loyalty splits, and the self is forced to choose an identity that makes enemies of intimates. “Not you that speak” parallels the Greek daimonion and the Vedic idea of inspired speech (vak): the ego steps aside, and utterance arrives as if from a deeper stratum than personal will.",
+    "excursus": "Stephen is not merely brave; he is intoxicating. “Full of grace and fortitude” reads like a man who has found a pleasure that makes ordinary argument impossible. He does “wonders,” and the crowd’s dispute fails not because his logic is airtight but because his certainty is contagious. That is what they cannot bear: not an idea, but a kind of inner freedom that makes their whole social order feel flimsy.\n\nThe violence begins as a bodily reaction. “Cut to the heart,” teeth grinding, ears stopped. They are not refuting him; they are trying to shut out a voice that has gotten inside them. Stephen’s vision is the final provocation because it is unilateral. He claims direct access, bypassing every council, every gatekeeper. He looks up, and they rush in. Their rage is the dread of being rendered unnecessary.\n\nThe scene with Saul is the most psychologically honest detail: the coats at his feet. Bureaucracy of murder. Someone must hold the order of things while others throw stones. Saul “consenting” is consent to a world where zeal can be managed, delegated, made clean.\n\nMatthew’s warning is not comfort but recruitment into fracture. The “spirit…speaketh in you” is not soothing; it is possession that will cost you your family. The gospel here is an engine that prefers truth to kinship, testimony to peace. Salvation is not rescue from hatred; it is endurance within it, a desire strong enough to outlast the social self.\n\nStephen’s last words, forgiving his killers, are not saintly softness. They are a final theft of agency. Even in death he refuses to let them define the meaning of what they do. He dies owning the narrative, and that is why the story needs him dead and why it cannot stop telling his name.",
+    "synthesis": "The Spirit makes the Church’s witness juridical and public, and martyrdom becomes a true testimony because God himself speaks and judges through it. Perseverance to the end is salvation’s form under a world that turns every court—even the household—against the Name.",
+    "gospel": [
+      {
+        "text": "The discourse maps a chain of venues—councils, synagogues, governors, kings—showing that witness is designed to travel across jurisdictions. Persecution is not an interruption of mission but one of its engines.",
+        "lines": [
+          2,
+          6
+        ]
+      },
+      {
+        "text": "The command against anxious preparation is not anti-intellectualism; it is a claim about agency. In the decisive hour, testimony is authored from beyond the witness, making the trial a medium of revelation rather than self-defense.",
+        "lines": [
+          3,
+          4
+        ]
+      },
+      {
+        "text": "By placing betrayal inside the household, the text denies any safe enclave. Fidelity to the Name creates a new line of division that outranks blood, and perseverance becomes the only stable marker of belonging.",
+        "lines": [
+          5,
+          6
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "text": "The conflict is framed as a dispute among diasporic factions: the Church’s first martyrdom is not a clash with pagans but an intra-scriptural civil war, fought over who may speak for God.",
+        "lines": [
+          2
+        ]
+      },
+      {
+        "text": "The narrative runs two courts at once: the earthly crowd accelerates to execution while the heavenly scene supplies verdict and audience. The result is a redefinition of victory—death becomes the site where authority is disclosed and transferred.",
+        "lines": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "text": "Saul’s presence is not mere reportage; it is narrative causality. The persecutor is planted at the martyr’s feet so that later mission will carry the memory of this blood as its dark provenance.",
+        "lines": [
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  "marginalia": [
+    {
+      "text": "Grace paired with fortitude: charm welded to steel; power is public, not private.",
+      "lines": [
+        1
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "They cannot “resist” wisdom: the defeat is intellectual before it is judicial.",
+      "lines": [
+        3
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "“Cut to the heart” yields not repentance but teeth; pain curdles into violence.",
+      "lines": [
+        4
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Jesus standing, not seated: the court rises for its witness; heaven answers earth’s tribunal.",
+      "lines": [
+        5
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Stopped ears: chosen deafness; unanimity achieved by refusing speech.",
+      "lines": [
+        6
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Outside the city: expulsion before execution; purity theater. Saul appears as a footnote that will become a book.",
+      "lines": [
+        7
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Prayer addressed to Jesus: worship in the moment of unmaking; spirit returned to its owner.",
+      "lines": [
+        8
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Intercession for killers: the martyr’s last act is legal—refusing to press the charge.",
+      "lines": [
+        9
+      ],
+      "readingKind": "first"
+    },
+    {
+      "text": "Synagogue becomes courtroom; the place of Scripture turns into an instrument of punishment.",
+      "lines": [
+        1
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "No rehearsal: testimony is not performance; speech arrives as gift under constraint.",
+      "lines": [
+        3
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Ventriloquism of God: the witness is an organ, not an author.",
+      "lines": [
+        4
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "Kinship weaponized: the most intimate bonds become delivery systems for death.",
+      "lines": [
+        5
+      ],
+      "readingKind": "gospel"
+    },
+    {
+      "text": "“All” hate, one Name: universality of opposition matched by singularity of allegiance.",
+      "lines": [
+        6
+      ],
+      "readingKind": "gospel"
+    }
+  ],
+  "hoursOfPrayer": [
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord, the grace to imitate your martyr Saint Stephen and to love our enemies, since we celebrate the death of him who knew how to pray for his persecutors. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit and is God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 0,
+      "label": "Matins",
+      "key": "matins"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord, the grace to imitate your martyr Saint Stephen and to love our enemies, since we celebrate the death of him who knew how to pray for his persecutors. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 6,
+      "label": "Lauds",
+      "key": "lauds"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord, the grace to imitate your martyr Saint Stephen and to love our enemies, since we celebrate the death of him who knew how to pray for his persecutors. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 9,
+      "label": "Terce",
+      "key": "terce"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord, the grace to imitate your martyr Saint Stephen and to love our enemies, since we celebrate the death of him who knew how to pray for his persecutors. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 12,
+      "label": "Sext",
+      "key": "sext"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord, the grace to imitate your martyr Saint Stephen and to love our enemies, for we celebrate the death of him who knew how to pray for his persecutors. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 15,
+      "label": "Nones",
+      "key": "none"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Grant us, Lord, the grace to imitate your martyr Saint Stephen and to love our enemies, since we celebrate the death of him who knew how to pray for his persecutors. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God for ever and ever.",
+      "minuteLocal": 0,
+      "hourLocal": 18,
+      "label": "Vespers",
+      "key": "vespers"
+    },
+    {
+      "source": "breviarium+openai",
+      "prayer": "Let us pray:\n\nAfter First Vespers of Sunday or of solemnities that fall on Sunday:\n\nKeep us, Lord, through this night, and grant that tomorrow, as the new day dawns, the celebration of Sunday may fill us with the joy of the resurrection of your Son. Who lives and reigns for ever and ever. Amen.\n\nAfter Vespers of solemnities that do not fall on Sunday:\n\nVisit, Lord, this room; drive far from it the snares of the enemy. Let your holy angels dwell here and keep us in peace, and may your blessing remain always with us. Through Jesus Christ our Lord.",
+      "minuteLocal": 0,
+      "hourLocal": 21,
+      "label": "Compline",
+      "key": "compline"
+    }
+  ],
+  "readings": [
+    {
+      "lines": [
+        "And Stephen, full of grace and fortitude, did great wonders and signs among the people.",
+        "Now there arose some, of that which is called the synagogue of the Libertines and of the Cyrenians and of the Alexandrians and of them that were of Cilicia and Asia, disputing with Stephen.",
+        "And they were not able to resist the wisdom and the spirit that spoke.",
+        "Now hearing these things, they were cut to the heart: and they gnashed with their teeth at him.",
+        "But he, being full of the Holy Ghost, looking up steadfastly to heaven, saw the glory of God and Jesus standing on the right hand of God. And he said: Behold, I see the heavens opened and the Son of man standing on the right hand of God.",
+        "And they, crying out with a loud voice, stopped their ears and with one accord ran violently upon him.",
+        "And casting him forth without the city, they stoned him. And the witnesses laid down their garments at the feet of a young man, whose name was Saul.",
+        "And they stoned Stephen, invoking and saying: Lord Jesus, receive my spirit.",
+        "And falling on his knees, he cried with a loud voice, saying: Lord, lay not his sin to their charge: And when he had said this, he fell asleep in the Lord. And Saul was consenting to his death."
+      ],
+      "lineRefs": [
+        "6:8",
+        "6:9",
+        "6:10",
+        "7:54",
+        "7:55",
+        "7:56",
+        "7:57",
+        "7:58",
+        "7:59"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Acts 6:8-10; 7:54-59",
+      "reference": "Acts 6:8-10; 7:54-59",
+      "heading": "A reading from the Book of the Acts of the Apostles",
+      "kind": "first"
+    },
+    {
+      "lines": [
+        "But beware of men. For they will deliver you up in councils, and they will scourge you in their synagogues.",
+        "And you shall be brought before governors, and before kings for my sake, for a testimony to them and to the Gentiles:",
+        "But when they shall deliver you up, take no thought how or what to speak: for it shall be given you in that hour what to speak:",
+        "For it is not you that speak, but the spirit of your Father that speaketh in you.",
+        "The brother also shall deliver up the brother to death, and the father the son; and the children shall rise up against their parents, and shall put them to death.",
+        "And you shall be hated by all men for my name's sake: but he that shall persevere unto the end, he shall be saved."
+      ],
+      "lineRefs": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "translation": {
+        "note": "Public Domain",
+        "name": "Douay-Rheims 1899 American Edition",
+        "id": "dra"
+      },
+      "bibleApiReference": "Matthew 10:17-22",
+      "reference": "Matthew 10:17-22",
+      "heading": "From the Gospel according to Matthew",
+      "kind": "gospel"
+    }
+  ],
+  "observances": {
+    "celebrations": [
+      {
+        "titles": [
+          "MARTYR"
+        ],
+        "color": "RED",
+        "source": "g",
+        "rank": "FEAST",
+        "name": "Saint Stephen, The First Martyr",
+        "key": "saintStephenTheFirstMartyr"
+      }
+    ],
+    "meta": {
+      "psalterWeek": "Week IV",
+      "cycle": "Year B",
+      "season": "Christmas"
+    }
+  },
+  "source": {
+    "guid": "https://www.vaticannews.va/en/word-of-the-day/2026/12/26.html",
+    "title": "Gospel and Word of the Day - 26 December 2026",
+    "itemUrl": "https://www.vaticannews.va/en/word-of-the-day/2026/12/26.html",
+    "rssUrl": "https://www.vaticannews.va/en/word-of-the-day.rss.xml"
+  },
+  "date": "2026-12-26"
+}
